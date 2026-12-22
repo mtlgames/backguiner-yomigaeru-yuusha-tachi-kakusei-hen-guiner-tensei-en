@@ -39,17 +39,30 @@ TABLES = [  # (first address, end, what it is)
 SIGNATURES = {  # strings that code compares or uses as a name
     0x800100C4: "tag after the table of the WALL1 archives", 0x800101E8: "start of DISK.ID, compared",
     0x80012338: "save file name", 0x8006A27C: "compression tag", 0x8001232C: "save file name",
+    0x8006A254: "makes the format of a number (script op 34, 80026374)",
     0x800120C8: "message to the developers' console", 0x800120DC: "message to the developers' console",
     0x80010174: "message to the developers' console", 0x800122D0: "message to the developers' console",
 }
-BOXES = [  # screen each run of strings belongs to, from its first address on
+BOXES = [  # box each run of strings is drawn in, from its first address on; sizes and shots: docs/boxes.tsv
     (0x80010000, "map"), (0x800101D4, "disc"), (0x80010370, "weapon_note"), (0x8001039C, "chapter"),
     (0x80010420, "quote"), (0x8001187C, "shout"), (0x80011C04, "profile"), (0x800122DC, "card_title"),
-    (0x80012348, "card"), (0x80012668, "save_list"), (0x80012774, "card_boot"), (0x80012AF8, "title"),
-    (0x80012B58, "replay"), (0x80013118, "stage_end"), (0x800131D4, "unit_menu"), (0x800131F4, "system"),
-    (0x80013490, "status"), (0x80013660, "unit_action"), (0x800137E4, "equip"), (0x80013880, "battle"),
-    (0x80013984, "chant"), (0x80013B54, "forecast"), (0x8006A1A4, "disc"), (0x8006A1D0, "shout"),
-    (0x8006A254, "card"), (0x8006A35C, "status"), (0x8006A3A0, "battle"),
+    (0x80012348, "card"), (0x80012668, "save_prompt"), (0x80012684, "save_head"), (0x800126A0, "save_free"),
+    (0x800126BC, "save_page"), (0x800126C8, "save_slot"), (0x80012730, "save_chapter"), (0x8001273C, "save_slot"),
+    (0x80012774, "card"), (0x80012AF8, "title_head"), (0x80012B04, "title_menu"), (0x80012B40, "push_start"),
+    (0x80012B58, "replay_page"), (0x80012B68, "replay_head"), (0x80012B9C, "replay_list"), (0x80013118, "stage_end"),
+    (0x800131BC, "turn_over"), (0x800131D4, "unit_menu"), (0x800131F4, "system_help"), (0x80013330, "config_menu"),
+    (0x80013364, "system_menu"), (0x800133A8, "ai_prompt"), (0x800133E8, "turn_prompt"), (0x80013490, "weapon_power"),
+    (0x8001349C, "weapon_effect"), (0x800134B4, "weapon_power"), (0x800134C0, "weapon_range"), (0x800134CC, "weapon_kind"),
+    (0x80013524, "pilot_stats"), (0x80013594, "pilot_record"), (0x800135AC, "level"), (0x800135BC, "gauge_hp"),
+    (0x800135C8, "gauge"), (0x800135E8, "status_head"), (0x80013600, "unit_stats"), (0x80013634, "unit_name"),
+    (0x80013640, "level_line"), (0x80013650, "list_page"), (0x80013660, "unit_help"), (0x800136D0, "unit_cost"),
+    (0x800136DC, "unit_help"), (0x800137B8, "action_menu"),
+    (0x800137E4, "equip_head"), (0x800137FC, "equip_note"), (0x80013828, "equip_prompt"), (0x80013844, "equip_choice"),
+    (0x80013854, "equip_prompt"), (0x80013870, "equip_choice"), (0x80013880, "exp_gain"), (0x80013898, "battle_pop"),
+    (0x800138CC, "battle_gauge"), (0x80013928, "battle_text"), (0x80013984, "chant"), (0x80013B54, "forecast_one"),
+    (0x80013B94, "forecast_all"), (0x80013BC0, "forecast_sum"), (0x8006A1A4, "disc"), (0x8006A1D0, "shout"),
+    (0x8006A254, "save_head"), (0x8006A35C, "weapon_range"), (0x8006A374, "weapon_cost"), (0x8006A380, "weapon_count"),
+    (0x8006A3A0, "action_menu"), (0x8006A3B4, "attack_line"),
 ]
 # Who says it: tables of string pointers, indexed by bytes of the pilot records (docs/re/text.md)
 QUOTES, SHOUTS, PROFILES, CHANTS = 0x80065684, 0x80065BA4, 0x80065E80, 0x80066DCC
@@ -98,11 +111,15 @@ def talk_rows(number: int, data: bytes) -> tuple[list[Row], list[str]]:
             speakers.append(speaker)
         elif ins.op in tak.TEXT_OPS:
             if ins.op == 0x1F:
-                box = "choice"
+                box = "unit_choice" if before == 0x1B else "choice"
+            elif before == 0x05:  # calls an entry that opens the window and prints the building ("place")
+                box = "caption"
+            elif window == "win6" and 101 <= number <= 109:
+                box = "place"
             elif speaker or ins.op == 0x58:
                 box = "talk"
             else:
-                box = window or ("caption" if before == 0x05 else "print")
+                box = window or "print"
             rows.append(Row(f"{number:03d}:{ins.off:04x}", box, speaker, gametext.decode(ins.args[-1][1][:-1])))
         before = ins.op
     return rows, speakers

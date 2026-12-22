@@ -14,7 +14,8 @@
 ## Survey: every Japanese element drawn as graphics
 Method: all entries of all image archives rendered and looked at as contact sheets; all 34 movies and `BTL.STR` sampled every
 2 s. Not seen by this: text on screen for under 2 s in a movie, and lettering too small for a thumbnail (map tiles and
-sprites were drawn with one palette). Phase 5's marker tour is the second pass.
+sprites were drawn with one palette). Second pass: the marker tour of phase 5, where
+anything Japanese left on screen is a graphic. It found G20. It sees one moment of each movie, so phase 6 should step through every movie it re-encodes.
 
 | # | Text | Where | Notes |
 |---|---|---|---|
@@ -29,6 +30,7 @@ sprites were drawn with one palette). Phase 5's marker tour is the second pass.
 | G17 | つづく | `MOV035` ~88 s | end card, under the English BACK GUINER logo |
 | G18 | 特機 / 特警 on robots | `WALL3` 25, `BTL.STR`, `MOV003` ~202 s and others | markings inside the animation art |
 | G19 | 武 scroll | `WALL0` 64 | dojo calligraphy, part of the painting |
+| G20 | 次回予告 | `MOV035`, its first seconds (scene `mov35`) | "Next time": white on black, before the sequel teaser |
 
 G18 and G19 are scenery, not titles, menus, banners or cards (D5), so the default is to keep them; settle it in
 phase 6. Everything else is redrawn.
@@ -39,5 +41,5 @@ Already English: WEAPON, UNIT, PILOT, Normal, TARGET, Player Turn, Enemy Turn, S
 ## Movies
 STR, 320x240 (BTL 192x144), 15 fps, stereo 18.9 kHz XA. The story movies show characters talking with no on-screen text and
 the credits list a voice cast, so plan on English subtitles (skill default); nobody has listened to or transcribed them
-yet. Changing G13-G17 or burning subtitles re-encodes footage: weigh patch
+yet. Changing G13-G17, G20 or burning subtitles re-encodes footage: weigh patch
 size (`patchaudit.py` limit) in phase 6.

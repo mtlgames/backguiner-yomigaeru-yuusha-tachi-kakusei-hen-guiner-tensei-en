@@ -107,6 +107,16 @@ record	8000C010=01	4200
 save_clear	8000C010=01	4200
 saved_clear	8000C010=01	4200
 retry	8000C010=01	4200
+saved_list	8000C010=01	4200
+# windows that need a rare situation: scenes.lua makes it
+equip_note	8000C010=01
+equip_prompt	8000C010=01
+goal7_child	8000C010=01
+weapon_note	8000C010=01
+weapon_cost	8000C010=01
+quote	8000C010=01
+chant	8000C010=01
+turn_over	8000C010=01
 # disc change prompt
 disc_prompt	8000C010=01
 # movies

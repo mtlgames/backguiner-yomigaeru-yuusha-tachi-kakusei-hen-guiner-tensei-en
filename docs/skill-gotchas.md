@@ -22,3 +22,11 @@ One line each: the skill file it belongs in, then the fact.
 - `references/pipeline.md` §Extract: never sort Shift-JIS strings by a byte search. 5C (backslash) is the second byte of 申, 能, 予, ソ, 表, so a "has a backslash = file name" rule hid 14 lines, and the coverage test passed because they were listed as data. Test the non-text list itself for Japanese, and scan the whole file apart from the extractor.
 - `references/pipeline.md` §Extract: start text ranges at a table or code boundary, not at the first string a scan found; one string sat just before the range.
 - `references/translation.md`: battle lines without a speaker in the script often have one in the data: follow the pointer table that holds them to the index byte in the character record.
+- `references/platform-ps1.md` §Fonts: measure the lint's widths against the engine itself (run the EXE's print routine in `unicorn` and compare the pen). It showed a space is 8 px, not half a cell, in this game's 8 px windows.
+- `references/pipeline.md` §Marker: the string viewer can measure too. Logging window and pen at the print call gave the box of 2,212 of 2,242 strings, and found 28 lines grouped wrongly from the code alone.
+- `references/emulator-qa.md` §Debug tool: boxes behind rare conditions are quickest shown by drawing the wanted string where another one is drawn ("swap" in warp.lua) or by skipping one branch in RAM, not by building up the game state.
+- `references/emulator-qa.md` §Debug tool: a debug scene that pokes a script by file offset breaks on the first build with longer text. Find the spot through the script's entry table.
+- `references/emulator-qa.md`: PS1 save screens poll the memory card for many frames and miss a 5-frame press; hold the button 20 frames.
+- Python: `str.splitlines()` also splits on 1C-1E, which games use as text codes. Use `split("\n")` on logs and scripts.
+- `references/pipeline.md` §Width gate: `boxes.py` leaves `px` groups to the project's own lint, so an unfinished lint passes. Run it on the Japanese once: what doesn't fit is a wrong size in the table or a box that wraps.
+- `references/platform-ps1.md`: strings that a menu copies through `sprintf` into a stack buffer have a byte limit next to the pixel one. List every `sprintf` call with its buffer.

@@ -68,8 +68,9 @@ empty block.
 | 12x12 font | 0xF554 | 8006A644 |
 | symbols | 0x69C | 8006A55C |
 
-- **The largest script is 0x46F1 bytes, so English will not fit 0x5000.** Grow both sizes at 80021C88; the pool grows
-  with the `lui $a0, 0x14` at 80021BC4 if the heap has room (phase 5: measure the heap's real peak first). Entries are
+- **The largest script is 0x46F1 bytes, so English will not fit 0x5000.** The English build has 0x7C00 for each (80021C88):
+  chunk 0 of the pool (0x40000 bytes) has 0x6180 bytes nobody uses. The pool is the heap's only block, and 0x24540 bytes
+  after it are free: the text engine lives in that much, before the heap (`engine.md` §Memory). Entries are
   read into the buffer packed, then expanded, so packed size must fit too. Script offsets are u16: hard limit 0xFFFF.
 
 ## Free space in the EXE - candidates, not proven

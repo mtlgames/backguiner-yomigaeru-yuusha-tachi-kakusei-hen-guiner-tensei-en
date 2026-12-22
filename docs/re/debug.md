@@ -11,7 +11,9 @@
 | `tools/debug/scenes_disc1.tsv`, `_disc2`, `_saves` | scene lists for `scene_states.py regen`; one per disc, since a run has one `--rom` |
 | `tools/debug/view.py`, `view.lua` | string viewer: any `TALK`, EXE or `STATUS` string in the game's own windows, one shot per page |
 | `tools/debug/save.py` | save editor |
-| `tools/debug/regen.py` | runs all of the above on both discs: the phase-2 check |
+| `tools/debug/regen.py` | runs all of the above on both discs: the phase-2 check. `--build marker` or `en`: on the discs of `build.py`, with saves those discs write; `--only scenes` or `view` |
+| `build.py --marker` | discs whose every string is its own id with filler (`tools/marker.py`): `54:02fe`, `x13640` (EXE), `u12` `p12` `w12` (names), `s03` (speakers). `--qa ID=TEXT` puts a draft on a disc |
+| `tools/debug/boxlog.py`, `idcheck.py` | read a marker tour: every window a group of strings is drawn in, Japanese still drawn; every string's id found in its shot |
 | `tools/exedis.py` | annotated listing of a function, or of the whole EXE (`--all`) |
 
 ## How the warp works
@@ -24,12 +26,13 @@ No breakpoints: `scene_states.py` starts PS1 runs without `--debugger`. Once the
 | 80014D38 | `li $a1, stage`: first stage of a new game |
 | 800156B4 | no opening movie |
 | 8001ABB0 | the call that plays the chapter's story waits in a stub at 8000C100 until Lua has put the scene's own event code at offset 0x1000 of the script buffer |
-| 80025E84, 80026778, 800267D0, 80027804 | the four text routines log string and caller to a ring at 8000D000: the `S` lines of a run |
+| 80025E84, 80026778, 800267D0, 80027804 | the four text routines log string, caller and window to a ring at 801F0000 (0x4000 bytes): the `S` lines of a run, with `BOXES=1` also `B` lines (window, pen, cell), with `GLYPHS=1` `J` lines (2-byte characters drawn by the game's own font) |
 
 **A build that moves or changes these instructions must keep them, or update `warp.lua`** (it waits for the original words at
 8001ABB0, 80014D38 and 80032818, so a mismatch shows as "no PATCHED line"). Menu scenes are proven by the EXE address of a
-string they draw (`shows`): once phase 5 moves strings, map the new addresses back in `text_id()`.
-Free RAM used: 8000C000-8000DF80 (zero at the first dialogue).
+string they draw (`shows`). The English engine leaves every string at its address (`engine.md`), so the ids hold on any build.
+Free RAM used: 8000C000-8000DF80 (zero at the first dialogue) and the ring, in the part of RAM the game never allocates.
+A scene's `swap = { from, to }` draws another string where the game draws `from`: for boxes that need a rare situation.
 
 ## Flow
 main 80015098 -> title 800326D8 -> title menu 80032464 -> stage loop 8003454C. New stage (turn variable -1): 8001AAF8 loads

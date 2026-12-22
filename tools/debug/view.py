@@ -2,9 +2,10 @@
 
     python -X utf8 tools/debug/view.py                      every string, in parallel blocks
     python -X utf8 tools/debug/view.py 054 030:0314 exe:01  only ids that start with one of these
-    --out DIR (work/qa/view)   --jobs N (6)   --cue CUE --tree DIR   another build: its disc image and unpacked files
+    --out DIR (work/qa/view)   --jobs N (6)
+    --build en|marker|qa    the English discs as build.py left them in build/ and work/build/ (default: the originals)
 
-String ids: 054:02fe = TALK script 54 (the game's number, file index + 1), instruction offset; exe:013640 = address in
+String ids (always the original's, also for a build): 054:02fe = TALK script 54 (the game's number, file index + 1), instruction offset; exe:013640 = address in
 the EXE; sta1:012 = record 12 of STATUS.BPE table 1 (0 units, 1 pilots, 2 weapons and items).
 Shots: <out>/<block>/<id>_<page>.png. <out>/strings.tsv lists every id with its shots and text. Exit 1 unless each was
 drawn and shot.
@@ -65,9 +66,10 @@ def entries(path):
     return [unpacked(data[o:o + s]) if s else b"" for o, s in bpe.entries(data)]
 
 
-def script_groups(number, data):
+def script_groups(number, data, original):
     """Runs of text instructions that belong together: [(bytes, [(offset in bytes, id, text)])]."""
     _count, slots, code = tak.parse(data)
+    named = {new.off: old.off for new, old in zip(code, tak.parse(original)[2], strict=True)}
     starts = {s for s in slots if s}
     groups, out, ids, window = [], b"", [], False
 
@@ -98,7 +100,7 @@ def script_groups(number, data):
                     raw = op(PRINT, text)
                 if ins.op == MESSAGE:  # the byte is the typing speed, frames per character
                     raw = op(MESSAGE, 1, text)
-                ids.append((len(out) + len(raw) - len(text), f"{number:03d}:{ins.off:04x}", text))
+                ids.append((len(out) + len(raw) - len(text), f"{number:03d}:{named[ins.off]:04x}", text))
                 window = window or ins.op in (NAME, MESSAGE)
                 out += bytes(raw)
                 if ins.op in (PRINT, MESSAGE) and not text.rstrip(b"\0").endswith(b"_"):
@@ -111,15 +113,16 @@ def script_groups(number, data):
     return groups
 
 
-def exe_strings(exe):
-    data, out = exe.read_bytes(), []
+def exe_strings(exe, original):
+    """The original's Japanese strings as `exe` has them: a build keeps their addresses."""
+    data, new, out = original.read_bytes(), exe.read_bytes(), []
     for at, stop in EXE_TEXT:
         while at < stop:
             end = data.index(b"\0", at)
             text = data[at:end]
             try:
                 if len(text) > 1 and any(ord(c) > 0x7F for c in text.decode("cp932")):
-                    out.append((f"exe:{(at + EXE_BASE) & 0xFFFFFF:06X}", text + b"\0"))
+                    out.append((f"exe:{(at + EXE_BASE) & 0xFFFFFF:06X}", new[at:new.index(b"\0", at) + 1]))
             except UnicodeDecodeError:
                 pass
             at = end + 1
@@ -136,13 +139,17 @@ def names(tables):
     return out
 
 
-def all_groups(tree):
-    groups = []
-    for i, data in enumerate(entries(tree / "DATA/TALK.BPE")):
+def all_groups(build):
+    tree, groups = disc.tree(1), []
+
+    def file(path):
+        new = ROOT / "work/build" / (build or "-") / path
+        return new if new.is_file() else tree / (disc.EXE[1] if path == "EXE" else path)
+
+    for i, (data, old) in enumerate(zip(entries(file("DATA/TALK.BPE")), entries(tree / "DATA/TALK.BPE"), strict=True)):
         if data:
-            groups += script_groups(i + 1, data)
-    exe = next(tree.glob("SLPS_*"))
-    for name, text in exe_strings(exe) + names(entries(tree / "DATA/STATUS.BPE")):
+            groups += script_groups(i + 1, data, old)
+    for name, text in exe_strings(file("EXE"), tree / disc.EXE[1]) + names(entries(file("DATA/STATUS.BPE"))):
         out = op(WINDOW, 3)
         show = op(PRINT, text)
         groups.append((out + show + PAUSE + op(CLOSE), [(len(out) + len(show) - len(text), name, text)]))
@@ -185,11 +192,10 @@ def main():
     ap.add_argument("ids", nargs="*")
     ap.add_argument("--out", type=Path, default=ROOT / "work/qa/view")
     ap.add_argument("--jobs", type=int, default=6)
-    ap.add_argument("--cue", type=Path)
-    ap.add_argument("--tree", type=Path)
+    ap.add_argument("--build", choices=("en", "marker", "qa"))
     args = ap.parse_args()
-    tree, cue = args.tree or disc.tree(1), args.cue or disc.cue(1)
-    groups = [g for g in all_groups(tree)
+    cue = ROOT / f"build/backguiner_{args.build}_disc1.cue" if args.build else disc.cue(1)
+    groups = [g for g in all_groups(args.build)
               if not args.ids or any(name.startswith(tuple(args.ids)) for _o, name, _t in g[1])]
     if not groups:
         sys.exit("no string has such an id")
@@ -218,7 +224,8 @@ def main():
         shutil.rmtree(d / "run", ignore_errors=True)
         code = run_cmd([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(cue), "--out", str(d / "run"),
                         "--frames", str(FRAMES), "--script", str(ROOT / "tools/debug/warp.lua"), "--var", "SCENE='view'",
-                        "--var", f"VIEW='{(d / 'block.lua').resolve().as_posix()}'"], d / "emu.txt", 240)
+                        "--var", f"VIEW='{(d / 'block.lua').resolve().as_posix()}'",
+                        "--var", "BOXES=1"], d / "emu.txt", 240)
         log = d / "run/log.txt"
         return code or (0 if log.is_file() and "VIEW END" in log.read_text(encoding="utf-8", errors="replace") else 3)
 

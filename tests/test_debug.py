@@ -19,7 +19,7 @@ class ViewerTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tree = disc.tree(1)
-        cls.groups = view.all_groups(cls.tree)
+        cls.groups = view.all_groups(None)
 
     def test_every_script_string_has_an_id(self):
         want = set()

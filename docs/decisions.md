@@ -18,3 +18,6 @@ D1-D9 come from the owner's standing answers for unattended runs (harness prompt
 | D8 | 2026-12-23 | Review agent | agent[:model[:effort]] | `claude:claude-opus-5-6:high`, through the skill's `scripts/review_agent.py` (harness setting). |
 | D9 | 2026-12-23 | Publishing | - | Commit and push to main. Never run `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
 | D10 | 2026-12-23 | Title spelling | BackGuiner (dump name), Back Guiner (in-game logo) | Back Guiner: the English logo at the end of the game (`MOV035`) is official (D2). The repo and file names keep the dump spelling. |
+| D11 | 2026-12-23 | Font (pre-approved) | the game's 8 px font, a new proportional font, a third-party font | Proportional font made from the game's own letters (`docs/fonts.md`): keeps the look, fits about 50 letters a line, no licence. |
+| D12 | 2026-12-23 | Tight boxes (pre-approved, D4) | shorten, widen | Widen the windows and columns in the engine (`docs/re/engine.md` §Wider windows). Only the rows 8 px apart (level, HP, page) keep the game's 8 px capitals. |
+| D13 | 2026-12-23 | Typing speed (pre-approved) | same per letter, faster | A letter waits 3/8 of a Japanese character: a full box takes as long as in the original. |

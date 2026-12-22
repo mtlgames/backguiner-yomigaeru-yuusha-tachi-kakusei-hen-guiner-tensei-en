@@ -1,14 +1,14 @@
 id	box	speaker	en	jp
-107:036b	win6			陸上自衛隊 研究施設 
+107:036b	place			陸上自衛隊 研究施設 
 107:061e	caption			警備室
 107:0632	win1			DOR1[wait]
-107:0647	win1			１Ｆ
+107:0647	caption			１Ｆ
 107:065c	caption			事務室
 107:0670	win1			DOR2[wait]
-107:0685	win1			１Ｆ
+107:0685	caption			１Ｆ
 107:069a	caption			正面玄関
 107:06b0	win1			DOR3[wait]
-107:06c5	win1			１Ｆ
+107:06c5	caption			１Ｆ
 107:06fe	caption			１Ｆ
 107:074d	caption			１Ｆ
 107:079d	caption			１Ｆ

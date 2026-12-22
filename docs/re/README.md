@@ -14,6 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | `archives.md` | disc contents, `.BPE`/`.PAC` archives, `BPEver` compression, memory buffers, free space | verified; free space is candidates only |
 | `text.md` | text drawing, control codes, fonts, EXE strings, `STATUS.BPE` names | verified |
+| `engine.md` | the English text engine: font, codes, hooks, new RAM, marker discs | verified |
 | `debug.md` | debug tool, game flow, event variables, more script opcodes, unit records, save format | verified |
 | `scripts.md` | `TALK.BPE` event scripts: format, text opcodes, branch offsets | verified |
 | `graphics.md` | image formats and the graphics-text survey (G1-G19) | verified; survey limits listed there |

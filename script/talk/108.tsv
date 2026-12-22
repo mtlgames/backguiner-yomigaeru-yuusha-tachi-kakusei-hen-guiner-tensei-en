@@ -1,12 +1,12 @@
 id	box	speaker	en	jp
-108:036b	win6			陸上自衛隊 研究施設 
+108:036b	place			陸上自衛隊 研究施設 
 108:064b	caption			メインコンピュータ端末
 108:066f	win1			メインコンピュータ端末[n]１Ｆの装甲シャッターＯＮ[wait]
-108:06bf	win1			５Ｆ
+108:06bf	caption			５Ｆ
 108:06d4	caption			コンピュータルーム
 108:06f4	win1			DOR1[wait]
-108:0709	win1			５Ｆ
+108:0709	caption			５Ｆ
 108:071e	caption			メインコンピュータルーム
 108:0744	win1			DOR2[wait]
-108:0759	win1			５Ｆ
+108:0759	caption			５Ｆ
 108:0798	caption			５Ｆ

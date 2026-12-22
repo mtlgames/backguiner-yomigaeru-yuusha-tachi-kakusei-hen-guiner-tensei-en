@@ -34,8 +34,8 @@ Glyph lookup is the function ending at 800240E0:
 - 16 px: BIOS ROM (`Krom2RawAdd`, one call at 800240D0).
 - Advance is the cell width; there is no width table. Characters 8 px wide at a window's 12 px cell sit on the baseline.
 
-The message window is about 300 px wide: 24 full-width characters or 36 half-width ones per line. Plan for phase 5: a
-proportional font through `putchar`, which every text passes.
+The message window is 288 px wide: 24 full-width characters per line, three lines. The English engine adds a proportional
+font and moves the strings (`engine.md`); every window's size is in `docs/boxes.tsv`.
 
 ## Strings in the EXE (about 700, 7,300 characters) - verified by scan and `tools/exerefs.py`
 - File 0x0800-0x4400 (80010000-80013C00): menus, battle quotes, prompts, objectives, stage list, memory card.

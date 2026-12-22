@@ -21,6 +21,18 @@ ARG = {name: "$" + char for char, name in DOLLAR_ARG.items()} | {"c": "#"}
 
 TOKEN = re.compile(r"\[[^\]\n]*\]")
 
+# Codes of the English engine (tools/asm/engine.asm); the original text has none of these bytes.
+FIXED["[vwf]"], FIXED["[mono]"] = "\x01", "\x02"  # proportional font on, off
+NUMBER = {"x": 3, "str": 4}  # [x:120] pen to pixel 120 of the window; [str:7] inserts string 7 of the engine's table
+FIELD = re.compile(r"%[-\d.]*[a-z%]")  # a printf field
+ENGINE = {1: "[vwf]", 2: "[mono]"} | {n: name for name, n in NUMBER.items()}
+
+
+def number_code(name: str, value: int) -> bytes:
+    if not 0 <= value < 1024:
+        raise ValueError(f"[{name}:{value}]: 0 to 1023")
+    return bytes((NUMBER[name], 0x60 | value >> 5, 0x60 | value & 31))  # argument bytes no text routine reacts to
+
 
 def decode(raw: bytes) -> str:
     """A string without its zero. Bytes that are neither text nor a known code come out as [XX]."""
@@ -44,6 +56,10 @@ def decode(raw: bytes) -> str:
             text = "[&]"
         elif char in FLAGS:
             text = f"[{FLAGS[char]}]"
+        elif raw[p] in (1, 2):
+            text = ENGINE[raw[p]]
+        elif raw[p] in (3, 4) and all(b & 0xE0 == 0x60 for b in raw[p + 1:p + 3]) and p + 2 < len(raw):
+            text, size = f"[{ENGINE[raw[p]]}:{(raw[p + 1] & 31) << 5 | raw[p + 2] & 31}]", 3
         elif " " <= char <= "}" and char not in SPECIAL or char == "~":
             text = char
         elif "\xa1" <= char <= "\xdf":
@@ -77,6 +93,8 @@ def encode(text: str) -> bytes:
                 out += FIXED[token].encode("ascii")
             elif arg and name in ARG and (len(arg) == 1 and arg in HEX or token == "[c:%c]"):
                 out += (ARG[name] + arg).encode("ascii")
+            elif name in NUMBER and arg.isascii() and arg.isdigit():
+                out += number_code(name, int(arg))
             elif re.fullmatch(r"\[[0-9A-F]{2}\]", token) and token != "[00]":
                 out.append(int(name, 16))
             else:
@@ -94,6 +112,20 @@ def encode(text: str) -> bytes:
             except UnicodeEncodeError:
                 raise ValueError(f"no Shift-JIS code for {char!r} in {text!r}") from None
     return bytes(out)
+
+
+def english(text: str) -> str:
+    """English as it goes to encode(): every line that the engine wouldn't draw in the proportional font by itself gets
+    [vwf] in front. It starts a string in that font if it has a lowercase letter, and a menu splits its string into
+    lines first, so the rule is per line. After [mono] nothing is added until [vwf]."""
+    lines, mono = text.split("[n]"), False
+    for n, line in enumerate(lines):
+        words = FIELD.sub("", plain(line))
+        if not mono and not line.startswith("[mono]") and not re.search("[a-z]", words) and plain(line).strip():
+            lines[n] = "[vwf]" + line
+        for token in TOKEN.findall(line):
+            mono = token == "[mono]" if token in ("[mono]", "[vwf]") else mono
+    return "[n]".join(lines)
 
 
 def plain(text: str) -> str:

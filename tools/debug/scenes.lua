@@ -56,9 +56,11 @@ for n = 1, 10 do
   S["talk" .. n] = { stage = n, shows = "@02BBA8", hold = 150 }  -- the first line of the battle: a speaker name is drawn
   S["battle" .. n] = { stage = n, quiet = true, hold = 330 }
 end
-S.talk6.frame = function(G)  -- nobody speaks before turn 3: turn 1 jumps (from 6AA of the stage's script) to its event
-  local at = G.u32(0x8006A630) + 0x6B2
-  if G.u16(0x8006A51C) == 6 and G.u16(at) == 0x6FF then G.w16(at, 0x70E) end
+S.talk6.frame = function(G)  -- nobody speaks before turn 3: turn 1 jumps to its event
+  -- Entry point 210 starts with "if turn 2 ... jump A", "if turn 3 jump B": A = B. By entry point, as builds move offsets.
+  local base = G.u32(0x8006A630)
+  local at = base + G.u16(base + 8 + 210 * 2)
+  if G.u16(0x8006A51C) == 6 and G.u8(at) == 0x17 and G.u8(at + 10) == 0x14 then G.w16(at + 8, G.u16(at + 18)) end
 end
 
 -- Battle with enemies beside the unit under the cursor (stage 4: Baisch at 35,21), full burning and synchro, 1 EXP short.
@@ -113,6 +115,8 @@ S.songs = on(S.options, "400 down;60 circle", "exe:012B68")
 S.songs2 = on(S.songs, "100 right", "exe:012B58")
 S.songs3 = on(S.songs2, "100 right", "exe:012B58")
 
+S.equip_note = on(S.equip, "400 up;40 up", "exe:0137FC")
+S.equip_prompt = on(S.equip, "400 circle", "exe:013828")
 S.unit_menu = on(S.battle4, "600 circle", "exe:013634")
 S.unit_move = on(S.unit_menu, "100 circle", nil, after(30))
 S.weapons = on(S.unit_menu, "60 down;60 circle", "exe:0134E8")
@@ -122,7 +126,7 @@ S.status_pilot = on(S.status, "100 left", "exe:013594")
 S.unit_list = on(S.battle4, "600 triangle", "exe:013650")
 S.system = on(S.battle4, "600 cross", "exe:013364")
 S.save = on(S.system, "60 down;40 down;60 circle", "exe:012760")
-S.saved = on(S.save, "400 circle", "exe:01239C")
+S.saved = on(S.save, "400 circle*20", "exe:01239C")  -- held: the screen misses short presses while it checks the card
 S.config = on(S.system, "60 down;40 down;40 down;60 circle", "exe:013330")
 S.config_sound = on(S.config, "60 circle", "exe:01327C")
 S.config_voice = on(S.config, "60 down;60 circle", "exe:01324C")
@@ -132,6 +136,9 @@ S.ai_attack = on(S.system, "60 up;60 up;60 circle", "exe:0133A8")
 S.map = on(S.battle4, "600 start", nil, after(60))
 S.enemy_turn = on(S.fight, "600 cross;60 up;60 circle", "exe:013B94", { hold = 40 })  -- an attack on several units
 S.enemy_hit = on(S.enemy_turn, "", "exe:0138A8", { hold = 20 })
+S.turn_over = on(S.fight, "", "exe:0131BC", { hold = 40, frame = function(G)  -- turn 1000 is the last
+  if G.u16(0x8006A51C) == 4 then G.w16(G.var(0x83), 1000) end
+end })
 S.end_turn = on(S.battle4, "", "exe:0133E8", { frame = function(G)  -- every unit has acted
   for _, u in ipairs(G.units(0)) do G.w8(u + 0x2A, bit.bor(G.u8(u + 0x2A), 2)) end
 end })
@@ -148,12 +155,17 @@ for n = 1, 10 do  -- the same window for every stage, without its battle
   S["goal" .. n] = { code = code(op(0x44, 0), op(0x3A, 100, 1), op(0x0E, { 0x85, var = true }, n),
                      op(0x0E, { 0x83, var = true }, 1), op(0x05, n, 0xFA)), ok = goal_drawn(n).ok }
 end
+S.goal7_child = { code = S.goal7.code, ok = S.goal7.ok, frame =function(G) G.set_flag(534, true) end }  -- after the rescue
 S.goal9 = on(S.battle9, "600 cross;60 down;60 circle", nil, goal_drawn(9))  -- pans over the map first: needs the battle
 
 -- Attacks of stage 4's Baisch on the enemy to the left: weapon list row, then the pointer.
 local AIM = "60 left*12;20 down*6"
 S.forecast = on(S.fight, "600 circle;60 down;60 circle;60 circle;" .. AIM, "exe:013B6C")
 S.attack = on(S.forecast, "60 circle;120 circle", "exe:013968")
+-- A string in a box that is on screen anyway ("swap" of warp.lua): what decides whether the game shows it is rare.
+S.quote = on(S.forecast, "60 circle;120 circle", "exe:010420", { swap = { 0x80013968, 0x80010420 } })
+S.weapon_note = on(S.unit_menu, "60 down;60 circle", "exe:010370", { swap = { 0x800134B4, 0x80010370 } })
+S.weapon_cost = on(S.equip, "", "exe:06A374", { swap = { 0x8006A380, 0x8006A374 } })
 S.exp = on(S.forecast, "60 circle;120 circle", "exe:013880")
 S.level_up = on(S.forecast, "60 circle;120 circle", "exe:01388C")
 S.destroy = on(S.kill, "600 circle;60 down;60 circle;60 circle;" .. AIM .. ";60 circle;120 circle", "exe:01388C")
@@ -161,6 +173,12 @@ S.forecast_mind = on(S.fight, "600 circle;60 down;60 circle;60 down;60 circle;" 
 S.attack_mind = on(S.forecast_mind, "60 circle;120 circle", "exe:013948")
 S.repair = on(S.fight, "600 circle;60 down;60 circle;60 down;40 down;40 down;60 circle", "exe:013B80")
 S.repaired = on(S.repair, "60 circle;120 circle", "exe:01388C")
+-- The screen before a transformed hero's special attack or healing: no hero here, so the test is skipped, a chant given.
+S.chant = on(S.forecast, "60 circle;120 circle", "exe:013AFC", { hold = 150, frame = function(G)
+  if G.u32(0x8003E548) == 0x10400039 then G.w32(0x8003E548, 0) end           -- beqz: this attack is a special one
+  if G.u32(0x80041068) == 0x1040004F then G.w32(0x80041068, 0) end           -- beqz: this attack has a chant
+  if G.u32(0x80041094) == 0x02308021 then G.w32(0x80041094, 0x24100002) end  -- number of the chant and its picture
+end })
 local ROW5 = "600 circle;60 down;60 circle;60 down;40 down;40 down;40 down"
 S.burning = on(S.fight, ROW5 .. ";40 down", nil, after(30))
 S.burnt = on(S.burning, "60 circle;120 circle", nil, after(120))
@@ -181,7 +199,8 @@ end })
 S.opening = { title = true, opening = true, hold = 1, ok = function(G, n) return n > 1700 and not G.drawn["exe:012B40"] end }
 S.disc_prompt = { native = true, wrong_disc = true, shows = "@023C38" }  -- disc 1: a new game asks for disc 2
 S.save_clear = on(S.win, "1100 circle", "exe:012760")
-S.saved_clear = on(S.save_clear, "500 circle", "exe:01239C", { hold = 120 })
+S.saved_clear = on(S.save_clear, "500 circle*20", "exe:01239C", { hold = 120 })
+S.saved_list = on(S.saved_clear, "700 circle*20", "exe:012730", { hold = 60 })  -- the list again, now with a save in it
 S.retry = on(S.lose, "", "exe:013118")
 S.record = on(S.win, "", "exe:013164")
 

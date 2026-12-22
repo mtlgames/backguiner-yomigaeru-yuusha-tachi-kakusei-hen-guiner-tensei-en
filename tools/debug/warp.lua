@@ -56,10 +56,13 @@ local function entry_range(slot, n)  -- file offsets from entry point n to the n
   return lo, hi
 end
 
--- Draw log: the entry of each text routine jumps through a stub that puts { string, caller } in a ring in RAM.
+-- Draw log: the entry of each text routine jumps through a stub that puts { string, caller, words +4, +8, +C and +14 of
+-- the window: x y, w h, pen, cell and line height } in a ring in RAM (32 bytes an entry). The ring is in heap that the
+-- game never uses, above its one block of 0x140000 bytes; so it is in the English build (tools/engine.py, LIMIT).
+-- --var BOXES=1 logs each new place a string is drawn at: B <id> <caller> <x> <y> <w> <h> <pen x> <pen y> <cell> <line>
 -- --var "SWAP={0x8006A210,0x80010504}" draws the second string wherever the game draws the first: any EXE string in any
 -- of the game's own boxes.
-local RING, RING_POS, RING_SIZE = 0x8000D000, 0x8000C020, 0x800
+local RING, RING_POS, RING_SIZE = 0x801F0000, 0x8000C020, 0x4000
 local SWAP_FROM, SWAP_TO = 0x8000C028, 0x8000C02C
 local TEXT_ROUTINES = {  -- address, argument holding the string (4 = $a0, 5 = $a1)
   { 0x80025E84, 5 },  -- print(window, string)
@@ -67,11 +70,17 @@ local TEXT_ROUTINES = {  -- address, argument holding the string (4 = $a0, 5 = $
   { 0x800267D0, 5 },  -- typed message (script op 58)
   { 0x80027804, 5 },  -- menu(count, items, cursor)
 }
+-- --var GLYPHS=1 (builds only: the original draws too many) logs the game's own 2-byte characters, which English text
+-- doesn't use: J <Shift-JIS code> <the string drawn last>
+if GLYPHS then TEXT_ROUTINES[5] = { 0x8002596C, 5 } end  -- putchar(window, code)
 local function patch_text_log()
   w32(RING_POS, 0)
-  w32(SWAP_FROM, SWAP and SWAP[1] or 0); w32(SWAP_TO, SWAP and SWAP[2] or 0)
+  local swap = SWAP or scene.swap or { 0, 0 }
+  w32(SWAP_FROM, swap[1]); w32(SWAP_TO, swap[2])
   for i, r in ipairs(TEXT_ROUTINES) do
-    local at, stub = r[1], STUB + 0x80 * i
+    local at, stub = r[1], STUB + 0x100 * i
+    local window = { 0x3C0E8007, 0x8DCEA184, 0 }        -- lw $t6, 0x8006A184: the current window
+    if i == 1 or i == 5 then window ={ 0x00807021, 0, 0 } end    -- move $t6, $a0
     local code = {
       0x3C188001,                       -- lui $t8, 0x8001
       0x8F0FC028, 0,                    -- lw $t7, SWAP_FROM
@@ -79,10 +88,15 @@ local function patch_text_log()
       0x8F0FC02C, 0,                    -- lw $t7, SWAP_TO
       0x01E00025 + r[2] * 0x800,        -- move string, $t7
       0x8F19C020, 0,                    -- lw $t9, RING_POS
-      0x03197821,                      -- addu $t7, $t8, $t9
-      0xADE0D000 + r[2] * 0x10000,      -- sw string, RING($t7)
-      0xADFFD004,                       -- sw $ra, RING + 4($t7)
-      0x27390008, 0x333907FF,           -- $t9 = ($t9 + 8) % RING_SIZE
+      0x3C0F801F, 0x01F97821,           -- $t7 = RING + $t9
+      0xADE00000 + r[2] * 0x10000,      -- sw string, 0($t7)
+      0xADFF0004,                       -- sw $ra, 4($t7)
+      window[1], window[2], window[3],
+      0x8DCD0004, 0x8DCC0008,           -- lw $t5, 4($t6); lw $t4, 8($t6)
+      0xADED0008, 0xADEC000C,           -- sw $t5, 8($t7); sw $t4, 0xC($t7)
+      0x8DCD000C, 0x8DCC0014,
+      0xADED0010, 0xADEC0014,
+      0x27390020, 0x33393FFF,           -- $t9 = ($t9 + 32) % RING_SIZE
       0xAF19C020,                       -- sw $t9, RING_POS
       u32(at), u32(at + 4),             -- the two instructions the jump replaces
       0x08000000 + bit.band(at + 8, 0x0FFFFFFF) / 4, 0,
@@ -95,14 +109,17 @@ end
 -- Name of a string address: "exe:012B1C", "030:0314" (TALK entry:offset), or nil for text built in RAM.
 local function text_id(a)
   if a >= 0x80010000 and a < 0x8006A800 then return string.format("exe:%06X", a % 0x1000000) end
+  local best, id  -- the nearest buffer below: they are 0x5000 bytes apart in the original, 0x7C00 in a build
   for slot = 0, 1 do
     local base = u32(SCRIPT_PTR + slot * 4)
-    if base > 0x80000000 and a >= base and a < base + 0x5000 then
-      return string.format("%03d:%04x", u16(SCRIPT_NO + slot * 2), a - base)
+    if base > 0x80000000 and a >= base and a < base + 0x7C00 and base > (best or 0) then
+      best, id = base, string.format("%03d:%04x", u16(SCRIPT_NO + slot * 2), a - base)
     end
   end
+  return id
 end
 local patched, warped, started, last_pos, last_ok, since = false, false, false, "", nil, nil
+local boxes, last_id = {}, "-"
 local ring_read, drawn = 0, {}  -- drawn: text id, or @<address the call returns to> -> last frame
 G.drawn = drawn
 local function read_text_log(n)
@@ -110,12 +127,23 @@ local function read_text_log(n)
   while ring_read ~= pos do
     local caller = string.format("@%06X", u32(RING + ring_read + 4) % 0x1000000)
     local id = text_id(u32(RING + ring_read)) or "ram" .. caller
-    do
+    local code = u32(RING + ring_read)
+    if code < 0x10000 then  -- from putchar
+      local line = code > 0xFF and string.format("J %04X %s", code, last_id)
+      if line and not boxes[line] then boxes[line] = true; L.log(line) end
+    else
+      last_id = id
       if not drawn[id] or n - drawn[id] > 60 then L.log(string.format("S %d %s %s", n, id, caller)) end
       drawn[id], drawn[caller] = n, n
       if warped and scene.on_text then scene.on_text(id) end
     end
-    ring_read = (ring_read + 8) % RING_SIZE
+    if BOXES and code >= 0x10000 then
+      local w = RING + ring_read
+      local box = string.format("B %s %s %d %d %d %d %d %d %d %d", id, caller, u16(w + 8), u16(w + 10), u16(w + 12), u16(w + 14),
+                                u16(w + 16), u16(w + 18), u8(w + 22), u8(w + 23))
+      if not boxes[box] then boxes[box] = true; L.log(box) end
+    end
+    ring_read = (ring_read + 32) % RING_SIZE
   end
 end
 

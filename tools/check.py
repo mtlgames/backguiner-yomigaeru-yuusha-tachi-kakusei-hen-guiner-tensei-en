@@ -2,7 +2,7 @@
 
     python -X utf8 tools/check.py [TEST ...]      # e.g. test_rom: only those, side by side
 
-Runs every tests/test_*.py in its own process, several at once, beside `batches.py lint` once that exists.
+Runs every tests/test_*.py in its own process, several at once, beside the lints: `fit.py --text` (widths) and `batches.py lint` once that exists.
 Each job's output is printed only when it fails. Exit 1 on any failure, or when no test ran.
 Tests that need the original discs skip themselves when rom/ is missing.
 """
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKERS = max(2, min(6, (os.cpu_count() or 4) // 2))
-LINTS = (["tools/batches.py", "lint"],)
+LINTS = (["tools/batches.py", "lint"], ["tools/fit.py", "--text"])
 
 
 def run(job):
