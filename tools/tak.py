@@ -87,6 +87,43 @@ def targets(ins: Ins) -> list[int]:
     return []
 
 
+def build(data: bytes, new: dict[int, bytes]) -> bytes:
+    """The script with the strings of the instructions at the offsets in `new` replaced (bytes without the final zero).
+
+    Lengths, entry points, branch targets and the header size follow. The 0x5000-byte buffer is the caller's matter.
+    """
+    count, slots, code = parse(data)
+    at = {i.off: i for i in code}
+    if bad := [f"{o:#x}" for o in new if o not in at or at[o].op not in TEXT_OPS]:
+        raise ValueError(f"no text instruction at {bad}")
+    if bad := [f"{o:#x}" for o, s in new.items() if len(s) < 2 or 0 in s]:
+        raise ValueError(f"a string needs 2 bytes or more and no zero inside: {bad}")
+    moved, pos = {}, CODE
+    for i in code:
+        moved[i.off] = pos
+        pos += i.length + (len(new[i.off]) + 1 - len(i.args[-1][1]) if i.off in new else 0)
+    if pos > 0xFFFF:
+        raise ValueError(f"script grows to {pos:#x} bytes: offsets are 16-bit")
+    out = bytearray(MAGIC + struct.pack("<HH", pos, count))
+    out += struct.pack(f"<{SLOTS}H", *(moved[s] if s else 0 for s in slots))
+    for i in code:
+        if i.op == 0:
+            out.append(0)
+            continue
+        jumps, width = targets(i), (len(i.args) + 7) // 8
+        body = bytearray()
+        for n, (kind, value) in enumerate(i.args):
+            if kind == "s":
+                body += new[i.off] + b"\0" if i.off in new else value
+            elif kind == "b":
+                body.append(value)
+            else:
+                body += struct.pack("<H", moved[value] if n in jumps and value >= 0x100 else value)
+        maps = data[i.off + 4:i.off + 4 + width * 2]
+        out += struct.pack("<BBH", i.op, len(i.args), 4 + len(maps) + len(body)) + maps + body
+    return bytes(out)
+
+
 def show(arg) -> str:
     kind, value = arg
     if kind == "s":

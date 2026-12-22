@@ -1,0 +1,12 @@
+id	box	speaker	en	jp
+033:0244	win6			リゴルズの地底基地
+033:028e	win6			グローベックスの研究室
+033:02e4	talk	ヤタ		[pause]グローベックスよ。[pause]人間より奪った、[pause][pause][n]例の機甲兵とやらの改造は進んでいるのですか？[wait]
+033:036b	talk	グローベックス		[pause]はい、[pause]順調に進んでおりますとも。[pause]ヤタ殿に合わせた[n]調整が済めば、[pause]いつでも使えますぞ。[pause]ヒッヒッヒ。[wait]
+033:03fa	talk	ヤタ		[pause]結構。[pause][pause][pause]ところで、頼んでおいたもう一つのものは[n]どうなのですか？[wait]
+033:0470	talk	グローベックス		[pause]はい、[pause]そちらも８割がたできております。[n]こちらへどうぞ。[wait]
+033:0526	talk	グローベックス		ヤタ殿から渡された、[pause]例の細胞片は[pause]非常に[n]興味深いものですな。[wait]
+033:0598	talk	グローベックス		[pause]この強靭な生命力、[pause][pause]人間形態から妖魔形態への変異が[n]可能な点、[pause][pause]普通のリゴルズではありますまい？[wait]
+033:0623	talk	ヤタ		ふっ、[pause][pause]いいではありませんか。[pause][pause]これが何者であろうと[pause][n]お前の関知するところではないでしょう。[wait]
+033:06aa	talk	ヤタ		それよりも、この件は、[pause][pause]ギジュウ殿やジュリ殿にも[n]内密に…。[pause][pause]いいですね。[wait]
+033:0728	talk	グローベックス		[pause]はい、[pause]わかっておりますとも。[n]イーヒッヒッヒッヒ。[wait]

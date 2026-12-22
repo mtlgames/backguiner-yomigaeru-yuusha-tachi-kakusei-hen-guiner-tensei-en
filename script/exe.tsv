@@ -1,0 +1,486 @@
+id	box	speaker	en	jp
+exe:01007C	map			[clear]全体マップ[half] 1/%d
+exe:0101D4	disc			ＤＩＳＣが違います
+exe:010204	disc			[clear]ＤＩＳＣをチェックしています
+exe:010224	disc			[clear]ＤＩＳＣが違います
+exe:01023C	disc			[clear]ＤＩＳＣが入っていません
+exe:010258	disc			[clear]ＤＩＳＣが正しくセットされていません
+exe:010280	disc			[clear]ＤＩＳＣが異常です
+exe:010298	disc			[n]ＤＩＳＣを入れ直してください
+exe:0102B8	disc			[clear][half]ＤＩＳＣをバックガイナー %s の[n]ＤＩＳＣ [wide]%d[/wide]に交換してください
+exe:0102FC	disc			[clear]ＤＩＳＣが違います[n]これはＤＩＳＣ[half] [/half][wide]%d[/wide]です
+exe:01032C	disc			[clear]ＤＩＳＣ交換はキャンセルされました[n]ＤＩＳＣをチェックしています
+exe:010370	weapon_note			敵が隣接すると自爆する
+exe:010388	weapon_note			地雷の敷設を行う
+exe:01039C	chapter			Ｐ兵器の秘密
+exe:0103AC	chapter			ヤタの挑戦
+exe:0103B8	chapter			秘められた力
+exe:0103C8	chapter			陸自の機甲兵
+exe:0103D8	chapter			ジュリ復活
+exe:0103E4	chapter			特機隊出動
+exe:0103F0	chapter			ガイナー覚醒
+exe:010400	chapter			死鬼龍マサミツ
+exe:010410	chapter			妖魔リゴルズ
+exe:010420	quote	soldier: withdraws		損傷率９０％を越えました[n]機体を捨て脱出します！
+exe:010450	quote	soldier: can't move		なんてこった！[n]機体が動かんとは！
+exe:010474	quote	soldier: heavy damage		うわぁぁ！[n]増援を…増援をお願いします！
+exe:01049C	quote	soldier: more damage		うぐっ！[n]ダメージが大きすぎる
+exe:0104BC	quote	soldier: light damage		ふん！この程度で！
+exe:0104D0	quote	soldier: special attack		出力全開！突撃します
+exe:0104E8	quote	soldier: withdraws		申し訳ありません[n]撤退します
+exe:010504	quote	soldier: can't move		しまった！[n]機体が動きません！
+exe:010524	quote	soldier: heavy damage		うわぁ！[n]これ以上は機体がもたない
+exe:010548	quote	soldier: more damage		ぐっ、まずい！
+exe:010558	quote	soldier: light damage		大丈夫です[n]まだいけます！
+exe:010574	quote	ルシータ: special attack		本当の力ってものを見せてあげるよ！
+exe:010598	quote	ルシータ: withdraws		おのれぇぇぇぇ[n]人間どもぉぉぉ！
+exe:0105B8	quote	ルシータ: can't move		この私を止めるとは[n]やるねぇ
+exe:0105D4	quote	ルシータ: heavy damage		やってくれたね[n]このまますませないよ！
+exe:0105FC	quote	ルシータ: more damage		ほう[n]思ったよりやるじゃないか
+exe:01061C	quote	ルシータ: light damage		残念だが、効かないね
+exe:010634	quote	モリマサ: special attack		マサミツやヤタとの違いを見せてくれる！
+exe:01065C	quote	モリマサ: withdraws		おのれぇぇぇ！[n]これで勝ったと思うなぁぁ！
+exe:010688	quote	モリマサ: can't move		おのれ、姑息な手を…
+exe:0106A0	quote	モリマサ: heavy damage		ぬぉぉぉ、オレは負けぬ
+exe:0106B8	quote	モリマサ: more damage		ほう[n]このオレに傷を負わせるとは…
+exe:0106DC	quote	モリマサ: light damage		はぁっはっはっは[n]効かぬわ！
+exe:0106F8	quote	ジュリ: special attack		そうね、今度はアタシが攻めに回る番ね
+exe:010720	quote	ジュリ: withdraws		アァァァァ[n]身体が…身体がぁぁぁ！
+exe:010744	quote	ジュリ: can't move		フーン、アタシを動けなくして[n]どうする気なの
+exe:010770	quote	ジュリ: heavy damage		あんっ[n]ちょっと遊びすぎたかしら
+exe:010790	quote	ジュリ: more damage		アラ、おネエサン[n]本気になっちゃうわよ
+exe:0107B8	quote	ジュリ: light damage		その程度ではダメよ[n]子猫チャン
+exe:0107D8	quote	ギジュウ: special attack		貴様達、このワシを怒らせたことを後悔させてやる！
+exe:01080C	quote	ギジュウ: withdraws		あり得ぬ[n]このワシが敗れるなど…
+exe:01082C	quote	ギジュウ: can't move		この身体を封じるとは[n]ほめてやろう
+exe:010850	quote	ギジュウ: heavy damage		グォォォ、ワシは負けぬ！
+exe:01086C	quote	ギジュウ: more damage		こんな傷など[n]どうという事はない！
+exe:010890	quote	ギジュウ: light damage		その程度か、人間ども！
+exe:0108A8	quote	グローベックス: special attack		イーヒッヒッヒッヒ、科学の力じゃよ
+exe:0108CC	quote	グローベックス: withdraws		イーヒッヒッヒッヒ[n]科学は不滅なのだぁぁ！
+exe:0108F8	quote	グローベックス: can't move		この肉体を止めたとて我が頭脳の回転を止めることはできなぁい
+exe:010934	quote	グローベックス: heavy damage		イーヒッヒッヒッヒ[n]ヒャーヒャッヒャッヒャ！
+exe:010960	quote	グローベックス: more damage		破壊なくして[n]科学の進歩はなぁぁい！
+exe:010984	quote	グローベックス: light damage		私の理論は完璧なのだ！
+exe:01099C	quote	ヤタ: special attack		死鬼龍の力、甘く見ない方がいいでしょう
+exe:0109C4	quote	ヤタ: withdraws		クッ！ここはひとまず[n]引きさがるべきですね
+exe:0109F0	quote	ヤタ: can't move		動きを止めたところで[n]どうなるものですか
+exe:010A18	quote	ヤタ: heavy damage		クッ！私はミスを犯したのか？
+exe:010A38	quote	ヤタ: more damage		チッ、この私としたことが…
+exe:010A54	quote	ヤタ: light damage		フフ、かわいいものですね
+exe:010A70	quote	マサミツ: special attack		我ら死鬼龍に授かりし力、見せてくれる！
+exe:010A98	quote	マサミツ: withdraws		おのれぇぇぇ…[n]現世で再び敗れるとは…
+exe:010AC0	quote	マサミツ: can't move		いつまでも[n]オレの動きを封じれると思うなよ
+exe:010AEC	quote	マサミツ: heavy damage		オレは負けん！負けんぞぉ！
+exe:010B08	quote	マサミツ: more damage		この程度でいい気になるなぁ！
+exe:010B28	quote	マサミツ: light damage		この程度か、カユイわ！
+exe:010B40	quote	小太郎: special attack		へへっ、ここがオイラの見せ場だぜぃ
+exe:010B64	quote	小太郎: withdraws		つーことで、後はよろしく～
+exe:010B80	quote	小太郎: can't move		はにゃぁぁ[n]おいらうごけない～
+exe:010BA0	quote	小太郎: heavy damage		ひゃぁ、おたすけ～
+exe:010BB4	quote	小太郎: more damage		おぁったったった[n]かんべんしてくれよ
+exe:010BD8	quote	小太郎: light damage		へっ！そんなん効いてないね！
+exe:010BF8	quote	勝屋 綾: special attack		うん…やってみる！
+exe:010C0C	quote	勝屋 綾: withdraws		ごめんなさい…[n]あたし…不器用で…
+exe:010C30	quote	勝屋 綾: can't move		ダメ…動けない
+exe:010C40	quote	勝屋 綾: heavy damage		そんな…もう、ダメェェー！
+exe:010C5C	quote	勝屋 綾: more damage		イタッ！…ダメ…
+exe:010C70	quote	勝屋 綾: light damage		いやっ…こないで…
+exe:010C84	quote	柏原 涼: special attack		朱鷺丸様、見てて下さい、すっごいの見せちゃいますから
+exe:010CBC	quote	柏原 涼: withdraws		まいったね[n]こんな姿見せられないよ
+exe:010CE0	quote	柏原 涼: can't move		やだなぁ[n]動けないなんてカッコわるぅ～
+exe:010D08	quote	柏原 涼: heavy damage		ヤダ！ちょっと、やめてよ！
+exe:010D24	quote	柏原 涼: more damage		大丈夫、まだやれる……かな？
+exe:010D44	quote	柏原 涼: light damage		ふんだ、痛くないね！
+exe:010D5C	quote	湊 響子: special attack		バイッシュ、行くわよ！これでキメルわ！
+exe:010D84	quote	湊 響子: withdraws		ごめんなさい、みんな[n]後方に下がらせてもらうわ
+exe:010DB4	quote	湊 響子: can't move		動けバイッシュ！お前の[n]本当の主が待っているのよ！
+exe:010DE8	quote	湊 響子: heavy damage		私は負けるわけにはいかない！
+exe:010E08	quote	湊 響子: more damage		クッ！この程度で[n]下がることはできない！
+exe:010E30	quote	湊 響子: light damage		よし、まだまだいける
+exe:010E48	quote	鈴木 舞子: special attack		よぉっし、リゴルズの皆さん！そこ動かないで下さいね
+exe:010E7C	quote	鈴木 舞子: withdraws		えーん、ごめんなさい[n]ごめんなさい、ごめんなさい
+exe:010EAC	quote	鈴木 舞子: can't move		動いて下さいよぉ～[n]えいっ、えいっ！
+exe:010ED0	quote	鈴木 舞子: heavy damage		アーン、お願い、許してぇ～
+exe:010EEC	quote	鈴木 舞子: more damage		ダメェ～、これ以上は～
+exe:010F04	quote	鈴木 舞子: light damage		あの…できれば[n]ねらわないで下さい
+exe:010F28	quote	苗場 菜々美: special attack		よーし、ひっさぁぁつ…って、なかったんでしたね
+exe:010F58	quote	苗場 菜々美: withdraws		え～[n]壊れたのあたしのせいですか？
+exe:010F7C	quote	苗場 菜々美: can't move		あれ、動かないんですか？[n]こまちゃったな
+exe:010FA4	quote	苗場 菜々美: heavy damage		ひぇ～、壊れそうです
+exe:010FBC	quote	苗場 菜々美: more damage		あいたた、まずいですね
+exe:010FD4	quote	苗場 菜々美: light damage		このくらい[n]どってことないです
+exe:010FF4	quote	宮下 絵里: special attack		いくわよ！一発で決めてあげるから
+exe:011018	quote	宮下 絵里: withdraws		ごめん、みんな[n]後ろで声援でも送ってるね
+exe:011040	quote	宮下 絵里: can't move		ダメ！[n]機体がいうことをきかない
+exe:011060	quote	宮下 絵里: heavy damage		あぁ、もうこれ以上は…
+exe:011078	quote	宮下 絵里: more damage		キャッ！[n]ちょっと、痛いじゃない！
+exe:01109C	quote	宮下 絵里: light damage		ふふっ[n]こんなの全然ヘ・イ・キ！
+exe:0110BC	quote	草加 雫: special attack		へへへ、やってやるぜ！
+exe:0110D4	quote	草加 雫: withdraws		たはは、申し訳ない[n]後はよろしくぅ～
+exe:0110F8	quote	草加 雫: can't move		えーいっ、このオンボロッ！[n]ぶんなぐってやるぅ～
+exe:011128	quote	草加 雫: heavy damage		ひぇ～、かんべんしてくれよぉ
+exe:011148	quote	草加 雫: more damage		イテテ、やっばいなぁ～
+exe:011160	quote	草加 雫: light damage		へへっ！効いてないぜ！
+exe:011178	quote	矢代 要: special attack		ふふっすぐにいかせてあげるからね
+exe:01119C	quote	矢代 要: withdraws		ソーリー、もううごけないわ
+exe:0111B8	quote	矢代 要: can't move		ダウンするには早いデス[n]まだやれるハズネ！
+exe:0111E4	quote	矢代 要: heavy damage		お願い[n]もうホントにダメなの…
+exe:011204	quote	矢代 要: more damage		あぁん！[n]そこはだめだったらぁ
+exe:011224	quote	矢代 要: light damage		ダメねぇ、その程度なの
+exe:01123C	quote	相田 ひびき: special attack		チャンスは有効に活用させてもらうわね
+exe:011264	quote	相田 ひびき: withdraws		すいません[n]後方に下がります
+exe:011280	quote	相田 ひびき: can't move		いけない[n]ここは冷静に対策を…
+exe:0112A0	quote	相田 ひびき: heavy damage		機体に深刻なダメージ[n]まずいわね…
+exe:0112C4	quote	相田 ひびき: more damage		機体にダメージ[n]戦闘続行は可能　
+exe:0112E4	quote	相田 ひびき: light damage		損傷軽微、各部異常なし
+exe:0112FC	quote	瀬川 巴: special attack		よし！今ならいけるっ！
+exe:011314	quote	瀬川 巴: withdraws		みんな、後はお願い
+exe:011328	quote	瀬川 巴: can't move		しまった！動きがとれない！
+exe:011344	quote	瀬川 巴: heavy damage		あぁっ、もたないっ！
+exe:01135C	quote	瀬川 巴: more damage		うっ……大丈夫、いけるわ！
+exe:011378	quote	瀬川 巴: light damage		この程度なら[n]どうって事はないわ
+exe:011398	quote	麻生 朱鷺丸, transformed: special attack		フッ、冷たき刃よ我が敵を斬り裂け！
+exe:0113BC	quote	麻生 朱鷺丸, transformed: withdraws		おのれ！ここまでか…
+exe:0113D4	quote	麻生 朱鷺丸, transformed: can't move		クッ！[n]身体よ、いうことをきいてくれっ！
+exe:0113FC	quote	麻生 朱鷺丸, transformed: heavy damage		グッ！[n]私は倒れるわけにはいかない
+exe:011420	quote	麻生 朱鷺丸, transformed: more damage		クッ！やるなっ！
+exe:011434	quote	麻生 朱鷺丸, transformed: light damage		フン！効いてないっ！
+exe:01144C	quote	麻生 鈴音, transformed: special attack		大地に眠る大いなる力……その力を私に！
+exe:011474	quote	麻生 鈴音, transformed: withdraws		慎様、鈴音は[n]お役に立てませんでした
+exe:011498	quote	麻生 鈴音, transformed: can't move		お母さま[n]鈴音に闇の呪縛を解き放つ力を…
+exe:0114C0	quote	麻生 鈴音, transformed: heavy damage		お母さま[n]鈴音は負けません
+exe:0114DC	quote	麻生 鈴音: special attack		私の中のミズハ…今こそ、目覚めて…
+exe:011500	quote	麻生 鈴音: withdraws		慎様[n]鈴音はお役に立てませんでした
+exe:011524	quote	麻生 鈴音: can't move		お願い、動いて下さい[n]鈴音は慎様のお役に立ちたい…
+exe:011558	quote	麻生 鈴音: heavy damage		くぅっ[n]お願い耐えてっ！
+exe:011570	quote	麻生 鈴音: more damage / 麻生 鈴音, transformed: more damage		きゃあっ！[n]慎様ぁ！
+exe:011584	quote	麻生 鈴音: light damage / 麻生 鈴音, transformed: light damage		うっ[n]でもこの程度なら…
+exe:01159C	quote	緑川 なつみ, transformed: special attack		ゼルウィード……その力の全てを！
+exe:0115C0	quote	緑川 なつみ, transformed: withdraws		ごめんね、慎。私がもっと[n]力を引き出せていれば…
+exe:0115F0	quote	緑川 なつみ, transformed: can't move		動きを止められても…[n]私は負けない！
+exe:011614	quote	緑川 なつみ, transformed: heavy damage		アァァ！[n]まだよ！まだ、やれる！
+exe:011634	quote	緑川 なつみ, transformed: more damage		くぅぅぅ[n]やってくれるわね
+exe:011650	quote	緑川 なつみ, transformed: light damage		ゼルウィードの力[n]甘く見ないで！
+exe:011670	quote	緑川 なつみ: special attack		あぁ、身体が熱い押さえきれないっ！
+exe:011694	quote	緑川 なつみ: withdraws		まだいけると[n]思ったんだけどなぁ…
+exe:0116B8	quote	緑川 なつみ: can't move		ウッソー[n]動いてよぉ、もぉ
+exe:0116D4	quote	緑川 なつみ: heavy damage		きゃあぁぁぁ[n]もうダメェェ！
+exe:0116F0	quote	緑川 なつみ: more damage		きゃっ！やめてよっ！
+exe:011708	quote	緑川 なつみ: light damage		平気よ！これくらい！
+exe:011720	quote	水樹 慎, transformed: special attack		ウォォォ、燃えろ、拳よ！[n]オレの魂よりも熱く！！
+exe:011750	quote	水樹 慎, transformed: withdraws		クッ！[n]オレはここまでなのか…
+exe:011770	quote	水樹 慎, transformed: can't move		この肉体を封じようとも[n]オレは負けない！
+exe:011798	quote	水樹 慎, transformed: heavy damage		むぅ！[n]まだだ！まだ、やれる！
+exe:0117B8	quote	水樹 慎, transformed: more damage		グッ、この程度で！
+exe:0117CC	quote	水樹 慎, transformed: light damage		ガイナーをなめるなぁ！
+exe:0117E4	quote	水樹 慎: special attack		オォ、身体が燃える、ウオォォ
+exe:011804	quote	水樹 慎: withdraws		みんな、ごめん
+exe:011814	quote	水樹 慎: can't move		クソッ！[n]動け、動いてくれっ！
+exe:011834	quote	水樹 慎: heavy damage		うわぁぁ、やばい
+exe:011848	quote	水樹 慎: more damage		うぐっ、きいたぁ
+exe:01185C	quote	水樹 慎: light damage		これくらいなら大丈夫のはず…
+exe:01187C	shout	モリマサ, transformed: attack		ぐおおおおおぉぉぉっ
+exe:011894	shout	モリマサ, transformed: attack		ぬおおぉぉ、はっ
+exe:0118A8	shout	モリマサ, transformed: attack		うりゃゃゃぁぁ
+exe:0118B8	shout	ジュリ: attack		とりゃぁっ
+exe:0118C4	shout	ジュリ: attack		痛いわよ
+exe:0118D0	shout	ギジュウ: attack		お命頂戴
+exe:0118DC	shout	ギジュウ: attack		おおおおおぉぉぉぉぉ
+exe:0118F4	shout	グローベックス: attack		我が成果を見よ
+exe:011904	shout	グローベックス: attack		わしの特製ミサイルじゃよ
+exe:011920	shout	グローベックス: attack		いっひっひっひ
+exe:011930	shout	ヤタ, transformed: attack		うおぉぉぉ
+exe:01193C	shout	ヤタ, transformed: attack / モリマサ: attack		くらえっ
+exe:011948	shout	ヤタ, transformed: attack		デァァァ
+exe:011954	shout	マサミツ, transformed: attack		トァァァッ
+exe:011960	shout	マサミツ, transformed: attack		フゥゥゥッ
+exe:01196C	shout	マサミツ: attack		コォォォォー
+exe:01197C	shout	小太郎: attack		ハァァァ
+exe:011988	shout	勝屋 綾: attack		お願い、やっつけちゃってぇ
+exe:0119A4	shout	柏原 涼: attack		いっけぇぇ
+exe:0119B0	shout	柏原 涼: attack		やっちゃえぇぇ
+exe:0119C0	shout	湊 響子: attack		これでもかーっ
+exe:0119D0	shout	湊 響子: attack		頼むわ、バイッシュ
+exe:0119E4	shout	鈴木 舞子: attack		あたってー
+exe:0119F0	shout	苗場 菜々美: attack		よいっしょっ
+exe:011A00	shout	苗場 菜々美: attack		せーのっ
+exe:011A0C	shout	苗場 菜々美: attack / ジュリ: attack		そーれっ
+exe:011A18	shout	宮下 絵里: attack		あったれぇぇー
+exe:011A28	shout	宮下 絵里: attack		熱いわよ
+exe:011A34	shout	宮下 絵里: attack / モリマサ: attack		これでもかっ
+exe:011A44	shout	草加 雫: attack		おみまいするぜっ
+exe:011A58	shout	矢代 要: attack		あっああん
+exe:011A64	shout	相田 ひびき: attack		それっ、いっけー
+exe:011A78	shout	相田 ひびき: attack		えぇいっ
+exe:011A84	shout	瀬川 巴: attack		いくわよ！
+exe:011A90	shout	麻生 朱鷺丸, transformed: attack		飛天・流星弾！
+exe:011AA0	shout	麻生 朱鷺丸, transformed: attack		氷河・不動斬！
+exe:011AB0	shout	麻生 朱鷺丸, transformed: attack		烈破・牙穿撃！
+exe:011AC0	shout	麻生 朱鷺丸, transformed: attack		連打・虚空拳！
+exe:011AD0	shout	麻生 鈴音, transformed: attack		地爆・結界震！
+exe:011AE0	shout	麻生 鈴音, transformed: attack		霊球・滅砕弾！
+exe:011AF0	shout	麻生 鈴音, transformed: attack		破魔・槍天撃！
+exe:011B00	shout	麻生 鈴音, transformed: attack		地精・還命流！
+exe:011B10	shout	麻生 鈴音: attack		どいてぇー
+exe:011B1C	shout	緑川 なつみ, transformed: attack		エアリアルエッジ！
+exe:011B30	shout	緑川 なつみ, transformed: attack		レインギーシュート！
+exe:011B48	shout	緑川 なつみ, transformed: attack		ヒールハレーション！
+exe:011B60	shout	緑川 なつみ, transformed: attack		ヒールシャイン！
+exe:011B74	shout	緑川 なつみ: attack		あったれー
+exe:011B80	shout	緑川 なつみ: attack		そぉれっ
+exe:011B8C	shout	水樹 慎, transformed: attack		デッドリークラッシュ！
+exe:011BA4	shout	水樹 慎, transformed: attack		ソウルボルケイト！
+exe:011BB8	shout	水樹 慎, transformed: attack		ビートクラッシュ！
+exe:011BCC	shout	水樹 慎, transformed: attack		グレイブナックル！
+exe:011BE0	shout	水樹 慎: attack		だぁぁぁぁ！
+exe:011BF0	shout	水樹 慎: attack		これでもくらえっ
+exe:011C04	profile	about グローベックス		リゴルズに協力する人間。かつては某大学の研究所にいたが、その倫理観の欠如から白眼視されていた。
+exe:011C64	profile	about ヤタ		リゴルズの死鬼龍の一人。マサミツ同様、現代に復活した妖魔。腕力よりも策を重んじる戦略家。
+exe:011CC0	profile	about マサミツ		リゴルズの死鬼龍の一人。かつてライゼツに倒されたものの長い年月を経て復活した。
+exe:011D10	profile	about 小太郎		「慎」を「ライゼツ」と呼ぶ謎の子供。実体は妖魔であるらしい。
+exe:011D50	profile	about 苗場 菜々美		１９歳。婦警になりたてで適性を認められ、特機隊に入隊した新人。子どもっぽい性格のため年齢よりも幼く見える。
+exe:011DBC	profile	about 宮下 絵里		２２歳。銃器のエキスパートで後方支援担当。雫とコンビを組むことが多く、雫に対するツッコミ役が任務のようなものになっている。
+exe:011E38	profile	about 草加 雫		２０歳。爆発物処理のエキスパート。とにかく血の気の多い特機隊内の問題児。言葉はきついが、意外に優しい一面もある。
+exe:011EAC	profile	about 矢代 要		２４歳。アメリカ海軍将校を父に持つハーフ。柔道の有段者で格闘戦が得意。やや色気過剰で、脳天気な性格をしている。
+exe:011F1C	profile	about 相田 ひびき		２６歳。特機隊副隊長。精神分析のエキスパートで特機隊の医療及びメンタルケア担当。常に冷静な参謀タイプだが、時折意外な一面を見せる。
+exe:011FA0	profile	about 瀬川 巴		２９歳。特機隊隊長。勇敢な現場指揮官であると同時に戦略家でもある。かつては防衛庁のエリート官僚であったらしい。
+exe:012010	profile	about 緑川 なつみ		１６歳。慎とは幼なじみで明るく活発な行動派の女の子。生まれつき霊感のようなものをもっている。
+exe:012070	profile	about 水樹 慎		１６歳。少しいじけた少年であったが、ある事件をきっかけにその秘められた力に目覚める。
+exe:0122DC	card_title			バックガイナー覚醒編　データ%s：クリア
+exe:012304	card_title			バックガイナー覚醒編　データ%s：第%s話
+exe:012348	card			[clear]ロードしました
+exe:01235C	card			[clear]セーブデータがみつかりません
+exe:01237C	card			[clear]正常にロードできませんでした
+exe:01239C	card			[clear]セーブしました
+exe:0123B0	card			[clear]空きブロックがないのでセーブできません[n]別のメモリーカードと交換するか、メモリーカード[n]管理画面で不要なデータを消してください
+exe:012430	card			[clear]正常にセーブできませんでした
+exe:012450	card			[clear]メモリーカードは初期化されていません[n]
+exe:012478	card			初期化しますか？　
+exe:01248C	card			はい[n]いいえ
+exe:012498	card			[clear]このメモリーカードは初期化済みです
+exe:0124C0	card			[clear]メモリーカードを初期化しています[n]メモリーカードの抜き差しをしないでください
+exe:012510	card			[clear]メモリーカードを初期化しました
+exe:012534	card			[clear]初期化に失敗しました
+exe:01254C	card			[clear]メモリーカードがありません
+exe:01256C	card			[clear]メモリーカードが壊れています
+exe:01258C	card			[clear]メモリーカードが交換されたので[n]初期化はしませんでした
+exe:0125C4	card			[clear]メモリーカードが異常です
+exe:0125E0	card			[clear]メモリーカードは初期化されていません
+exe:012608	card			[clear]データが壊れています[n]ロードできません
+exe:012668	save_list			データを選択してください
+exe:012684	save_list			[half]データ%s[n]ﾒﾓﾘｰｶｰﾄﾞ 差込口１
+exe:0126A0	save_list			[half]未使用ﾌﾞﾛｯｸ 
+exe:0126BC	save_list			[half]%d/5ﾍﾟｰｼﾞ
+exe:0126C8	save_list			[half]バックガイナー　%s[n]　ゲームクリア
+exe:0126EC	save_list			ステージクリア
+exe:0126FC	save_list			オープニング
+exe:01270C	save_list			出動 直前
+exe:012718	save_list			戦闘中　ターン [wide]%-3d[/wide]
+exe:012730	save_list			[half]第[wide]%d[/wide]話
+exe:01273C	save_list			[half]このセーブデータは[n]壊れています
+exe:012760	save_list			[half]データがありません
+exe:012774	card_boot			メモリーカード差込口１のメモリーカードを[n]チェックしています[n]メモリーカードの抜き差しをしないでください
+exe:0127DC	card_boot			メモリーカード差込口１
+exe:0127F4	card_boot			にメモリーカードが[n]ささっていません
+exe:012818	card_boot			のメモリーカードが[n]壊れています
+exe:012838	card_boot			のメモリーカードに[n]セーブデータはありません
+exe:012864	card_boot			のメモリーカードが[n]異常です
+exe:012880	card_boot			空きブロックがないのでセーブできません[n]別のメモリーカードと交換するか、メモリーカード[n]管理画面で不要なデータを消してください
+exe:012900	card_boot			メモリーカード差込口１にささっている[n]メモリーカードは初期化されていません
+exe:01294C	card_boot			[clear]上書きしてもいいですか？　
+exe:01296C	card_boot			はい[n]いいえ
+exe:012978	card_boot			[clear]空きブロックがないのでセーブできません[n]別のメモリーカードと交換するか、メモリーカード[n]管理画面で不要なデータを消してください[wait]
+exe:0129F8	card_boot			[clear]データを%s中です[n]メモリーカードの抜き差しをしないでください
+exe:012A38	card_boot			ゲーム中にセーブをするためには[n]１ブロック以上の空きのある[n]メモリーカードが必要です[n]
+exe:012A8C	card_boot			セーブをするときには[n]メモリーカードを用意してください
+exe:012AF8	title			オプション
+exe:012B04	title			イベント再生[n]ＢＧＭ再生
+exe:012B1C	title			はじめから[n]データロード[n]オプション
+exe:012B40	title			[f1000]ＰＵＳＨ　ＳＴＡＲＴ
+exe:012B58	replay			[half] %d/%d[/half]ﾍﾟｰｼﾞ
+exe:012B68	replay			どの曲を再生しますか？
+exe:012B80	replay			どのイベントを見ますか？
+exe:012B9C	replay			ｶﾞｲﾅｰ変身    緑川 なつみ → ゼルウィード
+exe:012BC8	replay			ｶﾞｲﾅｰ変身    水樹 慎    → ライゼツ
+exe:012BEC	replay			次回予告     
+exe:012BFC	replay			STAGE  9-3 「消えた瀬川」＆エンディング
+exe:012C24	replay			STAGE  9-2 「陸自の駐屯地」
+exe:012C40	replay			STAGE  9-1 「ガイナーの記憶」
+exe:012C60	replay			STAGE  8-6 「ヤタの敗北」
+exe:012C7C	replay			STAGE  8-5 「小太郎変身」
+exe:012C98	replay			STAGE  8-4 「ヤタの挑戦」
+exe:012CB4	replay			STAGE  8-3 「力の使い方」
+exe:012CD0	replay			STAGE  8-2 「慎の夢」
+exe:012CE8	replay			STAGE  8-1 「策動のヤタ」
+exe:012D04	replay			STAGE  7-6 「ライゼツとゼルウィード」
+exe:012D2C	replay			STAGE  7-5 「秘められた力」
+exe:012D48	replay			STAGE  7-4 「出動・東京湾横断トンネル」
+exe:012D70	replay			STAGE  7-3 「グローベックス」
+exe:012D90	replay			STAGE  7-2 「菜々美の射撃訓練」
+exe:012DB0	replay			STAGE  7-1 「瀬川の傷」
+exe:012DC8	replay			STAGE  6-4 「奪われた機甲兵」
+exe:012DE8	replay			STAGE  6-3 「陸自の機甲兵」
+exe:012E04	replay			STAGE  6-2 「ヤタとジュリ」
+exe:012E20	replay			STAGE  6-1 「新入隊員 苗場 菜々美」
+exe:012E44	replay			STAGE  5-3 「ジュリの復活」
+exe:012E60	replay			STAGE  5-2 「不時着」
+exe:012E78	replay			STAGE  5-1 「ガルデラント出動」
+exe:012E98	replay			STAGE  4-4 「冷酷なるヤタ」
+exe:012EB4	replay			STAGE  4-3 「マサミツ変身」
+exe:012ED0	replay			STAGE  4-2 「特機隊入隊」
+exe:012EEC	replay			STAGE  4-1 「マサミツとヤタ」
+exe:012F0C	replay			STAGE  3-2 「変身が解けて…」
+exe:012F2C	replay			STAGE  3-1 「ガイナー覚醒」
+exe:012F48	replay			STAGE  2-3 「小太郎」
+exe:012F60	replay			STAGE  2-2 「ガルバン増援」
+exe:012F7C	replay			STAGE  2-1 「死鬼龍 マサミツ」
+exe:012F9C	replay			STAGE  1-2 「特機隊」
+exe:012FB4	replay			STAGE  1-1 「妖魔リゴルズ」
+exe:012FD0	replay			ｵｰﾌﾟﾆﾝｸﾞﾃﾞﾓ   「Ｐ兵器」
+exe:012FEC	replay			ＢＧＭ ２５
+exe:012FF8	replay			ＢＧＭ ２４
+exe:013004	replay			ＢＧＭ ２３
+exe:013010	replay			ＢＧＭ ２２
+exe:01301C	replay			ＢＧＭ ２１
+exe:013028	replay			ＢＧＭ ２０
+exe:013034	replay			ＢＧＭ １９
+exe:013040	replay			ＢＧＭ １８
+exe:01304C	replay			ＢＧＭ １７
+exe:013058	replay			ＢＧＭ １６
+exe:013064	replay			ＢＧＭ １５
+exe:013070	replay			ＢＧＭ １４
+exe:01307C	replay			ＢＧＭ １３
+exe:013088	replay			ＢＧＭ １２
+exe:013094	replay			ＢＧＭ １１
+exe:0130A0	replay			ＢＧＭ １０
+exe:0130AC	replay			ＢＧＭ ０９
+exe:0130B8	replay			ＢＧＭ ０８
+exe:0130C4	replay			ＢＧＭ ０７
+exe:0130D0	replay			ＢＧＭ ０６
+exe:0130DC	replay			ＢＧＭ ０５
+exe:0130E8	replay			ＢＧＭ ０４
+exe:0130F4	replay			ＢＧＭ ０３
+exe:013100	replay			ＢＧＭ ０２
+exe:01310C	replay			ＢＧＭ ０１
+exe:013118	stage_end			ステージの始めからやり直しますか？[n]  
+exe:013140	stage_end			はい[n]いいえ（タイトル画面に戻る）
+exe:013164	stage_end			ここまでのゲームを記録しますか？[n]  
+exe:013188	stage_end			ゲームクリアを記録しますか？[n]  
+exe:0131A8	stage_end			記録する[n]記録しない
+exe:0131BC	stage_end			　ＴＵＲＮ　ＯＶＥＲ[wait]
+exe:0131D4	unit_menu			[c:%c]移動[c:F][n][c:%c]行動[c:F][n]性能[n]待機
+exe:0131F4	system			ゲームを中断してタイトル画面に戻ります[n]  
+exe:013220	system			グリッド表示のＯＮ／ＯＦＦを切り換えます[n]  
+exe:01324C	system			被弾時などの音声のＯＮ／ＯＦＦを切り換えます[n]  
+exe:01327C	system			サウンドのステレオとモノラルを切り換えます[n]  
+exe:0132AC	system			はい（タイトル画面に戻る）[n]いいえ（ゲームを続行する）
+exe:0132E4	system			グリッド表示ＯＮ[n]グリッド表示ＯＦＦ
+exe:013308	system			音声あり[n]音声なし
+exe:01331C	system			ステレオ[n]モノラル
+exe:013330	system			サウンド設定[n] ボイス設定 [n]グリッド設定[n] ゲーム中断 
+exe:013364	system			 部隊一覧 [n] 作戦目的 [n]  セーブ  [n] 環境設定 [n] 全機突撃 [n]ターン終了
+exe:0133A8	system			ＡＩによって攻撃を行います[n]  
+exe:0133C8	system			ＡＩ攻撃を指示[n]ＡＩ攻撃しない
+exe:0133E8	system			全ユニットが行動終了しました[n]  
+exe:013408	system			ターン終了する[n]このターンを続ける
+exe:013490	status			回復力%4d
+exe:01349C	status			ｼﾝｸﾛﾚﾍﾞﾙ低下率 %3d[&]%%
+exe:0134B4	status			攻撃力%4d
+exe:0134C0	status			射程 %d~%d
+exe:0134CC	status			精神攻撃
+exe:0134D8	status			命中率%3d[&]%%
+exe:0134E8	status			格闘戦用
+exe:0134F4	status			近接戦用
+exe:013500	status			射撃戦用
+exe:01350C	status			味方の回復
+exe:013518	status			特殊兵器
+exe:013524	status			[half]格闘戦 %3d  ｼﾝｸﾛ限界　 %2d
+exe:013540	status			[n]近接戦 %3d  精神耐久値 %3d
+exe:01355C	status			[n]射撃戦 %3d  精神集中値 %3d
+exe:013578	status			[n]　　　      熱血値　　 %3d
+exe:013594	status			[half]撃破数%4d[n]
+exe:0135A0	status			退却数%4d
+exe:0135AC	status			LV  %2d[n]EXP%3d
+exe:0135BC	status			HP %4d/%4d
+exe:0135C8	status			[n]ｼﾝｸﾛﾚﾍﾞﾙ  %3d
+exe:0135D8	status			[n]BURNING  %3d
+exe:0135E8	status			[half][1D] PILOT     WEAPON [1C]
+exe:013600	status			[half]装甲　%3d
+exe:01360C	status			[n]運動性 %2d
+exe:013618	status			[n]移動力 %2d
+exe:013634	status			[half]UNIT %s
+exe:013640	status			[half]LV%3d EXP%3d
+exe:013650	status			PAGE[n] %d/%d
+exe:013674	unit_action			[half]精神集中して、シンクロレベルをアップする[n]
+exe:0136A0	unit_action			シンクロレベル低下中　　　　　　　　必要BP   0
+exe:0136D0	unit_action			必要BP  %2d
+exe:0136DC	unit_action			ガイナー：[c:D]%s[c:F]の覚醒
+exe:0136F4	unit_action			ガイナーとして覚醒する（ｼﾝｸﾛﾚﾍﾞﾙ%d以上）[n]%-40s[half]必要BP %3d
+exe:013730	unit_action			[half]気力を全開して、一時的に能力アップする[n]移動力+3 攻撃50[&]%%UP ダメージ半減　必要BP %3d
+exe:013788	unit_action			[half]現在位置で行動終了する
+exe:0137B8	unit_action			%s[c:%c]ｼﾝｸﾛ[c:F][n][c:%c]%s[c:F][n]行動終了
+exe:0137D8	unit_action			ｶﾞｲﾅｰﾁｪﾝｼﾞ
+exe:0137E4	equip			固定装備:
+exe:0137F0	equip			交換可能:
+exe:0137FC	equip			固定装備は交換できません
+exe:013828	equip			この装備でいいですか？　
+exe:013844	equip			ＯＫ[n]やり直す
+exe:013854	equip			通常装備に戻しますか？　
+exe:013870	equip			戻す[n]やり直す
+exe:013880	battle			[half]EXP +%d
+exe:01388C	battle			[clear]ﾚﾍﾞﾙｱｯﾌﾟ
+exe:013898	battle			ｼﾝｸﾛﾚﾍﾞﾙ低下
+exe:0138A8	battle			[half]HP  -%d
+exe:0138B4	battle			[half]自己修復
+exe:0138C0	battle			[clear][half]HP  +%d
+exe:0138CC	battle			[half]HP %4d/%4d
+exe:0138D8	battle			[n]ｼﾝｸﾛﾚﾍﾞﾙ  %3d
+exe:0138E8	battle			[n]BURNING  %3d
+exe:013928	battle			%sは[n]  [c:D]１ターン行動停止[c:F][n]
+exe:013948	battle			[c:D]シンクロレベル  [wide]%d[/wide]％低下[n][c:F]
+exe:013968	battle			[c:A]ダメージ  [wide]%d[/wide]ポイント[c:F]
+exe:013984	chant	麻生 朱鷺丸, transformed: 飛天・流星弾		輝く星々のかけら、天空より来たれ！
+exe:0139A8	chant	麻生 朱鷺丸, transformed: 氷河・不動斬		邪なる魂よ、永久の氷河の内で滅びよ！
+exe:0139D0	chant	麻生 鈴音, transformed: 地爆・結界震		邪なる魂よ、怒れる大地の力を知れ！
+exe:0139F4	chant	麻生 鈴音, transformed: 霊球・滅砕弾		邪なる魂よ、天地の理によりて滅ぶべし！
+exe:013A1C	chant	麻生 鈴音, transformed: 地精・還命流		大地に宿る精霊達よ。その命を分け与えたまえ。
+exe:013A4C	chant	緑川 なつみ, transformed: ｴｱﾘｱﾙｴｯｼﾞ		　　　猛き刃よ！[n]　　全てを切り裂け！
+exe:013A74	chant	緑川 なつみ, transformed: ﾋｰﾙ･ﾊﾚｰｼｮﾝ		　  やすらぎの光よ[pause][n]命の輝きを全てのものに！
+exe:013AA4	chant	緑川 なつみ, transformed: ﾋｰﾙ･ｼｬｲﾝ		　　やすらぎの光よ[pause][n]命のきらめきを与えよ！
+exe:013AD0	chant	水樹 慎, transformed: ﾃﾞｯﾄﾞﾘｰ･ｸﾗｽﾀｰ		　　　俺の怒りが[pause][n]この世の闇を切り開く！
+exe:013AFC	chant	水樹 慎, transformed: ｿｳﾙ･ﾎﾞﾙｹｲﾄ		俺の怒りをこの手に込めて[n]　　　　砕け！
+exe:013B54	forecast			ｼﾝｸﾛﾚﾍﾞﾙ低下[half] [/half][wide]%d[/wide]％
+exe:013B6C	forecast			予測ダメージ[half] [/half][wide]%d[/wide]
+exe:013B80	forecast			ＨＰ回復量[half] [/half][wide]%d[/wide]
+exe:013B94	forecast			有効範囲内[half] [/half][wide]%d[/wide]体[n]
+exe:013BAC	forecast			平均命中率[half] [/half][wide]%d[/wide]％
+exe:013BC0	forecast			平均ｼﾝｸﾛﾚﾍﾞﾙ低下[half] [/half][wide]%d[/wide]％
+exe:013BDC	forecast			平均ダメージ[half] [/half][wide]%d[/wide]
+exe:013BF0	forecast			平均ＨＰ回復量[half] [/half][wide]%d[/wide]
+exe:06A1AC	disc			完結編
+exe:06A1B4	disc			飛翔編
+exe:06A1BC	disc			覚醒編
+exe:06A1D0	shout	ルシータ: attack		フッ
+exe:06A1D8	shout	ジュリ: attack		いぇい
+exe:06A1E0	shout	ギジュウ: attack		覚悟
+exe:06A1E8	shout	マサミツ: attack		ダァー
+exe:06A1F0	shout	勝屋 綾: attack		とう
+exe:06A1F8	shout	湊 響子: attack		はっ
+exe:06A200	shout	矢代 要: attack		とぉっ
+exe:06A208	shout	瀬川 巴: attack / 草加 雫: attack		ハッ
+exe:06A210	shout	瀬川 巴: attack / 鈴木 舞子: attack / 小太郎: attack / マサミツ: attack		フンッ
+exe:06A218	shout	麻生 鈴音: attack		このっ
+exe:06A220	shout	麻生 鈴音: attack		それっ
+exe:06A228	shout	麻生 鈴音: attack / 宮下 絵里: attack		えーい
+exe:06A230	shout	緑川 なつみ: attack		このー
+exe:06A254	card			[half]%%%dd[/half]
+exe:06A2A4	card			ロード
+exe:06A2AC	card			セーブ
+exe:06A364	status			周囲 %d
+exe:06A36C	status			直線 %d
+exe:06A374	status			必要BP
+exe:06A380	status			回数
+exe:06A388	status			弾薬
+exe:06A3A4	battle			ﾊﾞｰﾆﾝｸﾞ
+exe:06A3B4	battle			の攻撃

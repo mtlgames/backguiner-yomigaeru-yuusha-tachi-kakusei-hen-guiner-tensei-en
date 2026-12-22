@@ -40,7 +40,7 @@ FRAME_COLOUR = (90, 255, 255)  # a window's edge: a shot without it shows no win
 WINDOW, CLOSE, FACE, PRINT, CHOICE, MESSAGE, NAME = 0x1A, 0x52, 0x31, 0x1C, 0x1F, 0x58, 0x59
 KEEP = {WINDOW, 0x1B, CLOSE, FACE, PRINT, CHOICE, MESSAGE, NAME, 0x34}
 EXE_BASE = 0x80010000 - 0x800
-EXE_TEXT = [(0x800, 0x4400), (0x5A9B0, 0x5ABC0)]  # file ranges with strings (docs/re/text.md)
+EXE_TEXT = [(0x800, 0x4400), (0x5A9AC, 0x5ABC0)]  # file ranges with strings (docs/re/text.md)
 
 
 def op(code, *args):

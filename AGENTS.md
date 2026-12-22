@@ -15,7 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Paths
 - Original discs: `rom/BackGuiner - ... (Japan) (Disc 1|2).bin/.cue`, one MODE2/2352 track each (gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own PCSX-Redux QA fork in `tools/pcsx/` (release `qa-2`, URL in its `SOURCE.txt`; gitignored), BIOS `tools/bios/scph5500.bin`; disc tools `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0); restore any with the skill's `fetch_emu.py --version`. Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
-- Text: `script/` (TSV). Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
+- Text: `script/` (TSV; format and codes: `docs/script-format.md`; `python -X utf8 tools/extract.py` refreshes it and keeps the English). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings
 - Edit source files (.py .lua .asm .tbl .json) only with the file-edit tool; scripts here read and analyse, never `.replace()` and write back.

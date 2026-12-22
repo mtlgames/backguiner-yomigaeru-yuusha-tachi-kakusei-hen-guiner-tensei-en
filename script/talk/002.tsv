@@ -1,0 +1,11 @@
+id	box	speaker	en	jp
+002:0361	talk	矢代 要		絵里、[pause]聞こえてる？[n]とりあえず、[pause]隊長が戻ってくるまで、[n]アタシが隊長代理ネ。[wait]
+002:03c2	talk	矢代 要		[clear]だからぁ、[pause]瀬川隊長が雫を連れてくるまで[n]無茶しちゃダメよ。[pause]ＯＫ？[wait]
+002:043d	talk	宮下 絵里		了解です。[pause][pause][n]ふふ、[pause]でも要さんて[pause]リーダー役には[n]向いてないと思うんだけどなぁ。[wait]
+002:04c1	talk	矢代 要		うーん、[pause]アタシもそう思うんだけど、[pause]副隊長の[n]ひびきさんもいないからしかたないわよねぇ。[wait]
+002:0550	talk	宮下 絵里		はいはい。[pause]お世話はかけませんよ。[pause][n]隊長代理殿。[wait]
+002:060a	talk	矢代 要		ＯＨ、リブラル隊の増援ネ！[pause][n]これで戦力倍増、[pause]一気に突撃よ！[wait]
+002:067d	talk	宮下 絵里		[pause]要さ～ん、[pause][pause]さっきと言ってること違いませんかぁ？[wait]
+002:07d9	win6			[half]ステージ [wide]
+002:07f3	win6			[/wide]  ターン[wide]
+002:0813	win3			作戦目的：病院に出現したリゴルズを撃退せよ！[n]勝利条件：リゴルズの全滅[n]敗北条件：味方の全滅

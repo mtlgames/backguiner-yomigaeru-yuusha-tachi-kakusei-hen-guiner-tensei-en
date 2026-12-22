@@ -1,0 +1,33 @@
+id	box	speaker	en	jp
+120:0218	win0			ＳＬＧモード  
+120:022d	choice			マップ[n]イベント[n]音楽[n]効果音[n]フェイス[n]ＢＧ＆ＣＥテスト[n]ユニット配置[n]サンプルユニット配置[n]ＡＤＶモードへ[n]モード２
+120:02c5	print			[clear]マップテスト  01～09  
+120:02e4	choice			MAP 01[n]MAP 02[n]MAP 03[n]MAP 04[n]MAP 05[n]MAP 06[n]MAP 07[n]MAP 08[n]MAP 09
+120:033d	print			[clear]マップテスト  10～19  
+120:035c	choice			xMAP 10[n]xMAP 11[n]xMAP 12[n]xMAP 13[n]xMAP 14[n]xMAP 15[n]xMAP 16[n]xMAP 17[n]xMAP 18[n]xMAP 19
+120:03c8	print			[clear]マップテスト  20～26  
+120:03e7	choice			xMAP 20[n]xMAP 21[n]xMAP 22[n]xMAP 23[n]xMAP 24[n]xMAP 25[n]xMAP 26[n]xMAP 27
+120:0734	print			[clear]ｲﾍﾞﾝﾄ 
+120:0743	choice			ｵｰﾌﾟﾆﾝｸﾞﾃﾞﾓ   「Ｐ兵器」[n]STAGE  1-1 「妖魔リゴルズ」[n]STAGE  1-2 「特機隊」[n]STAGE  2-1 「死鬼龍 マサミツ」[n]STAGE  2-2 「ガルバン増援」[n]STAGE  2-3 「小太郎」[n]STAGE  3-1 「ガイナー覚醒」[n]STAGE  3-2 「変身が解けて…」[n]STAGE  4-1 「マサミツとヤタ」[n]STAGE  4-2 「特機隊入隊」[n]STAGE  4-3 「マサミツ変身」[n]STAGE  4-4 「冷酷なるヤタ」
+120:08a9	print			[clear]ｲﾍﾞﾝﾄ 
+120:08b8	choice			STAGE  5-1 「ガルデラント出動」[n]STAGE  5-2 「不時着」[n]STAGE  5-3 「ジュリの復活」[n]STAGE  6-1 「新入隊員 苗場 菜々美」[n]STAGE  6-2 「ヤタとジュリ」[n]STAGE  6-3 「陸自の機甲兵」[n]STAGE  6-4 「奪われた機甲兵」[n]STAGE  7-1 「瀬川の傷」[n]STAGE  7-2 「菜々美の射撃訓練」[n]STAGE  7-3 「グローベックス」[n]STAGE  7-4 「出動・東京湾横断トンネル」[n]STAGE  7-5 「秘められた力」[n]
+120:0a3f	print			[clear]ｲﾍﾞﾝﾄ 
+120:0a4e	choice			STAGE  7-6 「ライゼツとゼルウィード」[n]STAGE  8-1 「策動のヤタ」[n]STAGE  8-2 「慎の夢」[n]STAGE  8-3 「力の使い方」[n]STAGE  8-4 「ヤタの挑戦」[n]STAGE  8-5 「小太郎変身」[n]STAGE  8-6 「ヤタの敗北」[n]STAGE  9-1 「ガイナーの記憶」[n]STAGE  9-2 「陸自の駐屯地」[n]STAGE  9-3 「消えた瀬川」＆エンディング[n]次回予告[n]
+120:0cd2	print			[clear]ＢＧＭテスト  
+120:0ce9	choice			BGM001[n]BGM002[n]BGM003[n]BGM004[n]BGM005[n]BGM006[n]BGM007[n]BGM008[n]BGM009[n]BGM010
+120:0d4b	print			[clear]ＢＧＭテスト  
+120:0d62	choice			BGM011[n]BGM012[n]BGM013[n]BGM014[n]BGM015[n]BGM016[n]BGM017[n]BGM018[n]BGM019[n]BGM020
+120:0dc4	print			[clear]ＢＧＭテスト  
+120:0ddb	choice			BGM021[n]BGM022[n]BGM023[n]BGM024[n]BGM025[n]BGM停止
+120:1088	win1			[clear]効果音 No.
+120:11cd	win1			[clear]フェイス No.
+120:17c0	win1			[clear]ﾕﾆｯﾄ No.
+120:17da	win1			～ No.
+120:1ab7	win0			[clear]ＡＤＶモード  
+120:1ace	choice			マップ[n]ステージ対応ＡＤＶ[n]イベント[n]音楽[n]効果音[n]フェイス[n]ＢＧ＆ＣＥテスト[n]ＳＬＧモードへ戻る[n]モード２
+120:1b9a	print			[clear]マップテスト  
+120:1bb1	choice			特警庁舎 1F[n]特警庁舎 2F[n]特警庁舎 3F[n]特警庁舎 B1F[n]特警庁舎 B2F[n]特警庁舎 B3F[n]研究所 1F[n]研究所 5F[n]研究所 B1F[n]
+120:1cd4	print			[clear]ステージ対応ＡＤＶテスト  
+120:1cf7	choice			DEBUG[n]STAGE04[n]STAGE05[n]STAGE06[n]STAGE07[n]STAGE08[n]STAGE09
+120:1e15	print			[clear]モード２  
+120:1e28	choice			TEST1[n]TEST2[n]TEST3[n]TEST4[n]TEST5[n]TEST6[n]TEST7

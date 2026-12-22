@@ -45,8 +45,10 @@ A u16 value of 0x100 or more is a file offset; a smaller one is an entry number 
 4A): flags and coordinates, not offsets.
 
 ## Rebuilding
-Lengths, entry points, branch targets and the header size all follow from the new string lengths, so a script can be
-reassembled freely up to the buffer size (0x5000 today, `archives.md` §Memory).
+`tak.build(data, {offset: new string})` - verified (`tests/test_extract.py`): with the original strings it gives the
+original bytes, and with every string grown all entry points and branches still land on the same instructions. Lengths and
+the header size follow. A script may grow up to the buffer size (0x5000 today, `archives.md` §Memory). A string of one
+character can't be told from a u16 argument by its length: `build` refuses it.
 
 ## Entries
 File indexes (the game's number is one higher). With text: 0-9 battle events and objectives; 29-32, 53-58 story scenes, the

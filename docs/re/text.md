@@ -39,12 +39,33 @@ proportional font through `putchar`, which every text passes.
 
 ## Strings in the EXE (about 700, 7,300 characters) - verified by scan and `tools/exerefs.py`
 - File 0x0800-0x4400 (80010000-80013C00): menus, battle quotes, prompts, objectives, stage list, memory card.
-- File 0x5A9B0-0x5ABC0 (small data): attack shouts, 覚醒編 / 飛翔編, `ロード`, `セーブ`, `必要BP`, `回数`, `弾薬`.
+- File 0x5A9AC-0x5ABBC (small data): attack shouts, 覚醒編 / 飛翔編 / 完結編, `ロード`, `セーブ`, `必要BP`, `回数`, `弾薬`.
 - Half-width katakana strings (`ｼﾝｸﾛﾚﾍﾞﾙ`, `ｶﾞｲﾅｰﾁｪﾝｼﾞ`, `ﾚﾍﾞﾙｱｯﾌﾟ`, `ﾒﾓﾘｰｶｰﾄﾞ`) sit in the same range: a kana-only
   Shift-JIS scan misses them.
-- References: 310 by pointer word, 122 by `lui` pair, 9 by neither (they follow another string or are copied with
-  `lwl`/`lwr`, which `exerefs.py` does not follow yet). Any string can be relocated once each of its references is patched.
-- `BISLPS-01217` and the `DATA\...` names are not text.
+- References: by pointer word, or by a `lui` pair that `exerefs.py` finds. It misses pairs whose `lui` stands in a branch
+  delay slot or whose register is set far above; their `addiu` is at 8002392C (string 010280), 8002EE04 (012864),
+  8003CAA0 (013788), 8003D990 (013828), 8003D998 (013844), 800458D8 (013B80), 80045B6C (013BF0), 8003FB10 (06A3B4).
+  0125E0 (a second 初期化されていません) has no reference: unused. No reference points into the middle of a string. Any
+  string can be relocated once each of its references is patched.
+- Some sentences are drawn from pieces: `メモリーカード差込口１` + `の…` / `に…`, a name + `の攻撃`, and in the scripts
+  `[ステージ {` + number + `}  ターン{`. English needs the pieces worded together.
+- Not text: `BISLPS-01217`, the `DATA\...` names, `バックガイナー ACT.1 CD ` (compared with `DISK.ID`),
+  `ﾊﾞｯｸｶﾞｲﾅｰ  CELL`. `tools/extract.py` lists every byte range that isn't text, with the reason.
+- 8006A248 holds the four marks 、。？！ as u16 codes; 80025A34 in `putchar` treats them specially when a line is full
+  (guess: they may hang over the edge). English punctuation isn't in it.
+- 8006559C: pointers to the three parts of the series, 覚醒編, 飛翔編, 完結編 (the third string is at 8006A1AC, before the
+  range phase 1 scanned).
+
+## Who says a line - verified (the labels in `script/exe.tsv` agree with the lines)
+Pilot record byte 0x29 picks the quote set, 0x2A the shouts and the profile.
+
+| Table | Layout |
+|---|---|
+| 80065684 battle quotes | 27 sets of 6 `{u32 voice length, pointer}`: light, more, heavy damage, can't move, withdraws, special attack. Value v uses set v - 1, a transformed hero set v; sets 25 and 26 are nameless soldiers (guess: from their wording) |
+| 80065BA4 attack shouts | 23 sets of 8 pointers: 4 attacks, 4 when transformed |
+| 80065E80 profiles | pointer by value 0x2A; 0 = none |
+| 80066DCC chants | 8 bytes per weapon record (weapons 13-26), pointer first |
+| 80065608 / 80065618 | weapon notes / chapter titles 1-9 |
 
 ## Names in `STATUS.BPE` - verified (`tests/test_formats.py`)
 Three tables; the name is always the first 17 bytes (16 + zero), then the record id at 0x11. Names in 8 px letters can
