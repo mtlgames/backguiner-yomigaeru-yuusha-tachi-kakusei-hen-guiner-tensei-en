@@ -6,7 +6,10 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/backguiner_en_disc1.cue, build/backguiner_en_disc2.cue (checks the dumps against `rom.sha1` first; build.py arrives in phase 3)
 - Check:    `python -X utf8 tools/check.py`  (disc hashes + tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/backguiner_en_disc1.cue --out work/qa/smoke1 --route tools/routes/boot.txt --smoke` (and disc 2; originals: `python -X utf8 tools/doctor_check.py`)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/backguiner_en_disc1.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`, phase 2; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/backguiner_en_disc1.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 3600 --sheet` (scene names: `tools/debug/scenes_disc1.tsv`, `scenes_disc2.tsv`, defined in `scenes.lua`; originals in `rom/` work too; never ask the user to play to a scene)
+- Scenes:   `python -X utf8 tools/debug/regen.py` (every scene, edited saves, every string; run it in the background: the 10 emulator slots are shared with other projects)
+- Some:     `python -X utf8 tools/debug/probe.py 1 unit_menu goal3` (disc, scenes: one summary line each and a sheet of their last frames)
+- Strings:  `python -X utf8 tools/debug/view.py 054:02fe` (any string id in the game's own window) · Saves: `python -X utf8 tools/debug/save.py show|edit`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify, phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

@@ -8,3 +8,12 @@ One line each: the skill file it belongs in, then the fact.
 - `references/platform-ps1.md`: Gage BPE (`BPEver`) blocks store the packed size little-endian here, unlike the 1994 reference code.
 - `scripts/str2352.py`: ffmpeg 8 dropped `-vsync`; use `-fps_mode`. Default output of `fps=1/2,tile=10x12` gives a whole movie on one sheet in about a second.
 - `references/graphics.md`: for a multi-movie PS1 game, pack all sampled frames into labelled 11x11 sheets; 35 movies read in 12 images.
+- `scripts/scene_states.py`: regen passes no `--debugger`, so `L.on_exec` never fires in a PS1 warp; patch the EXE in RAM instead (poll until its words are there, then write jumps to stubs in free RAM). Works without breakpoints and at full speed.
+- `scripts/scene_states.py`: one `--rom` per run; a game on several discs needs one scene list per disc and a wrapper that runs them (`tools/debug/regen.py`).
+- `assets/warp.lua.template`: end the run (`L.stop()`) a moment after the scene is proven. The proof shot then shows the scene instead of what follows it, runs get much shorter, and frame budgets can be generous.
+- `scripts/emu.py`: a `--var` name can shadow one of the driver's own locals (`KEYS` did, as a Lua error far from the cause); pick unusual names.
+- `references/emulator-qa.md` §Debug tool: without breakpoints, log text with a stub in each text routine that writes {string, caller} to a ring in free RAM, read once per frame. The caller's address also proves menus whose text is built in RAM.
+- `references/emulator-qa.md` §Debug tool, string viewer: logging that a string was drawn is not proof that it can be seen. The first run "drew" 100 of 100 strings on a faded-out screen; test each shot for the window's edge colour.
+- `scripts/emu.py`: the 10 emulator slots are shared by every project on the machine, so a run can wait minutes. Start batches in the background; a foreground `timeout` kills them while they queue.
+- `scripts/scene_states.py`: `--sav-cases` runs the warp script with a flag but no SCENE; a warp that only checks the flag once a scene is patched in fails every save, though they load. Handle "no scene" first.
+- `references/emulator-qa.md` §Debug tool: look at every proof shot once. "The event script stands at entry N" passed for a window that never opened; prove text scenes by text drawn after the last key.

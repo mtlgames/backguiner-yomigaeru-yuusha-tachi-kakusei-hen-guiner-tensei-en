@@ -4,7 +4,8 @@
 -- How it works (docs/re/debug.md): RAM patches, made once the EXE is loaded and before the code runs, make the title
 -- screen start a new game by itself on the scene's stage. The call that plays the chapter's story (TALK 111) then waits
 -- in a stub until this script has written the scene's own event code over it. No breakpoints, so no --debugger.
--- The byte at PROOF is 1 while the scene is on screen: the scene lists name it as every scene's flag.
+-- The byte at PROOF is 1 while the scene is on screen: the scene lists name it as every scene's flag. With a flag to
+-- prove (SCENE_FLAG, from scene_states.py) the run ends scene.hold frames after that; --var NOSTOP=1 plays on.
 
 local mem = PCSX.getMemPtr()
 local function u8(a) return mem[bit.band(a, 0x1FFFFF)] end
@@ -26,7 +27,14 @@ local function set_flag(n, on)
   if flag(n) ~= on then w8(a, u8(a) + (on and bitval or -bitval)) end
 end
 
-local G = { u8 = u8, u16 = u16, u32 = u32, w8 = w8, w16 = w16, w32 = w32, var = var, flag = flag, set_flag = set_flag }
+-- Units on the field: side 0 = player, 1 = enemy. Record: +22 HP, +24 synchro (100 per level), +26 burning, +28 EXP.
+local function units(side)
+  local out = {}
+  for i = 0, u8(0x8007F66E + side) - 1 do out[#out + 1] = u32(0x800938B0 + side * 0xC0 + i * 4) end
+  return out
+end
+
+local G = { units = units, u8 = u8, u16 = u16, u32 = u32, w8 = w8, w16 = w16, w32 = w32, var = var, flag = flag, set_flag = set_flag }
 local SCENES = dofile(ROOT .. "tools/debug/scenes.lua")
 local scene = SCENE and SCENE ~= "" and (SCENES[SCENE] or error("warp.lua: no scene " .. SCENE)) or nil
 
@@ -48,6 +56,69 @@ local function entry_range(slot, n)  -- file offsets from entry point n to the n
   return lo, hi
 end
 
+-- Draw log: the entry of each text routine jumps through a stub that puts { string, caller } in a ring in RAM.
+-- --var "SWAP={0x8006A210,0x80010504}" draws the second string wherever the game draws the first: any EXE string in any
+-- of the game's own boxes.
+local RING, RING_POS, RING_SIZE = 0x8000D000, 0x8000C020, 0x800
+local SWAP_FROM, SWAP_TO = 0x8000C028, 0x8000C02C
+local TEXT_ROUTINES = {  -- address, argument holding the string (4 = $a0, 5 = $a1)
+  { 0x80025E84, 5 },  -- print(window, string)
+  { 0x80026778, 4 },  -- printf into the current window
+  { 0x800267D0, 5 },  -- typed message (script op 58)
+  { 0x80027804, 5 },  -- menu(count, items, cursor)
+}
+local function patch_text_log()
+  w32(RING_POS, 0)
+  w32(SWAP_FROM, SWAP and SWAP[1] or 0); w32(SWAP_TO, SWAP and SWAP[2] or 0)
+  for i, r in ipairs(TEXT_ROUTINES) do
+    local at, stub = r[1], STUB + 0x80 * i
+    local code = {
+      0x3C188001,                       -- lui $t8, 0x8001
+      0x8F0FC028, 0,                    -- lw $t7, SWAP_FROM
+      0x15E00003 + r[2] * 0x10000,      -- bne $t7, string, +3
+      0x8F0FC02C, 0,                    -- lw $t7, SWAP_TO
+      0x01E00025 + r[2] * 0x800,        -- move string, $t7
+      0x8F19C020, 0,                    -- lw $t9, RING_POS
+      0x03197821,                      -- addu $t7, $t8, $t9
+      0xADE0D000 + r[2] * 0x10000,      -- sw string, RING($t7)
+      0xADFFD004,                       -- sw $ra, RING + 4($t7)
+      0x27390008, 0x333907FF,           -- $t9 = ($t9 + 8) % RING_SIZE
+      0xAF19C020,                       -- sw $t9, RING_POS
+      u32(at), u32(at + 4),             -- the two instructions the jump replaces
+      0x08000000 + bit.band(at + 8, 0x0FFFFFFF) / 4, 0,
+    }
+    for k, w in ipairs(code) do w32(stub + k * 4 - 4, w) end
+    w32(at, 0x08000000 + bit.band(stub, 0x0FFFFFFF) / 4)
+    w32(at + 4, 0)
+  end
+end
+-- Name of a string address: "exe:012B1C", "030:0314" (TALK entry:offset), or nil for text built in RAM.
+local function text_id(a)
+  if a >= 0x80010000 and a < 0x8006A800 then return string.format("exe:%06X", a % 0x1000000) end
+  for slot = 0, 1 do
+    local base = u32(SCRIPT_PTR + slot * 4)
+    if base > 0x80000000 and a >= base and a < base + 0x5000 then
+      return string.format("%03d:%04x", u16(SCRIPT_NO + slot * 2), a - base)
+    end
+  end
+end
+local patched, warped, started, last_pos, last_ok, since = false, false, false, "", nil, nil
+local ring_read, drawn = 0, {}  -- drawn: text id, or @<address the call returns to> -> last frame
+G.drawn = drawn
+local function read_text_log(n)
+  local pos = u32(RING_POS)
+  while ring_read ~= pos do
+    local caller = string.format("@%06X", u32(RING + ring_read + 4) % 0x1000000)
+    local id = text_id(u32(RING + ring_read)) or "ram" .. caller
+    do
+      if not drawn[id] or n - drawn[id] > 60 then L.log(string.format("S %d %s %s", n, id, caller)) end
+      drawn[id], drawn[caller] = n, n
+      if warped and scene.on_text then scene.on_text(id) end
+    end
+    ring_read = (ring_read + 8) % RING_SIZE
+  end
+end
+
 local CALL_AT, CALL_WORD = 0x8001ABB0, 0x0C00A3BB  -- jal 80028EEC: play an entry of the loaded script
 local function patch()
   if not scene.title then
@@ -55,7 +126,11 @@ local function patch()
     if not scene.menu then
       w32(0x80032494, 0xA7A00018)  -- title menu: cursor on "new game"
       w32(0x80032528, 0x24020001)  -- title menu: confirmed
-      w32(0x80032558, 0x24020001)  -- "insert disc N": right disc
+      if scene.wrong_disc then
+        w32(0x80023DE4, 0x24100002)  -- the disc check wants disc 2 for stages 1-5 too
+      else
+        w32(0x80032554, 0x24020001)  -- a new game wants disc 1: right disc
+      end
     end
   end
   w32(0x80014D38, 0x24050000 + (scene.stage or 1))  -- new game: first stage
@@ -67,13 +142,24 @@ local function patch()
     w32(CALL_AT, 0x0C000000 + bit.band(STUB, 0x0FFFFFFF) / 4)
   end
   w32(REQ, 0); w32(ACK, 0); w8(PROOF, 0)
+  patch_text_log()
 end
 
-local patched, warped, last_pos, last_ok = false, false, "", nil
-local keys = 0
+-- scene.keys = "<frames to wait> <button>[*<frames to hold, default 5>];...", counted from the warp; --var PRESS="'...'" replaces them
+local steps, keys = nil, 0
+local spec = PRESS or scene and scene.keys
+if spec then
+  steps = {}
+  for wait, button, hold in spec:gmatch("(%d+)%s+([%w+]+)%*?(%d*)") do
+    steps[#steps + 1] = { tonumber(wait), button, tonumber(hold) or 5 }
+  end
+  if #steps == 0 then steps = nil end
+end
 
+local pressed = nil  -- frame the last of the scene's buttons went down (no buttons: the warp)
 local function reached(n)
-  if scene.ok then return scene.ok(G, n) end
+  if scene.ok then return scene.ok(G, n, pressed) end
+  if scene.shows then return pressed and drawn[scene.shows] ~= nil and drawn[scene.shows] >= pressed end
   if scene.expect then
     local slot, no, pc = position()
     if no ~= scene.expect[1] then return false end
@@ -104,16 +190,37 @@ L.on_frame(function(n)
     local p = string.format("%d %03d:%04x", position())
     if p ~= last_pos then L.log("T " .. n .. " " .. p); last_pos = p end
   end
-  if warped and scene.frame then scene.frame(G, n) end
-  -- scene.keys: { frames to wait after the previous step, button }, counted from the warp
-  if warped and scene.keys and L.route_done() then
-    keys = keys + 1
-    local k = scene.keys[keys]
-    if k then L.press("-", k[1]); L.press(k[2], 5) end
+  if warped and scene.quiet then  -- entry point 0: the event doesn't exist
+    local base = u32(SCRIPT_PTR)
+    if u16(SCRIPT_NO) == (scene.stage or 1) and u32(base) == 0x004B4154 then
+      for _, e in ipairs({ 0xD2, 0xDC, 0xE6, 0xF0 }) do w16(base + 8 + e * 2, 0) end
+      if scene.turn then  -- our own first-turn event, after the end of the script
+        local at = u16(base + 4)
+        for i, b in ipairs(scene.turn) do w8(base + at + i - 1, b) end
+        w16(base + 8 + 0xD2 * 2, at)
+      end
+    end
   end
+  if warped and scene.start and not started and u16(var(0x85)) == (scene.stage or 1) and u16(var(0x83)) == 1 then
+    started = true
+    scene.start(G)
+  end
+  if warped and scene.frame then scene.frame(G, n) end
+  if warped and not steps then pressed = pressed or n end
+  if warped and steps and L.route_done() then
+    keys = keys + 1
+    local k = steps[keys]
+    if k then L.press("-", k[1]); L.press(k[2], k[3]) end
+    if keys == #steps then pressed = n + k[1] end
+  end
+  if patched then read_text_log(n) end
   if SCENE_FLAG then
-    if patched then w8(PROOF, warped and reached(n) and 1 or 0) end
-    local ok = patched and u8(SCENE_FLAG) == SCENE_VAL
+    local here = patched and warped and reached(n)
+    if patched then w8(PROOF, here and 1 or 0) end
+    -- Reached: end the run a moment later, so the proof shot and the state show the scene and not what follows it.
+    since = here and (since or n) or nil
+    if since and n >= since + (scene.hold or 60) and not NOSTOP then L.stop() end
+    local ok = (patched or not scene) and u8(SCENE_FLAG) == SCENE_VAL  -- no scene: an edited save (--sav-cases)
     if ok ~= last_ok then
       L.log((ok and "SCENE_OK " or "SCENE_FAIL ") .. (SCENE or "-") .. " frame " .. n)
       last_ok = ok

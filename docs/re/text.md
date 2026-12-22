@@ -56,9 +56,5 @@ have 16 characters. Write only the 17 name bytes: the rest is stats.
 | 1 | 50 bytes | 57 | pilots |
 | 2 | 32 bytes | 125 | weapons and items, mostly half-width katakana |
 
-## Debug leftovers (phase 2)
-- `TALK` entry 120 (file index 119) is a developer menu, `ＳＬＧモード`: map, event, music, sound, face, background and unit
-  tests, and a jump to every stage. File index 120 is its adventure-mode counterpart (guess, from `ＡＤＶモードへ`).
-- 80021B78 opens script 0x79 when bit 7 of the byte at $s0 + 0x16BD is set and 80027EB4(1) returns true (guess: a button
-  test). Forcing that path, or loading entry 120, should give a warp to any stage.
-- The option menu has `イベント再生` (event replay) and `ＢＧＭ再生` lists, including movies.
+## Debug leftovers
+The developers' menus (`TALK` 120, 121) and the debug flag: `debug.md`. Players never see that text, so it stays Japanese.

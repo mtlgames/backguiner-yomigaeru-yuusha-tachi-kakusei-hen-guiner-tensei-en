@@ -1,0 +1,4 @@
+# Goes with the edited battle save of disc 1 for tools/debug/regen.py (scene_states.py regen). Scene names: tools/debug/scenes.lua.
+# scene	flag that proves it (always warp.lua's)	most frames (default 3600; a run ends once the scene is proven)
+# the battle the save was made in
+battle4	8000C010=01

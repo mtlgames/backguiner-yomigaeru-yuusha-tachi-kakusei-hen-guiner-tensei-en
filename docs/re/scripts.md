@@ -23,7 +23,7 @@ byte: end of the entry.
 | Op | Arguments | Use | Count |
 |---|---|---|---|
 | 59 | string | speaker name (28 different ones) | 1062 |
-| 58 | byte, string | message; the byte looks like a voice or face number (guess) | 394 |
+| 58 | byte, string | message; the byte is the typing speed, frames per character | 394 |
 | 1C | string | print: messages, place names, objectives | 1049 |
 | 1F | targets.., string | choice list, one target per `@` line | 61 |
 

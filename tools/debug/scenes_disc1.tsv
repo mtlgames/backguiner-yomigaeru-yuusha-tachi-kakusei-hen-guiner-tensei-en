@@ -1,0 +1,130 @@
+# Scenes of disc 1 for tools/debug/regen.py (scene_states.py regen). Scene names: tools/debug/scenes.lua.
+# scene	flag that proves it (always warp.lua's)	most frames (default 3600; a run ends once the scene is proven)
+# title side: menus, event and music lists, load screen, opening movie
+title	8000C010=01
+menu	8000C010=01
+load	8000C010=01
+options	8000C010=01
+events	8000C010=01
+events2	8000C010=01
+events3	8000C010=01
+events4	8000C010=01
+songs	8000C010=01
+songs2	8000C010=01
+songs3	8000C010=01
+opening	8000C010=01
+# stages: chapter card, then first line of the battle
+stage1	8000C010=01	6000
+talk1	8000C010=01	6000
+stage2	8000C010=01	6000
+talk2	8000C010=01	6000
+stage3	8000C010=01	6000
+talk3	8000C010=01	6000
+stage4	8000C010=01	6000
+talk4	8000C010=01	6000
+stage5	8000C010=01	6000
+talk5	8000C010=01	6000
+# objectives window of each stage
+goal1	8000C010=01
+goal2	8000C010=01
+goal3	8000C010=01
+goal4	8000C010=01
+goal5	8000C010=01
+goal6	8000C010=01
+goal7	8000C010=01
+goal8	8000C010=01
+goal10	8000C010=01
+# story scenes (TALK 30, 31)
+s30_0a	8000C010=01
+s30_14	8000C010=01
+s30_1e	8000C010=01
+s30_28	8000C010=01
+s30_32	8000C010=01
+s30_3c	8000C010=01
+s30_46	8000C010=01
+s30_50	8000C010=01
+s30_5a	8000C010=01
+s30_64	8000C010=01
+s30_6e	8000C010=01
+s31_78	8000C010=01
+s31_82	8000C010=01
+s31_8c	8000C010=01
+s31_96	8000C010=01
+s31_a0	8000C010=01
+s31_a1	8000C010=01
+s31_aa	8000C010=01
+s31_b4	8000C010=01
+# adventure mode, its rooms, the equipment screen
+adv4	8000C010=01
+adv5	8000C010=01
+room1	8000C010=01
+room2	8000C010=01
+room3	8000C010=01
+room4	8000C010=01
+room5	8000C010=01
+room6	8000C010=01
+equip	8000C010=01
+# battle: units
+unit_menu	8000C010=01
+unit_move	8000C010=01
+weapons	8000C010=01
+status	8000C010=01
+status_weapons	8000C010=01
+status_pilot	8000C010=01
+unit_list	8000C010=01
+map	8000C010=01
+# battle: system menu
+system	8000C010=01
+objectives	8000C010=01
+save	8000C010=01
+saved	8000C010=01
+config	8000C010=01
+config_sound	8000C010=01
+config_voice	8000C010=01
+config_grid	8000C010=01
+config_quit	8000C010=01
+ai_attack	8000C010=01
+end_turn	8000C010=01
+# battle: attack, mind attack, repair, level up, synchro, burning, enemy turn
+forecast	8000C010=01
+attack	8000C010=01
+exp	8000C010=01
+level_up	8000C010=01
+destroy	8000C010=01
+forecast_mind	8000C010=01
+attack_mind	8000C010=01
+repair	8000C010=01
+repaired	8000C010=01
+synchro	8000C010=01
+synchroed	8000C010=01
+burning	8000C010=01
+burnt	8000C010=01
+# battle: enemy turn
+enemy_turn	8000C010=01	7000
+enemy_hit	8000C010=01	7000
+# end of a stage
+record	8000C010=01	4200
+save_clear	8000C010=01	4200
+saved_clear	8000C010=01	4200
+retry	8000C010=01	4200
+# disc change prompt
+disc_prompt	8000C010=01
+# movies
+mov01	8000C010=01
+mov02	8000C010=01
+mov03	8000C010=01
+mov05	8000C010=01
+mov06	8000C010=01
+mov07	8000C010=01
+mov08	8000C010=01
+mov09	8000C010=01
+mov10	8000C010=01
+mov11	8000C010=01
+mov12	8000C010=01
+mov13	8000C010=01
+mov14	8000C010=01
+mov15	8000C010=01
+mov16	8000C010=01
+mov17	8000C010=01
+mov18	8000C010=01
+mov19	8000C010=01

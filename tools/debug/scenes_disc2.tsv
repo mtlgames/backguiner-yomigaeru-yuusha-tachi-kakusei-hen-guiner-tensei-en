@@ -1,0 +1,66 @@
+# Scenes of disc 2 for tools/debug/regen.py (scene_states.py regen). Scene names: tools/debug/scenes.lua.
+# scene	flag that proves it (always warp.lua's)	most frames (default 3600; a run ends once the scene is proven)
+# title side
+title	8000C010=01
+menu	8000C010=01
+load	8000C010=01
+options	8000C010=01
+# stages: chapter card, then first line of the battle
+stage6	8000C010=01	6000
+talk6	8000C010=01	6000
+stage7	8000C010=01	6000
+talk7	8000C010=01	6000
+stage8	8000C010=01	6000
+talk8	8000C010=01	6000
+stage9	8000C010=01	6000
+talk9	8000C010=01	6000
+# story scenes (TALK 31, 32, 33); s32_fa is the ending
+s31_be	8000C010=01
+s31_bf	8000C010=01
+s31_c0	8000C010=01
+s31_c1	8000C010=01
+s31_c8	8000C010=01
+s32_d2	8000C010=01
+s32_d3	8000C010=01
+s32_d4	8000C010=01
+s32_dc	8000C010=01
+s32_e6	8000C010=01
+s32_f0	8000C010=01
+s32_fa	8000C010=01
+s33_0a	8000C010=01
+s33_14	8000C010=01
+# adventure mode and its rooms
+adv6	8000C010=01
+adv7	8000C010=01
+adv8	8000C010=01
+adv9	8000C010=01
+adv9_f0	8000C010=01
+room7	8000C010=01
+room8	8000C010=01
+room9	8000C010=01
+# battle of stage 9: seven pilots, the Gainer change
+battle9	8000C010=01	5000
+goal9	8000C010=01	5000
+list9	8000C010=01	5000
+gainer_menu	8000C010=01	5000
+gainer	8000C010=01	5000
+gainer_change	8000C010=01	5000
+# game finished: save prompt
+record_end	8000C010=01	5000
+# movies, ending and credits last
+mov20	8000C010=01
+mov21	8000C010=01
+mov22	8000C010=01
+mov23	8000C010=01
+mov24	8000C010=01
+mov25	8000C010=01
+mov26	8000C010=01
+mov27	8000C010=01
+mov28	8000C010=01
+mov29	8000C010=01
+mov30	8000C010=01
+mov31	8000C010=01
+mov32	8000C010=01
+mov33	8000C010=01
+mov34	8000C010=01
+mov35	8000C010=01
