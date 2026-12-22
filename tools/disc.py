@@ -2,11 +2,14 @@
 
     python -X utf8 tools/disc.py [1|2 ...]        (default: both)
 """
+import struct
 import subprocess
 import sys
 import tempfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
+
+import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 EXE = {1: "SLPS_012.17", 2: "SLPS_012.18"}
@@ -70,6 +73,33 @@ def pack(disc: int, files: dict[str, bytes], image: Path) -> None:
                            cwd=ROOT, capture_output=True, text=True, errors="replace")
         if r.returncode:
             raise RuntimeError(f"mkpsxiso failed on disc {disc}:\n{r.stdout[-1500:]}{r.stderr[-500:]}")
+
+
+def files(sectors: np.ndarray) -> dict[str, tuple[int, int]]:
+    """{path: (first sector, number of sectors)} of an image, given as an array of 2352-byte sectors (sectors())."""
+    def data(first: int, size: int) -> bytes:
+        return sectors[first:first + -(-size // 2048), 24:24 + 2048].tobytes()
+
+    def folder(first: int, size: int, path: str) -> dict[str, tuple[int, int]]:
+        out, raw, p = {}, data(first, size), 0
+        while p < len(raw):
+            if not raw[p]:  # records don't cross a sector's edge
+                p = (p // 2048 + 1) * 2048
+                continue
+            at, length = struct.unpack_from("<I", raw, p + 2)[0], struct.unpack_from("<I", raw, p + 10)[0]
+            name = raw[p + 33:p + 33 + raw[p + 32]]
+            if name not in (b"\0", b"\1"):
+                full = path + name.decode("ascii").split(";")[0]
+                out |= folder(at, length, full + "/") if raw[p + 25] & 2 else {full: (at, -(-length // 2048))}
+            p += raw[p]
+        return out
+
+    root = data(16, 2048)[156:]
+    return folder(struct.unpack_from("<I", root, 2)[0], struct.unpack_from("<I", root, 10)[0], "")
+
+
+def sectors(image: Path) -> np.ndarray:
+    return np.memmap(image, np.uint8, "r").reshape(-1, 2352)
 
 
 if __name__ == "__main__":

@@ -11,7 +11,7 @@ Changed files are kept in work/build/<name>/ too, for tools/debug/view.py.
 import argparse
 import sys
 import time
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -21,6 +21,7 @@ import check_rom  # noqa: E402
 import disc  # noqa: E402
 import extract  # noqa: E402
 import insert  # noqa: E402
+import pictures  # noqa: E402
 
 
 def files(marker: bool = False, qa: dict[str, str] | None = None) -> dict[str, bytes]:
@@ -30,7 +31,10 @@ def files(marker: bool = False, qa: dict[str, str] | None = None) -> dict[str, b
         texts = marker_text.texts()
     else:
         texts = {name: row["en"] for name, row in extract.load().items() if row["en"]}
-    return insert.files(texts | (qa or {}))
+    with ProcessPoolExecutor(1) as other:  # each takes a few seconds and neither needs the other
+        images = other.submit(pictures.files)
+        text = insert.files(texts | (qa or {}))
+        return images.result() | text
 
 
 def build(number: int, name: str, changed: dict[str, bytes]) -> str:

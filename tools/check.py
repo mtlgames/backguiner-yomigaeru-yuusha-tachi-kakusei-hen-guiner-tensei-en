@@ -2,8 +2,9 @@
 
     python -X utf8 tools/check.py [TEST ...]      # e.g. test_rom: only those, side by side
 
-Runs every tests/test_*.py in its own process, several at once, beside the lints: `fit.py --text` (widths) and `batches.py lint` once that exists.
-Each job's output is printed only when it fails. Exit 1 on any failure, or when no test ran.
+Runs every tests/test_*.py in its own process, several at once, beside the lints: `fit.py --text` (widths) and `batches.py lint`.
+A full run also needs every line of docs/polish.md ticked. Each job's output is printed only when it fails.
+Exit 1 on any failure, or when no test ran.
 Tests that need the original discs skip themselves when rom/ is missing.
 """
 import os
@@ -43,6 +44,11 @@ def main():
             if code:
                 ok = False
                 print(out)
+    if not only:
+        polish = (ROOT / "docs/polish.md").read_text(encoding="utf-8").splitlines()
+        if unticked := [ln for ln in polish if ln.startswith("- ") and not ln.startswith("- [x] ")]:
+            ok = False
+            print("FAIL docs/polish.md, not ticked:", *unticked, sep="\n  ")
     print("check ok" if ok else "check FAILED")
     return 0 if ok else 1
 

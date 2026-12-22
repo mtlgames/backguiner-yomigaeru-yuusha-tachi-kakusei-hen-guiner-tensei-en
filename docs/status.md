@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check is next (phase 6, translation, passed 2026-12-23: `tools/phase6.py`). `build.py` makes both
-  discs with all text in English; the redrawn pictures and everything inside the movies are drawn but not in the build yet.
+- **Phase:** 8. QA in the emulator is next (phase 7, insert and check, passed 2026-12-23: `tools/check.py`). `build.py` makes
+  both discs with everything in English: text, pictures, and the subtitles, cards and credits of the movies.
 - **Done:** phase 0 setup; phase 1 recon, in `docs/re/` (start at its `README.md`); phase 2 debug tool (`docs/re/debug.md`);
   phase 3 identity build; phase 4 extraction (`docs/script-format.md`); phase 5 engine (`docs/re/engine.md`) and width gate.
   - Phase 6, text: 2242 rows of `script/` in English. Rows of only dots stay empty on purpose: the game draws its own dots
@@ -19,13 +19,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     "Ving Co., Ltd." has no visible patch. 17 subtitles stay at 17 to 18.2 letters a second: no silence around them.
     The 5 chapters with shortened subtitles were reviewed again: ok.
   - Seen in the emulator: smoke on both discs, the changed windows and strings of this session.
-- **Next (phase 7):**
-  1. Import `graphics/en/WALL2_0..8`, `WALL1_89`, `WALL1_94` and the publisher card (`tools/redraw.py`, `publisher()`) in
-     `build.py`. They are 8bpp TIMs with their own CLUT, index 0 see-through.
-  2. Movie text at run time (D15): hook the strip callback near 8002FAA8 (`docs/re/graphics.md`, Movies). Draw subtitles
-     (2 lines of 42 letters at most, outlined, no box) by frame number (15 fps), the cards from their masks as `on_frame()` in `tools/movtext.py` does (fill, fade, black frames; frames count from 0), and the credits as scrolling text.
-     The scroll table comes from `tools/credits.py` (`work/mov/credits_scroll.tsv`); the build must not need `work/`.
-  3. Extend `tools/check.py` (lint, `romdiff.py` ranges) and set the phase 7 `check` in `docs/status.json`.
+  - Phase 7, pictures: `tools/pictures.py` puts the redrawn cards, logos and publisher card into `WALL1`-`WALL3`.
+  - Phase 7, movies: drawn by the engine while a movie plays (`tools/asm/movies.asm`, `docs/re/engine.md` §Movies; D22, D23).
+    Played in the emulator from start to end with a shot of every subtitle, card and credit page (`tools/debug/movtour.py`,
+    sheets in `work/qa/movies/`). The pace equals the original's, within 9 screen frames a movie.
+  - Phase 7, checks: `tools/check.py` now also proves that the EXE changes only at hooks, strings and new memory, that every
+    translated string is in the build, that archives change only in the listed entries, and that every other file on both discs
+    is the original's, sector by sector. It also needs `docs/polish.md` ticked.
+  - `tools/asm/` was hidden by `.gitignore` until phase 7: commits before it can't build the English discs.
+- **Next (phase 8):**
+  1. Tour both English discs: `tools/debug/regen.py --build en` (scenes, edited saves, every string), then sheets, the
+     manifest and `qa_gate.py` verdicts by the review agent (`vqa.py`). Movie sheets: `work/qa/movies/`, redo with `movtour.py`.
+  2. Zoomed cold-boot shots of every row of the graphics survey (G1-G17, G20), stress saves, `inkbox.py`, `textcover.py`.
+- **Not tried on a console:** the text in movies costs up to 384,000 instructions a frame (the caption of `MOV014`), subtitles
+  about 85,000; a frame has 2.26 million cycles. The emulator shows no slowdown, but it may be more generous than a PlayStation.
 - **Not reached by a scene:** the win and lose events of single stages (their text is in the string viewer).
 - **Unsure by ear:** the first seconds of `MOV015` (radio talk under music, no subtitle), `MOV006:03` and `MOV010:09`.
 - **Open bugs:** none.

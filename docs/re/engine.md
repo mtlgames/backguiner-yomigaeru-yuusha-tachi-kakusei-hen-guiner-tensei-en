@@ -27,11 +27,13 @@ How the game itself draws text: `text.md`.
 | Address | Content |
 |---|---|
 | 80093AB8 | end of the BSS; start of the heap in the original |
-| 80093AC0 | code (`CODE`), at most 0x1000 bytes |
-| 80094AC0 | font (`FONT`): 95 records of u8 advance, u8 "print reads it as a code", 12 u16 rows |
-| 800954C0 | addresses of up to 1024 strings (`PTRS`) |
-| 800964C0 | the strings; must end below 800B0000 (`LIMIT`) |
-| after it | the heap, whose start is patched at 8004922C |
+| 80093AC0 | code (`CODE`), at most 0x1800 bytes |
+| 800952C0 | font (`FONT`): 95 records of u8 advance, u8 "print reads it as a code", 12 u16 rows |
+| 80095CC0 | addresses of up to 1024 strings (`PTRS`) |
+| 80096CC0 | the strings |
+| after them | subtitles, cards and credits of the movies (`tools/moviedata.py`), about 48,600 bytes; the EXE file ends here |
+| after that | 0x2800 bytes to draw them in (`MOVBUF`), not in the file; must end below 800B0000 (`LIMIT`). Now 800A9800 |
+| then | the heap, whose start is patched at 8004922C |
 
 The EXE file grows to reach there; the BSS inside it is zero. The game takes one block of 0x140000 bytes from the heap and nothing
 else, which left 0x24540 bytes unused; the payload takes at most 0x1C548 of them. `warp.lua` uses 801F0000-801F3FFF, also in that
@@ -50,6 +52,11 @@ pool chunk 0. `insert.talk()` stops the build if a script is larger, packed or n
 | 800206EC | `vsprintf` | a format that is `[str:N]` is looked up first |
 | 80027874 | `strcpy` in `menu` | copies inserted strings in, because the menu splits its text at `@` itself |
 | 800267D0, 80026988 | `message` | font choice; proportional letters are typed one by one |
+
+| 800305E0 | `sprintf` of the movie's file name | the movie's number: finds its record |
+| 8002FFD0 | `DecDCTin` in the player's loop | a frame begins: finds what it shows, draws the letters into bitmaps |
+| 8002FAE8 | the player's callback for a decoded strip | changes the strip before it goes to the screen |
+| 80030660 | the call after a movie | nothing is drawn any more |
 
 Hooks at the start of a function are `j new; nop`, so `warp.lua` can still move those two instructions into its log stub.
 
@@ -70,6 +77,25 @@ each side. "Natsumi Midorikawa" is 101 px wide.
 | place and time, preset 6 (80065F28) | w 192 | 288: a building and a room share it |
 | battle messages and quotes (80040748-80040778) | y 184, h 32: 2 lines of 16 | y 183, h 36: 3 lines of 12 |
 | name under a portrait (op 1B in `TALK` 54-59, `insert.wider()`) | x 220, w 84 | x 192, w 112 |
+
+## Movies
+`tools/asm/movies.asm`; data `tools/moviedata.py` (its docstring has the layout), from `movies/*.tsv` and the masks in
+`graphics/en/movies/`. The movie files are not touched (D15).
+
+- The player (8002FDDC) has a frame decoded as 20 strips of 16 x 240 pixels, 3 bytes each, in two buffers in turn. The callback
+  8002FAA8 runs in the interrupt after each strip: it starts the next strip and sends the finished one to the screen. The hook
+  comes before both, so the decoder never writes into a strip that is still being drawn on or sent.
+- gp+0x384 (8006A4A4) is the number of the frame whose data was read last, from 1. While strips arrive it is already the next
+  frame's; only at 8002FFD0 is it the frame about to be decoded. The hook there takes it, minus 1.
+- Battle movies (`BTL.STR`) go through another caller (80030200) and never get a record.
+- The player stops 15 frames before a movie's end.
+- `tests/test_movies.py` runs this code in an emulated CPU and compares it with `movtext.on_frame()` and the tables;
+  `tools/debug/movshow.py` shows any frame that way; `tools/debug/movtour.py` plays the movies in the emulator with a shot of
+  every subtitle and measures the pace against the original.
+
+## Pictures
+`tools/pictures.py` puts `graphics/en/*.png` and the publisher card into `WALL1`-`WALL3`. All four `WALL` archives are read by
+one routine (8001F538), so a packed picture may be as large as the largest of them.
 
 ## Marker discs
 `build.py --marker`: every line shows its own id and filler as wide as the Japanese (`tools/marker.py`).

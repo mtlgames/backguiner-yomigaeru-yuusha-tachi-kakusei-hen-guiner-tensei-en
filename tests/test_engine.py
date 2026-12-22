@@ -35,6 +35,7 @@ class Machine:
 
     def __init__(self, exe: bytes):
         self.uc = unicorn.Uc(unicorn.UC_ARCH_MIPS, unicorn.UC_MODE_MIPS32 | unicorn.UC_MODE_LITTLE_ENDIAN)
+        self.uc.ctl_set_tcg_buffer_size(16 << 20)  # its default is so large that a few machines beside emulators use up the memory
         self.uc.mem_map(0, 0x200000)
         self.write(0x80010000, exe[0x800:])
         self.vram = [[EMPTY] * 320 for _ in range(240)]

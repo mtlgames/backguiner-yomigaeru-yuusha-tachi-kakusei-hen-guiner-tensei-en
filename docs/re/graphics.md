@@ -55,13 +55,11 @@ STR, 320x240 (BTL 192x144), 15 fps, stereo 18.9 kHz XA. `tools/movies.py` cuts t
 transcribes. Subtitles: `movies/subs.tsv` (417 lines, start and end in seconds). `MOV014`, `030`, `033` and `034` have no words (cries,
 music); the songs over the credits are not subtitled (D17).
 
-The movies are not re-encoded (D15). The player at 80030334 (called from 8003055C) decodes 24-bit MDEC strips, 16 px
-wide, into RAM; the callback near 8002FAA8 uploads them; gp+0x384 holds the frame number. Phase 7 hooks that callback to change the
-strips before the upload: subtitles in the game's 12 px font with an outline, cards from the masks, credits as text on
-cleared rows 124-239, scrolling as in `work/mov/credits_scroll.tsv` (`tools/credits.py`).
+The movies are not re-encoded (D15): the engine draws into the decoded picture (`engine.md` §Movies). Subtitles are in the
+12 px font, bold, with an outline; cards come from the masks; credits are text on cleared rows 124-239, scrolling as in
+`movies/scroll.tsv` (`tools/credits.py`).
 
-The tables count frames from 0 (time x 15); the frame number in the STR sector headers counts from 1, so check which one
-gp+0x384 follows before using it. `movies/cards.tsv` has every frame with Japanese lettering, measured on fully decoded
+The tables count frames from 0 (time x 15); the player's number, from the STR sector headers, counts from 1. `movies/cards.tsv` has every frame with Japanese lettering, measured on fully decoded
 movies (`ffmpeg -ss` is up to 2 frames off here: pick frames by index). Each card also has a fill, a fade per frame and
 the frames where the whole screen goes black (columns: `tools/movtext.py`; reasons: D20, D21). `on_frame()` there is the
 reference for the engine: its preview shows each card's first and last frame and one more on either side.
