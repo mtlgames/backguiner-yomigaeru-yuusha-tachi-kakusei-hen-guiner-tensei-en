@@ -23,6 +23,16 @@ then one entry by offset), so entries may move and the archive may grow. `FACE.B
 `u32 count, u32 file size, count * (u32 id, u32 offset, u32 size)`. `WALL1.BPE` entries 0-78 are archives themselves
 (body, two eye frames, position data) with the tag `ﾊﾞｯｸｶﾞｲﾅｰ  CELL` after the table.
 
+Packing - verified: entries lie in table order, padded with zeros to 0x800 or 4, the archive's end too; an empty slot
+holds the next entry's offset. `bpe.pack()` rebuilds all 24 archives byte for byte; it doesn't build the archives inside
+`WALL1.BPE` (no text there). The 0x400-byte table read holds 127 entries, and `TALK.BPE` has 127: it can't get more.
+
+## Rebuilding the discs - verified (`tests/test_identity_discs.py`)
+`disc.pack()` runs `mkpsxiso` on the unpacked tree; with no edits both images equal the dumps. Files may grow and move:
+a disc 1 with `TALK.BPE` 0x36000 bytes longer, every script at a new offset and every later file at a new sector, showed
+the same proof shots as the original for the opening movie, stage 1, a battle talk, an objectives window and two story
+scenes (tried 2026-12-23, `opening stage1 talk5 goal10 s30_0a s30_50`). Voice clips and battle movies were not in that run.
+
 ## Compression `BPEver@` - verified (all entries expand to the size in their header)
 Philip Gage's byte-pair encoding. Header 0x18 bytes:
 
@@ -38,7 +48,12 @@ Philip Gage's byte-pair encoding. Header 0x18 bytes:
 
 Each block: pair table (Gage's run format), **little-endian** u16 size (Gage's original is big-endian), packed bytes.
 Code: check 8002CCB8, expand 8002CD58 with its loop at 8002CA48. An entry that isn't `BPEver` is used as it is, so an
-edited entry may also be stored raw. `tools/bpe.py` unpacks; the packer comes in phase 3.
+edited entry may also be stored raw.
+
+Packing - verified: `bpe.compress()` gives back all 910 `BPEver` entries byte for byte (`tests/test_identity.py`). It is
+Gage's 1994 compressor with 0x2000-byte blocks, at most 200 different byte values per block, 0x2000 hash slots (4096, his
+default, breaks ties differently) and pairs replaced from 3 occurrences up. Data that ends on a full block gets one more,
+empty block.
 
 ## Memory - verified by reading the code
 - EXE loads at 80010000, size 0x5A800. Startup clears BSS 8006A3F0-80093AB8; the heap runs from there to the stack

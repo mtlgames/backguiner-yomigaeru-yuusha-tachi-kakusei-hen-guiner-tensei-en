@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after clone: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 build.py`        -> build/backguiner_en_disc1.cue, build/backguiner_en_disc2.cue (checks the dumps against `rom.sha1` first; build.py arrives in phase 3)
+- Build:    `python -X utf8 build.py`        -> build/backguiner_en_disc1.cue, build/backguiner_en_disc2.cue (checks the dumps against `rom.sha1` first; changed files go in its `edits()`)
 - Check:    `python -X utf8 tools/check.py`  (disc hashes + tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/backguiner_en_disc1.cue --out work/qa/smoke1 --route tools/routes/boot.txt --smoke` (and disc 2; originals: `python -X utf8 tools/doctor_check.py`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/backguiner_en_disc1.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 3600 --sheet` (scene names: `tools/debug/scenes_disc1.tsv`, `scenes_disc2.tsv`, defined in `scenes.lua`; originals in `rom/` work too; never ask the user to play to a scene)

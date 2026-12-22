@@ -1,9 +1,11 @@
-"""Unpack the original discs with dumpsxiso into work/disc<N>/ (tree/ and layout.xml), once.
+"""Unpack the original discs with dumpsxiso into work/disc<N>/ (tree/ and layout.xml), once; pack() rebuilds an image.
 
     python -X utf8 tools/disc.py [1|2 ...]        (default: both)
 """
 import subprocess
 import sys
+import tempfile
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,23 +16,60 @@ def cue(disc: int) -> Path | None:
     return next((ROOT / "rom").glob(f"*(Disc {disc}).cue"), None)
 
 
+def tool(name: str) -> Path:
+    found = next((p for p in (ROOT / "tools" / "mkpsxiso").rglob(f"{name}*") if p.stem == name and p.is_file()), None)
+    if found is None:
+        raise FileNotFoundError(f"tools/mkpsxiso has no {name} (see AGENTS.md)")
+    return found
+
+
 def tree(disc: int) -> Path:
     """work/disc<N>/tree, unpacking it first when it isn't there. Paths in layout.xml stay relative."""
     out = ROOT / "work" / f"disc{disc}"
     done = out / "layout.xml"
     if not done.is_file():
-        tool = next((ROOT / "tools" / "mkpsxiso").rglob("dumpsxiso*"), None)
         image = cue(disc)
-        if tool is None or image is None:
-            raise FileNotFoundError("tools/mkpsxiso or the dump in rom/ is missing (see AGENTS.md)")
+        if image is None:
+            raise FileNotFoundError("the dump in rom/ is missing (see AGENTS.md)")
         out.mkdir(parents=True, exist_ok=True)
         part = f"work/disc{disc}/layout.part.xml"
-        r = subprocess.run([str(tool), "-x", f"work/disc{disc}/tree", "-s", part, str(image)], cwd=ROOT,
+        r = subprocess.run([str(tool("dumpsxiso")), "-x", f"work/disc{disc}/tree", "-s", part, str(image)], cwd=ROOT,
                            capture_output=True, text=True, errors="replace")
         if r.returncode:
             raise RuntimeError(f"dumpsxiso failed on disc {disc}:\n{r.stdout[-1500:]}{r.stderr[-500:]}")
         (ROOT / part).replace(done)
     return out / "tree"
+
+
+def pack(disc: int, files: dict[str, bytes], image: Path) -> None:
+    """Write image (.bin) and its .cue: the original disc with `files` ({"DATA/TALK.BPE": bytes}) replaced.
+
+    The unpacked tree is never touched: replaced files go to a temporary folder that the layout names one by one.
+    """
+    source = tree(disc)
+    image.parent.mkdir(parents=True, exist_ok=True)
+    layout = ET.parse(source.parent / "layout.xml")
+    root = layout.getroot().find("track/directory_tree")
+    with tempfile.TemporaryDirectory(prefix=f"pack{disc}_", dir=ROOT / "work") as tmp:
+        root.set("source", f"../disc{disc}/tree")
+        layout.getroot().find("track/license").set("file", f"../disc{disc}/tree/license_data.dat")
+        for n, (path, data) in enumerate(files.items()):
+            *dirs, name = path.split("/")
+            node = root
+            for d in dirs:
+                node = node.find(f"dir[@name='{d}']") if node is not None else None
+            node = node.find(f"file[@name='{name}']") if node is not None else None
+            if node is None:
+                raise KeyError(f"disc {disc} has no file {path}")
+            new = Path(tmp) / f"{n:03d}.bin"
+            new.write_bytes(data)
+            node.set("source", new.as_posix())
+        xml = Path(tmp) / "layout.xml"
+        layout.write(xml, encoding="utf-8")
+        r = subprocess.run([str(tool("mkpsxiso")), "-y", "-o", str(image), "-c", str(image.with_suffix(".cue")), str(xml)],
+                           cwd=ROOT, capture_output=True, text=True, errors="replace")
+        if r.returncode:
+            raise RuntimeError(f"mkpsxiso failed on disc {disc}:\n{r.stdout[-1500:]}{r.stderr[-500:]}")
 
 
 if __name__ == "__main__":

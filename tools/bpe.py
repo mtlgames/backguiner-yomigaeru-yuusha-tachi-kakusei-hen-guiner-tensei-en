@@ -2,6 +2,8 @@
 
     python -X utf8 tools/bpe.py list FILE.BPE
     python -X utf8 tools/bpe.py unpack FILE.BPE OUTDIR     (one NNN.bin per entry, decompressed)
+
+compress() and pack() give back the original files byte for byte (tests/test_identity.py).
 """
 import struct
 import sys
@@ -9,6 +11,10 @@ from pathlib import Path
 
 MAGIC = b"BPEver"
 HEADER = 0x18
+BLOCK = 0x2000      # a block ends at this many bytes,
+MAXCHARS = 200      # or once this many different byte values are in it
+HASH = 0x2000       # pair-count slots: ties between pairs go to the lowest slot, so the size matters
+THRESHOLD = 3       # a pair is replaced only if it occurs this often
 
 
 def checksum(header: bytes) -> int:
@@ -69,6 +75,113 @@ def decompress(data: bytes) -> bytes:
     return bytes(out)
 
 
+def _pair_table(left: list[int], right: list[int]) -> bytes:
+    """Gage's run format. The odd-looking run condition is his, and decides the exact bytes."""
+    out = bytearray()
+    c = 0
+    while c < 256:
+        if left[c] == c:
+            n = 1
+            c += 1
+            while n < 127 and c < 256 and left[c] == c:
+                n += 1
+                c += 1
+            out.append(n + 127)
+            n = 0
+            if c == 256:
+                break
+        else:
+            n = 0
+            c += 1
+            while (n < 127 and c < 256 and left[c] != c) or (n < 125 and c < 254 and left[c + 1] != c + 1):
+                n += 1
+                c += 1
+            out.append(n)
+            c -= n + 1
+        for _ in range(n + 1):
+            out.append(left[c])
+            if left[c] != c:
+                out.append(right[c])
+            c += 1
+    return bytes(out)
+
+
+def _pack_block(src: bytes) -> bytes:
+    first, second, count = [0] * HASH, [0] * HASH, [0] * HASH
+
+    def slot(a, b):
+        i = (a ^ (b << 5)) & (HASH - 1)
+        while count[i] and (first[i] != a or second[i] != b):
+            i = (i + 1) & (HASH - 1)
+        first[i], second[i] = a, b
+        return i
+
+    def more(a, b):
+        i = slot(a, b)
+        if count[i] < 255:
+            count[i] += 1
+
+    def fewer(a, b):
+        i = slot(a, b)
+        if count[i] > 1:
+            count[i] -= 1
+
+    for a, b in zip(src, src[1:]):
+        more(a, b)
+    used = set(src)
+    left, right = list(range(256)), [0] * 256
+    buf = src
+    for code in range(255, -1, -1):
+        if code in used:
+            continue
+        best = max(count)
+        if best < THRESHOLD:
+            break
+        i = count.index(best)
+        a, b = first[i], second[i]
+        pair = bytes((a, b))
+        out = bytearray()
+        r, hit = 0, buf.find(pair)
+        while hit >= 0:
+            out += buf[r:hit]
+            r = hit + 2
+            if out:
+                fewer(out[-1], a)
+                more(out[-1], code)
+            if r < len(buf):
+                fewer(b, buf[r])
+                more(code, buf[r])
+            out.append(code)
+            hit = buf.find(pair, r)
+        buf = bytes(out + buf[r:])
+        left[code], right[code] = a, b
+        count[slot(a, b)] = 1
+    return _pair_table(left, right) + struct.pack("<H", len(buf)) + buf
+
+
+def split(data: bytes) -> list[bytes]:
+    """Cut data into blocks as the original packer did, with its empty last block when the data ends on a full one."""
+    out = []
+    start = 0
+    while True:
+        seen = set()
+        end = start
+        while end < len(data) and end - start < BLOCK and len(seen) < MAXCHARS:
+            seen.add(data[end])
+            end += 1
+        out.append(data[start:end])
+        if end == len(data) and end - start < BLOCK and len(seen) < MAXCHARS:
+            return out
+        start = end
+
+
+def compress(data: bytes) -> bytes:
+    blocks = [_pack_block(b) for b in split(data)]
+    body = b"".join(blocks)
+    head = MAGIC + b"@\0" + struct.pack("<IIHHH", len(data), len(body), BLOCK, len(blocks), 0)
+    return head + struct.pack("<H", checksum(head)) + body
+
+
 def entries(arc: bytes) -> list[tuple[int, int]]:
     """(offset, size) of each archive entry: u32 count, u32 total size, then count * (u32 offset, u32 size)."""
     count, _total = struct.unpack_from("<II", arc, 0)
@@ -79,6 +192,33 @@ def entries(arc: bytes) -> list[tuple[int, int]]:
         if off + size > len(arc):
             raise ValueError("entry past the end of the archive")
     return table
+
+
+def face_entries(arc: bytes) -> list[tuple[int, int, int]]:
+    """(id, offset, size) of each FACE.BPE entry: the one archive with an id before each offset."""
+    count = struct.unpack_from("<I", arc, 0)[0]
+    return [struct.unpack_from("<III", arc, 8 + i * 12) for i in range(count)]
+
+
+def pack(items: list[bytes], align: int, ids: list[int] | None = None) -> bytes:
+    """Build an archive from its entries as stored (b"" = empty slot). align: 0x800 or 4, as in the original file."""
+    def pad(n):
+        return -(-n // align) * align
+
+    if ids is not None and len(ids) != len(items):
+        raise ValueError("one id per entry")
+    pos = pad(8 + len(items) * (8 if ids is None else 12))
+    table = bytearray()
+    body = bytearray()
+    start = pos
+    for i, item in enumerate(items):
+        if ids is not None:
+            table += struct.pack("<I", ids[i])
+        table += struct.pack("<II", pos, len(item))
+        body += item + bytes(pad(len(item)) - len(item))
+        pos = start + len(body)
+    head = struct.pack("<II", len(items), pos) + table
+    return head + bytes(start - len(head)) + body
 
 
 def main() -> int:
