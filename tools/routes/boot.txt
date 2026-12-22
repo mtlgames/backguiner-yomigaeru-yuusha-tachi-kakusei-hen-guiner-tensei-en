@@ -1,0 +1,8 @@
+# Cold boot to the title menu (new game / load / options), both discs. Measured on the original, PCSX-Redux qa-2.
+# VING logo ~frame 600-900. Disc 1 then plays the opening movie (first start skips it); disc 2 goes straight to
+# the title, where the first start may already open the menu: start does not leave the menu again.
+1100 -
+6 start
+500 -
+6 start
+300 -
