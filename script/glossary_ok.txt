@@ -1,0 +1,8 @@
+exe:0103C8 the chapter title has 138 px; the replay list's title names the Ground Force
+exe:0122DC the console's save title holds 32 characters
+exe:012304 the console's save title holds 32 characters
+sta0:040 on foot; the unit column has 80 px and her full name is in the pilot column beside it
+sta0:041 on foot; the unit column has 80 px and her full name is in the pilot column beside it
+sta0:042 on foot; the unit column has 80 px and her full name is in the pilot column beside it
+sta1:029 the pilot column has 104 px
+sta1:030 the pilot column has 104 px

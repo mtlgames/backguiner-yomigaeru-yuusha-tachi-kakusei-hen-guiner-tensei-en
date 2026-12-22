@@ -1,110 +1,110 @@
 id	box	speaker	en	jp
-054:02b7	caption			会議室
-054:02fe	talk	草加 雫		よーし、じゃあここについて説明してやるよ。[wait]
-054:034d	talk	草加 雫		この特警本部内には、様々な部署があって[n]それぞれの部署は同じ建物内でも完全に[n]分けられているんだ。[wait]
-054:03b5	talk	草加 雫		[clear]で、俺達「特機隊」に割り当てられているのは[n]このビルの地上部３フロアと地下３フロアなんだ。[wait]
-054:0418	talk	草加 雫		[clear]まず、ここ２階にあるのがこの会議室。[wait]
-054:0482	talk	草加 雫		奥の局長室には、須田のおっさんがいる。[wait]
-054:04b9	caption	草加 雫		局長室
-054:04fa	talk	緑川 なつみ		えっ、須田警視ってここで一番偉い人なんでしょう？[wait]
-054:054a	caption	緑川 なつみ		会議室
-054:0586	free			[half]須田 警視
-054:05b0	talk	草加 雫		ま、建前上はそういうことだけど、実質的には[n]瀬川隊長が全てを取り仕切っているのさ。[n]警視の役割は対外的な苦情処理係ってところだな。[wait]
-054:0638	talk	草加 雫		[clear]２階はこんなとこだ。[n]次は３階を案内するぜ。[wait]
-054:0700	caption			２Ｆ
-054:0783	caption			３Ｆ
-054:07bc	talk	草加 雫		ここ３階には、隊員達の部屋がある。[wait]
-054:0824	talk	草加 雫		ここが慎の部屋だ。[n]狭いけど、一応個室だぜ。[wait]
-054:089a	talk	草加 雫		そして、ここがなつみの部屋だ。[n]後は、俺達の部屋や空き部屋になっている。[wait]
-054:08e9	talk	草加 雫		[clear]よし、次は１階だ。[wait]
-054:0986	caption	草加 雫		２Ｆ
-054:0a48	caption	草加 雫		１Ｆ
-054:0a73	caption	草加 雫		執務室
-054:0af9	talk	草加 雫		ここが、執務室。[n]デスクワークはここでするんだ。[wait]
-054:0b3b	talk	草加 雫		[clear]でも、俺はデスクワークなんてかったるいから[n]あんまり、ここにはいないんだ。[wait]
-054:0ba7	talk	矢代 要		何言ってるの。[n]そういう問題じゃないでしょ。[wait]
-054:0bf3	talk	草加 雫		へへへ、面目ない。[n]ところで、隊長とひびきさんはどこ行ったんだ？[wait]
-054:0c55	talk	宮下 絵里		隊長達は、慎君やなつみちゃんのシンクロレベルの[n]検査をするために地下３階のシミュレーションルーム[n]で準備をしているわ。[wait]
-054:0cd1	talk	宮下 絵里		[clear]後で、よってみてね。[wait]
-054:0d07	talk	水樹 慎		わかりました。[n]ところで、この建物ってあんまり広くないんですね。[wait]
-054:0d58	talk	水樹 慎		[clear]あの「シェル」とかいうロボットにのるくらいだからもっとすごい基地みたいなの想像してたんですけど。プールの中からロボットが出てくるとか…[wait]
-054:0e04	talk	緑川 なつみ		恥ずかしい奴…[wait]
-054:0e35	talk	宮下 絵里		特警本部内でも、ここは他の区画と分離されているの。[n]私達「特機隊」だけの占有スペースなの。[wait]
-054:0eaf	talk	矢代 要		それだけ、私達は特別ってこと。[n]その辺の理由は後でゆっくり教えてアゲル。[wait]
-054:0f16	talk	水樹 慎		あ、はははは。[wait]
+054:02b7	caption		Conference Room	会議室
+054:02fe	talk	草加 雫	Okaaay, let me give ya the rundown on this place.[wait]	よーし、じゃあここについて説明してやるよ。[wait]
+054:034d	talk	草加 雫	Special Police HQ has all kinds of departments in[n]it, and even though they're in the same building,[n]they're completely walled off from each other.[wait]	この特警本部内には、様々な部署があって[n]それぞれの部署は同じ建物内でも完全に[n]分けられているんだ。[wait]
+054:03b5	talk	草加 雫	[clear]The part that belongs to us, the Mobile Unit, is[n]three floors above ground and three below.[wait]	[clear]で、俺達「特機隊」に割り当てられているのは[n]このビルの地上部３フロアと地下３フロアなんだ。[wait]
+054:0418	talk	草加 雫	[clear]First up, we're on the second floor.[n]This here's the Conference Room.[wait]	[clear]まず、ここ２階にあるのがこの会議室。[wait]
+054:0482	talk	草加 雫	In the back there's the Director's Office.[n]That's where old man Suda hangs out.[wait]	奥の局長室には、須田のおっさんがいる。[wait]
+054:04b9	caption	草加 雫	Director's Office	局長室
+054:04fa	talk	緑川 なつみ	Huh? Isn't Superintendent Suda the most[n]important person here?[wait]	えっ、須田警視ってここで一番偉い人なんでしょう？[wait]
+054:054a	caption	緑川 なつみ	Conference Room	会議室
+054:0586	free		Superintendent Suda	[half]須田 警視
+054:05b0	talk	草加 雫	Well, officially, yeah. But it's Captain Segawa who[n]really runs the show. The superintendent's more like[n]the guy who handles complaints from outside.[wait]	ま、建前上はそういうことだけど、実質的には[n]瀬川隊長が全てを取り仕切っているのさ。[n]警視の役割は対外的な苦情処理係ってところだな。[wait]
+054:0638	talk	草加 雫	[clear]That's about it for the second floor.[n]Next I'll show ya the third.[wait]	[clear]２階はこんなとこだ。[n]次は３階を案内するぜ。[wait]
+054:0700	caption		2F	２Ｆ
+054:0783	caption		3F	３Ｆ
+054:07bc	talk	草加 雫	The third floor's where us members have our rooms.[wait]	ここ３階には、隊員達の部屋がある。[wait]
+054:0824	talk	草加 雫	This one's yours, Shin.[n]It's cramped, but hey, it's all your own.[wait]	ここが慎の部屋だ。[n]狭いけど、一応個室だぜ。[wait]
+054:089a	talk	草加 雫	And this one's Natsumi's. The rest are our[n]rooms, plus some empty ones.[wait]	そして、ここがなつみの部屋だ。[n]後は、俺達の部屋や空き部屋になっている。[wait]
+054:08e9	talk	草加 雫	[clear]All right, on to the first floor.[wait]	[clear]よし、次は１階だ。[wait]
+054:0986	caption	草加 雫	2F	２Ｆ
+054:0a48	caption	草加 雫	1F	１Ｆ
+054:0a73	caption	草加 雫	Office	執務室
+054:0af9	talk	草加 雫	This is the Office. It's where we do our desk work.[wait]	ここが、執務室。[n]デスクワークはここでするんだ。[wait]
+054:0b3b	talk	草加 雫	[clear]But desk work bores me to death, so[n]I'm hardly ever here.[wait]	[clear]でも、俺はデスクワークなんてかったるいから[n]あんまり、ここにはいないんだ。[wait]
+054:0ba7	talk	矢代 要	Listen to you! That's not how it works, hon.[wait]	何言ってるの。[n]そういう問題じゃないでしょ。[wait]
+054:0bf3	talk	草加 雫	Heh heh heh, guilty as charged.[n]So where'd the captain and Hibiki-san get to?[wait]	へへへ、面目ない。[n]ところで、隊長とひびきさんはどこ行ったんだ？[wait]
+054:0c55	talk	宮下 絵里	They're down in the Simulation Room on[n]B3, setting up to test Shin-kun's and[n]Natsumi-chan's Synchro Levels.[wait]	隊長達は、慎君やなつみちゃんのシンクロレベルの[n]検査をするために地下３階のシミュレーションルーム[n]で準備をしているわ。[wait]
+054:0cd1	talk	宮下 絵里	[clear]Stop by there later, okay?[wait]	[clear]後で、よってみてね。[wait]
+054:0d07	talk	水樹 慎	Got it. You know, this building isn't[n]really all that big, is it?[wait]	わかりました。[n]ところで、この建物ってあんまり広くないんですね。[wait]
+054:0d58	talk	水樹 慎	[clear]I mean, you ride around in those Shell robots,[n]so I was picturing some awesome base.[n]Like, robots rising up out of the swimming pool...[wait]	[clear]あの「シェル」とかいうロボットにのるくらいだからもっとすごい基地みたいなの想像してたんですけど。プールの中からロボットが出てくるとか…[wait]
+054:0e04	talk	緑川 なつみ	You're so embarrassing...[wait]	恥ずかしい奴…[wait]
+054:0e35	talk	宮下 絵里	We're sealed off from the other sections,[n]even inside Special Police HQ.[n]This space belongs to the Mobile Unit alone.[wait]	特警本部内でも、ここは他の区画と分離されているの。[n]私達「特機隊」だけの占有スペースなの。[wait]
+054:0eaf	talk	矢代 要	It just goes to show how special we are.[n]I'll teach you allll about why later, nice and slow.[wait]	それだけ、私達は特別ってこと。[n]その辺の理由は後でゆっくり教えてアゲル。[wait]
+054:0f16	talk	水樹 慎	Uh, ha ha ha ha...[wait]	あ、はははは。[wait]
 054:0f48	talk	緑川 なつみ		………[wait]
-054:0f6f	talk	草加 雫		でも、本部内にはもっと立派な設備もあるんだぜ。[n]やっぱ俺達のとこは、予算がケチられているよな。[wait]
-054:0fdf	talk	草加 雫		[clear]こっちは命をはってリゴルズどもを[n]やっつけてんのに、上の連中は何を考えているんだ。[wait]
-054:1055	talk	宮下 絵里		それは、ケチなだけじゃないとおもうなぁ。[wait]
-054:109e	talk	矢代 要		そうそう、誰かさんがよく備品を壊すからでしょ。[wait]
-054:10ef	talk	宮下 絵里		そういえば、本部中央ビルのエレベーターの[n]操作パネルを壊して職員を３時間もカンヅメに[n]したのは誰でしたっけ？[wait]
-054:117a	talk	草加 雫		う……[n]さ、さあ、次は警備室だ。[wait]
-054:11e0	caption	草加 雫		１Ｆ
-054:120d	talk	宮下 絵里		あ～、逃げた。[wait]
-054:124a	caption	宮下 絵里		警備室
-054:127e	talk	草加 雫		ここは警備室。[n]警備のおっちゃんが建物内をモニターしているんだ。[wait]
-054:12c5	talk	草加 雫		[clear]勝手に入ると、どやされるからな。[n]じゃあ、地下１階に行こう。[wait]
-054:1322	caption	草加 雫		１Ｆ
-054:13ac	caption	草加 雫		Ｂ１Ｆ
-054:13db	talk	草加 雫		地下１階には食堂と室内プールがある。[wait]
-054:1420	talk	草加 雫		[clear]プールでは、基礎体力をつけるための[n]訓練があるからな。[n]俺がビシビシしごいてやるから覚悟しとけよ。[wait]
-054:14a2	talk	水樹 慎		いぃぃぃ。[wait]
-054:14c3	talk	水樹 慎		[clear]プールの隣には更衣室がある。[n]のぞくなよ、慎。[wait]
-054:1512	talk	水樹 慎		のぞきませんよ。雫さんなんか…[wait]
-054:1551	talk	草加 雫		ん、なんか言ったか？[wait]
-054:1585	talk	水樹 慎		い、いいえ、何も…[wait]
-054:15b8	talk	草加 雫		よし、次は地下２階だ。[wait]
-054:1660	caption	草加 雫		Ｂ２Ｆ
-054:169c	caption	草加 雫		射撃訓練場
-054:16d2	free			[half]宮下 絵里
-054:16fc	talk	草加 雫		ここは射撃訓練場。[n]絵里が射撃を教えてくれるって言ってただろ。[wait]
-054:174c	talk	草加 雫		[clear]ここだけの話、絵里って病的なガンマニアなんだぜ。[n]こないだなんか、うっとりした眼で銃を[n]磨いていたんだ。[wait]
-054:17c7	talk	草加 雫		[clear]危ないやつだよな。[n]いくら先輩でも、そんなとこまで真似するなよ。[wait]
-054:182c	talk	緑川 なつみ		（雫さんが言うと説得力あるような、ないような…）[wait]
-054:187c	talk	水樹 慎		（誰しも他人の欠点はよくみえるんだなぁ）[wait]
-054:18cf	caption			Ｂ２Ｆ
-054:1907	caption			メディカルルーム
-054:1943	free			[half]相田 ひびき
-054:196f	talk	草加 雫		ここはメディカルルーム。[n]前はもっと立派なのがあったんだけど、ご存じの通り[n]慎が派手に壊してくれちまった。[wait]
-054:19f7	talk	水樹 慎		そんなこと言われたって、あの時は意識なかったし…[wait]
-054:1a48	talk	草加 雫		ま、いいさ。気にすんなよ。[n]どうせ、俺達のサイフが痛む訳じゃないんだ。[n]だけど、後でひびきさんには謝っておくんだぜ。[wait]
-054:1ada	talk	水樹 慎		はい、わかりました。[wait]
-054:1b3b	caption			格技場
-054:1b6d	free			[half]矢代 要
-054:1b95	talk	草加 雫		ここは格技場。[n]要さんが柔道を教えてくれる。[wait]
-054:1be4	talk	緑川 なつみ		要さんて、ハーフなんでしょ。[n]それにあんなに色っぽいのに、なんか意外ですよね。[wait]
-054:1c5c	talk	水樹 慎		いいじゃないか。優しそうで…[wait]
-054:1c9c	talk	緑川 なつみ		ふん、慎は別の意味で嬉しいんでしょ！[wait]
-054:1cf3	talk	草加 雫		じゃあ、残りは地下３階だ。[wait]
-054:1d2d	caption	草加 雫		Ｂ２Ｆ
-054:1df0	caption	草加 雫		Ｂ３Ｆ
-054:1e2c	caption	草加 雫		シェル格納庫
-054:1e58	talk	草加 雫		ここは、シェル格納庫。[n]今はリブラルしか出てないけれどシャッターの[n]奥には、俺達の機体も格納してある。[wait]
-054:1eeb	talk	草加 雫		そして、二人が乗ることになる機体も[n]格納されているぜ。[wait]
-054:1f5e	talk	草加 雫		これは慎専用機「キングリード」だ。[n]格闘戦能力を重視した機体なんだそうだ。[n]レーザーナイフが強力だな。[wait]
-054:2000	talk	草加 雫		[clear]そして、これはなつみ専用機「ツグミ」だ。[n]こちらは比較的バランスのとれた機体だ。[n]腕に装備されたミサイルが強力だな。[wait]
-054:209f	talk	草加 雫		ここでは、パイロットの要望に応じて[n]機体の武装を交換してくれるんだ。[wait]
-054:2111	talk	草加 雫		せっかくだから、武装の交換をしておくか？[n]　
-054:2143	choice	草加 雫		交換する[n]交換しない
-054:2190	talk	草加 雫		どっちの武装の交換をするんだ？[n]　
-054:21b8	choice	草加 雫		慎専用機「キングリード」[n]なつみ専用機「ツグミ」
-054:225b	caption	草加 雫		Ｂ３Ｆ
-054:2281	talk	草加 雫		そろそろ、隊長達が待ちくたびれているだろう。[n]シミュレーションルームへ行くぜ。[wait]
-054:2314	caption	草加 雫		シミュレーションルーム
-054:23e7	talk	瀬川 巴		ここの案内は済んだようね。[n]それじゃ、さっそくで悪いんだけれども[n]あなたたちのシンクロレベルを検査します。[wait]
-054:246f	talk	水樹 慎		まだ、よくわからないんですが…[n]シンクロっていったい何なんですか？[wait]
-054:24d1	talk	瀬川 巴		そうね、簡単に説明しておきましょう。[n]シンクロとは、パイロットとシェルとの同調のこと。[wait]
-054:252e	talk	瀬川 巴		[clear]乱暴な言い方をすれば、シェルと完全にシンクロ[n]すれば、シェルはあなたの手足と同じように動くわ。[wait]
-054:2595	talk	瀬川 巴		[clear]あなたは、初めてリブラルに乗ったのに[n]動かすことができた。[n]というより、リブラルが動いてくれた。[wait]
-054:263f	talk	相田 ひびき		我々の乗っているシェルのパイロットには[n]誰でもなれるわけではないの。[n]適性がなければ、どんなに訓練してもダメ。[wait]
-054:26cc	talk	瀬川 巴		つまり、生まれついての素質が重要ということ。[wait]
-054:271c	talk	緑川 なつみ		私たちには、その素質があると？[wait]
-054:275b	talk	瀬川 巴		そう信じているわ。[n]それを確認するためにもこのテストを[n]やっておきたいのよ。[wait]
-054:27c5	talk	水樹 慎		…わかりました。[n]やってみます。[wait]
-054:2809	talk	相田 ひびき		ＢＣＳの準備は完了しています。[wait]
-054:2853	talk	瀬川 巴		それでは、シミュレータによる[n]シンクロレベルのテストを開始します。[wait]
-054:28e8	talk	相田 ひびき		ハッチオープン。[wait]
-054:2a3f	talk	相田 ひびき		ハッチ閉鎖、安全装置確認。[wait]
-054:2a7a	talk	瀬川 巴		ＢＣＳ起動。[wait]
-054:2aee	talk	相田 ひびき		シンクロレベル上昇中。[wait]
-054:2b0c	talk	相田 ひびき		[clear]レベル７[pause]、８[pause]、９[pause]、１０[pause]、１１[pause]、１２[pause]……[n]すごいわ、どんどん上がっていく…[wait]
+054:0f6f	talk	草加 雫	But there's way fancier stuff elsewhere[n]in HQ, y'know. They're bein' cheap with[n]our budget, I'm tellin' ya.[wait]	でも、本部内にはもっと立派な設備もあるんだぜ。[n]やっぱ俺達のとこは、予算がケチられているよな。[wait]
+054:0fdf	talk	草加 雫	[clear]We're out there riskin' our necks beatin' up Rigolz![n]What the heck are those guys upstairs thinkin'?[wait]	[clear]こっちは命をはってリゴルズどもを[n]やっつけてんのに、上の連中は何を考えているんだ。[wait]
+054:1055	talk	宮下 絵里	I don't think it's just that they're cheap.[wait]	それは、ケチなだけじゃないとおもうなぁ。[wait]
+054:109e	talk	矢代 要	Mm-hm. It's because a certain someone[n]keeps breaking the equipment.[wait]	そうそう、誰かさんがよく備品を壊すからでしょ。[wait]
+054:10ef	talk	宮下 絵里	Speaking of which, who was it that broke the[n]elevator control panel in the central building and left[n]the staff packed in there like sardines for three[wait][clear]hours?[wait]	そういえば、本部中央ビルのエレベーターの[n]操作パネルを壊して職員を３時間もカンヅメに[n]したのは誰でしたっけ？[wait]
+054:117a	talk	草加 雫	Urk... O-okay, next up, the Security Room![wait]	う……[n]さ、さあ、次は警備室だ。[wait]
+054:11e0	caption	草加 雫	1F	１Ｆ
+054:120d	talk	宮下 絵里	Ooh, she ran away.[wait]	あ～、逃げた。[wait]
+054:124a	caption	宮下 絵里	Security Room	警備室
+054:127e	talk	草加 雫	This is the Security Room. The old guard in[n]there keeps an eye on the whole building.[wait]	ここは警備室。[n]警備のおっちゃんが建物内をモニターしているんだ。[wait]
+054:12c5	talk	草加 雫	[clear]Go in without askin' and he'll chew ya out.[n]Okay, let's head down to B1.[wait]	[clear]勝手に入ると、どやされるからな。[n]じゃあ、地下１階に行こう。[wait]
+054:1322	caption	草加 雫	1F	１Ｆ
+054:13ac	caption	草加 雫	B1F	Ｂ１Ｆ
+054:13db	talk	草加 雫	B1's got the Cafeteria and the Indoor Pool.[wait]	地下１階には食堂と室内プールがある。[wait]
+054:1420	talk	草加 雫	[clear]We do our endurance training in the pool. I'm gonna[n]work ya to the bone, so you'd better be ready.[wait]	[clear]プールでは、基礎体力をつけるための[n]訓練があるからな。[n]俺がビシビシしごいてやるから覚悟しとけよ。[wait]
+054:14a2	talk	水樹 慎	Eeeek...[wait]	いぃぃぃ。[wait]
+054:14c3	talk	水樹 慎	[clear]The Locker Room's next to the pool.[n]No peeking, Shin.[wait]	[clear]プールの隣には更衣室がある。[n]のぞくなよ、慎。[wait]
+054:1512	talk	水樹 慎	I'm not gonna peek.[n]Like I'd want to look at you, Shizuku-san...[wait]	のぞきませんよ。雫さんなんか…[wait]
+054:1551	talk	草加 雫	Huh? You say somethin'?[wait]	ん、なんか言ったか？[wait]
+054:1585	talk	水樹 慎	N-no, nothing at all...[wait]	い、いいえ、何も…[wait]
+054:15b8	talk	草加 雫	All right, next is B2.[wait]	よし、次は地下２階だ。[wait]
+054:1660	caption	草加 雫	B2F	Ｂ２Ｆ
+054:169c	caption	草加 雫	Firing Range	射撃訓練場
+054:16d2	free		Eri Miyashita	[half]宮下 絵里
+054:16fc	talk	草加 雫	This is the Firing Range. Eri said she'd teach[n]ya how to shoot, remember?[wait]	ここは射撃訓練場。[n]絵里が射撃を教えてくれるって言ってただろ。[wait]
+054:174c	talk	草加 雫	[clear]Just between us, Eri's a total gun nut.[n]The other day I caught her polishin' one with[n]this dreamy look in her eyes.[wait]	[clear]ここだけの話、絵里って病的なガンマニアなんだぜ。[n]こないだなんか、うっとりした眼で銃を[n]磨いていたんだ。[wait]
+054:17c7	talk	草加 雫	[clear]She's a real loose cannon. I know she's your[n]senior, but don't go copyin' that part.[wait]	[clear]危ないやつだよな。[n]いくら先輩でも、そんなとこまで真似するなよ。[wait]
+054:182c	talk	緑川 なつみ	(Coming from Shizuku-san, I'm not sure if[n]that's convincing or not...)[wait]	（雫さんが言うと説得力あるような、ないような…）[wait]
+054:187c	talk	水樹 慎	(I guess everybody's great at spotting[n]other people's faults.)[wait]	（誰しも他人の欠点はよくみえるんだなぁ）[wait]
+054:18cf	caption		B2F	Ｂ２Ｆ
+054:1907	caption		Medical Room	メディカルルーム
+054:1943	free		Hibiki Aida	[half]相田 ひびき
+054:196f	talk	草加 雫	This is the Medical Room. We used to have[n]a way nicer one, but as you know, Shin here[n]went and smashed it to bits for us.[wait]	ここはメディカルルーム。[n]前はもっと立派なのがあったんだけど、ご存じの通り[n]慎が派手に壊してくれちまった。[wait]
+054:19f7	talk	水樹 慎	Give me a break.[n]I wasn't even conscious when it happened...[wait]	そんなこと言われたって、あの時は意識なかったし…[wait]
+054:1a48	talk	草加 雫	Ah, don't sweat it. It's not like it comes[n]outta our wallets. But make sure ya tell[n]Hibiki-san you're sorry later, okay?[wait]	ま、いいさ。気にすんなよ。[n]どうせ、俺達のサイフが痛む訳じゃないんだ。[n]だけど、後でひびきさんには謝っておくんだぜ。[wait]
+054:1ada	talk	水樹 慎	Okay. I will.[wait]	はい、わかりました。[wait]
+054:1b3b	caption		Gym	格技場
+054:1b6d	free		Kaname Yashiro	[half]矢代 要
+054:1b95	talk	草加 雫	This is the Gym. Kaname-san'll teach ya judo here.[wait]	ここは格技場。[n]要さんが柔道を教えてくれる。[wait]
+054:1be4	talk	緑川 なつみ	Kaname-san's half American, right? And she's[n]so sexy, too. Judo's kind of a surprise.[wait]	要さんて、ハーフなんでしょ。[n]それにあんなに色っぽいのに、なんか意外ですよね。[wait]
+054:1c5c	talk	水樹 慎	What's wrong with that? She seems so nice...[wait]	いいじゃないか。優しそうで…[wait]
+054:1c9c	talk	緑川 なつみ	Hmph! I bet you're looking forward to it[n]for other reasons, Shin![wait]	ふん、慎は別の意味で嬉しいんでしょ！[wait]
+054:1cf3	talk	草加 雫	Okay, that just leaves B3.[wait]	じゃあ、残りは地下３階だ。[wait]
+054:1d2d	caption	草加 雫	B2F	Ｂ２Ｆ
+054:1df0	caption	草加 雫	B3F	Ｂ３Ｆ
+054:1e2c	caption	草加 雫	Shell Hangar	シェル格納庫
+054:1e58	talk	草加 雫	This is the Shell Hangar. There's nothin' but[n]Librals out right now, but our own machines[n]are in here too, behind the shutters.[wait]	ここは、シェル格納庫。[n]今はリブラルしか出てないけれどシャッターの[n]奥には、俺達の機体も格納してある。[wait]
+054:1eeb	talk	草加 雫	And so are the ones you two are gonna ride.[wait]	そして、二人が乗ることになる機体も[n]格納されているぜ。[wait]
+054:1f5e	talk	草加 雫	This is Shin's own machine, the Kinglead.[n]They say it's built with hand-to-hand fighting[n]in mind. Its Laser Knife packs a punch.[wait]	これは慎専用機「キングリード」だ。[n]格闘戦能力を重視した機体なんだそうだ。[n]レーザーナイフが強力だな。[wait]
+054:2000	talk	草加 雫	[clear]And this is Natsumi's own machine, the Tsugumi.[n]This one's more of an all-rounder.[n]The missiles on its arms are pretty mean.[wait]	[clear]そして、これはなつみ専用機「ツグミ」だ。[n]こちらは比較的バランスのとれた機体だ。[n]腕に装備されたミサイルが強力だな。[wait]
+054:209f	talk	草加 雫	They'll swap out the weapons here any[n]way the pilot wants.[wait]	ここでは、パイロットの要望に応じて[n]機体の武装を交換してくれるんだ。[wait]
+054:2111	talk	草加 雫	While we're here, wanna swap some weapons?[n]  	せっかくだから、武装の交換をしておくか？[n]　
+054:2143	choice	草加 雫	Swap[n]Don't swap	交換する[n]交換しない
+054:2190	talk	草加 雫	Whose weapons do ya wanna swap?[n]  	どっちの武装の交換をするんだ？[n]　
+054:21b8	choice	草加 雫	Shin's machine, the Kinglead[n]Natsumi's machine, the Tsugumi	慎専用機「キングリード」[n]なつみ専用機「ツグミ」
+054:225b	caption	草加 雫	B3F	Ｂ３Ｆ
+054:2281	talk	草加 雫	The captain and the others are prob'ly tired of[n]waitin'. Let's hit the Simulation Room.[wait]	そろそろ、隊長達が待ちくたびれているだろう。[n]シミュレーションルームへ行くぜ。[wait]
+054:2314	caption	草加 雫	Simulation Room	シミュレーションルーム
+054:23e7	talk	瀬川 巴	It looks like you've finished your tour.[n]Sorry to rush you, but let's get straight[n]to testing your Synchro Levels.[wait]	ここの案内は済んだようね。[n]それじゃ、さっそくで悪いんだけれども[n]あなたたちのシンクロレベルを検査します。[wait]
+054:246f	talk	水樹 慎	I still don't really get it...[n]What is this "synchro" thing, anyway?[wait]	まだ、よくわからないんですが…[n]シンクロっていったい何なんですか？[wait]
+054:24d1	talk	瀬川 巴	Let me explain it simply, then. Synchro is how[n]closely a pilot and a Shell are in tune.[wait]	そうね、簡単に説明しておきましょう。[n]シンクロとは、パイロットとシェルとの同調のこと。[wait]
+054:252e	talk	瀬川 巴	[clear]To put it crudely, if you're fully synchronized with a[n]Shell, it moves just like your own arms and legs.[wait]	[clear]乱暴な言い方をすれば、シェルと完全にシンクロ[n]すれば、シェルはあなたの手足と同じように動くわ。[wait]
+054:2595	talk	瀬川 巴	[clear]You were able to move a Libral the very first time[n]you got in one. Or rather, the Libral moved for you.[wait]	[clear]あなたは、初めてリブラルに乗ったのに[n]動かすことができた。[n]というより、リブラルが動いてくれた。[wait]
+054:263f	talk	相田 ひびき	Not just anyone can become the pilot of[n]a Shell like ours. Without the aptitude, no[n]amount of training will help.[wait]	我々の乗っているシェルのパイロットには[n]誰でもなれるわけではないの。[n]適性がなければ、どんなに訓練してもダメ。[wait]
+054:26cc	talk	瀬川 巴	In other words, what matters is the[n]gift you're born with.[wait]	つまり、生まれついての素質が重要ということ。[wait]
+054:271c	talk	緑川 なつみ	And you think we have that gift?[wait]	私たちには、その素質があると？[wait]
+054:275b	talk	瀬川 巴	I believe you do. That's the reason I want to[n]run this test, to make sure of it.[wait]	そう信じているわ。[n]それを確認するためにもこのテストを[n]やっておきたいのよ。[wait]
+054:27c5	talk	水樹 慎	...All right. We'll give it a try.[wait]	…わかりました。[n]やってみます。[wait]
+054:2809	talk	相田 ひびき	The BCS is ready.[wait]	ＢＣＳの準備は完了しています。[wait]
+054:2853	talk	瀬川 巴	Then let's begin the simulator test of[n]your Synchro Levels.[wait]	それでは、シミュレータによる[n]シンクロレベルのテストを開始します。[wait]
+054:28e8	talk	相田 ひびき	Hatch open.[wait]	ハッチオープン。[wait]
+054:2a3f	talk	相田 ひびき	Hatch closed. Safety devices confirmed.[wait]	ハッチ閉鎖、安全装置確認。[wait]
+054:2a7a	talk	瀬川 巴	Start up the BCS.[wait]	ＢＣＳ起動。[wait]
+054:2aee	talk	相田 ひびき	Synchro Level rising.[wait]	シンクロレベル上昇中。[wait]
+054:2b0c	talk	相田 ひびき	[clear]Level 7... [pause]8... [pause]9... [pause]10... [pause]11... [pause]12...[n][pause]Amazing. It just keeps climbing...[wait]	[clear]レベル７[pause]、８[pause]、９[pause]、１０[pause]、１１[pause]、１２[pause]……[n]すごいわ、どんどん上がっていく…[wait]

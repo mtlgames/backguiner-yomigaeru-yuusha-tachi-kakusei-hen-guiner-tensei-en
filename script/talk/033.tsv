@@ -1,12 +1,12 @@
 id	box	speaker	en	jp
-033:0244	win6			リゴルズの地底基地
-033:028e	win6			グローベックスの研究室
-033:02e4	talk	ヤタ		[pause]グローベックスよ。[pause]人間より奪った、[pause][pause][n]例の機甲兵とやらの改造は進んでいるのですか？[wait]
-033:036b	talk	グローベックス		[pause]はい、[pause]順調に進んでおりますとも。[pause]ヤタ殿に合わせた[n]調整が済めば、[pause]いつでも使えますぞ。[pause]ヒッヒッヒ。[wait]
-033:03fa	talk	ヤタ		[pause]結構。[pause][pause][pause]ところで、頼んでおいたもう一つのものは[n]どうなのですか？[wait]
-033:0470	talk	グローベックス		[pause]はい、[pause]そちらも８割がたできております。[n]こちらへどうぞ。[wait]
-033:0526	talk	グローベックス		ヤタ殿から渡された、[pause]例の細胞片は[pause]非常に[n]興味深いものですな。[wait]
-033:0598	talk	グローベックス		[pause]この強靭な生命力、[pause][pause]人間形態から妖魔形態への変異が[n]可能な点、[pause][pause]普通のリゴルズではありますまい？[wait]
-033:0623	talk	ヤタ		ふっ、[pause][pause]いいではありませんか。[pause][pause]これが何者であろうと[pause][n]お前の関知するところではないでしょう。[wait]
-033:06aa	talk	ヤタ		それよりも、この件は、[pause][pause]ギジュウ殿やジュリ殿にも[n]内密に…。[pause][pause]いいですね。[wait]
-033:0728	talk	グローベックス		[pause]はい、[pause]わかっておりますとも。[n]イーヒッヒッヒッヒ。[wait]
+033:0244	win6		Underground Base of the Rigolz	リゴルズの地底基地
+033:028e	win6		Grobex's Laboratory	グローベックスの研究室
+033:02e4	talk	ヤタ	[pause]Grobex. [pause]Those Armored Troopers [pause][pause]we took from the[n]humans: are their modifications coming along?[wait]	[pause]グローベックスよ。[pause]人間より奪った、[pause][pause][n]例の機甲兵とやらの改造は進んでいるのですか？[wait]
+033:036b	talk	グローベックス	[pause]Oh, yes, [pause]quite smoothly. [pause]Once we have them[n]tuned to suit you, Yata-dono, [pause]they will be ready[n]any time you please. [pause]Hee-hee-hee![wait]	[pause]はい、[pause]順調に進んでおりますとも。[pause]ヤタ殿に合わせた[n]調整が済めば、[pause]いつでも使えますぞ。[pause]ヒッヒッヒ。[wait]
+033:03fa	talk	ヤタ	[pause]Splendid. [pause][pause][pause]And what of the other matter[n]I entrusted to you?[wait]	[pause]結構。[pause][pause][pause]ところで、頼んでおいたもう一つのものは[n]どうなのですか？[wait]
+033:0470	talk	グローベックス	[pause]Ah, yes. [pause]That one is some eighty percent[n]done. This way, if you please.[wait]	[pause]はい、[pause]そちらも８割がたできております。[n]こちらへどうぞ。[wait]
+033:0526	talk	グローベックス	The tissue sample you gave me, Yata-dono,[n][pause]is a most [pause]fascinating thing.[wait]	ヤタ殿から渡された、[pause]例の細胞片は[pause]非常に[n]興味深いものですな。[wait]
+033:0598	talk	グローベックス	[pause]This tenacious vitality! [pause][pause]This ability to shift[n]from human form to demon form![n][pause][pause]Surely this is no ordinary Rigolz?[wait]	[pause]この強靭な生命力、[pause][pause]人間形態から妖魔形態への変異が[n]可能な点、[pause][pause]普通のリゴルズではありますまい？[wait]
+033:0623	talk	ヤタ	Hmph. [pause][pause]What does it matter? [pause][pause]Whoever it may have[n]come from, [pause]that is no concern of yours.[wait]	ふっ、[pause][pause]いいではありませんか。[pause][pause]これが何者であろうと[pause][n]お前の関知するところではないでしょう。[wait]
+033:06aa	talk	ヤタ	More to the point, not a word of this [pause][pause]to Giju-dono[n]or to Juri-dono... [pause][pause]Do we understand each other?[wait]	それよりも、この件は、[pause][pause]ギジュウ殿やジュリ殿にも[n]内密に…。[pause][pause]いいですね。[wait]
+033:0728	talk	グローベックス	[pause]Oh, yes, [pause]perfectly, perfectly. Eee-hee-hee-hee-hee![wait]	[pause]はい、[pause]わかっておりますとも。[n]イーヒッヒッヒッヒ。[wait]

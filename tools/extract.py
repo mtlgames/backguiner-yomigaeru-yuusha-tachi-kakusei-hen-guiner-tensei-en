@@ -287,7 +287,8 @@ def main() -> int:
         return 1
     want = {SCRIPT / name: render(rows, english) for name, rows in files.items()}
     want[SCRIPT / "keep_jp.txt"] = keep_file(files)
-    have = {p for p in SCRIPT.rglob("*") if p.is_file()} if SCRIPT.is_dir() else set()
+    ours = SCRIPT / "glossary_ok.txt"  # written by hand (tools/batches.py)
+    have = {p for p in SCRIPT.rglob("*") if p.is_file() and p != ours} if SCRIPT.is_dir() else set()
     stale = sorted(have - set(want))
     differ = [p for p, text in want.items() if p not in have or p.read_text(encoding="utf-8") != text]
     if sys.argv[1:] == ["--check"]:

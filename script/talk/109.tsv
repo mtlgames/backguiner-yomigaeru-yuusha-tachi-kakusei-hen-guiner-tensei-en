@@ -1,7 +1,7 @@
 id	box	speaker	en	jp
-109:036b	place			陸上自衛隊 研究施設 
-109:0690	caption			地下
-109:06bd	caption			地下
-109:06e0	win1			DOR2[n]防空壕へ[wait]
-109:06fe	caption			地下
-109:073d	caption			地下
+109:036b	place		Ground Force Lab  	陸上自衛隊 研究施設 
+109:0690	caption		Basement	地下
+109:06bd	caption		Basement	地下
+109:06e0	win1		DOR2[n]To the air-raid shelter[wait]	DOR2[n]防空壕へ[wait]
+109:06fe	caption		Basement	地下
+109:073d	caption		Basement	地下

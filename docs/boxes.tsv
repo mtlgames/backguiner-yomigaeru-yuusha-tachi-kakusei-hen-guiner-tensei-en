@@ -74,4 +74,4 @@ win5	px	144	work/qa/view_marker/b01/run/v_007-0c48_1.png	lines=1
 win6	px	288	work/states/marker1/goal4.png	lines=1; "Stage", "Turn" and their numbers share it
 choice	px	260	work/qa/view_marker/b08/run/v_054-2143_1.png	lines=3
 unit_choice	px	72	work/qa/view_marker/b12/run/v_056-375c_1.png	lines=8
-free	px	84	work/qa/view_marker/b08/run/v_054-0586_1.png	lines=1; a name beside a portrait
+free	px	112	work/qa/view_marker/b08/run/v_054-0586_1.png	lines=1; a name under a portrait; 84 on the original, widened by insert.wider()

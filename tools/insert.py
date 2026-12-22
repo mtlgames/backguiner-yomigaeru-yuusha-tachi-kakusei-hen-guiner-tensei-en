@@ -13,6 +13,7 @@ import tak
 
 TITLE_BYTES = 64  # the BIOS memory card screen shows 32 full-width characters
 TITLE_BOX = "card_title"
+NAME_WINDOW, NAME_WINDOW_EN = (220, 100, 84, 12), (192, 100, 112, 12)  # x, y, w, h
 NAME_BYTES = extract.NAME - 1
 WEAPONS, WEAPON_BYTES = 2, 8  # the unit menu (8003CAE0) puts four names with their colours into one %s of 0x50 bytes
 
@@ -39,6 +40,16 @@ def encode(text: str, box: str) -> bytes:
     return raw
 
 
+def wider(script: bytes) -> bytes:
+    """The windows for a name under a portrait (op 1B) from 84 to 112 pixels, to the left: "Superintendent Suda"."""
+    out = bytearray(script)
+    for ins in tak.parse(script)[2]:
+        if ins.op == 0x1B and [value for _kind, value in ins.args[:4]] == list(NAME_WINDOW):
+            at = script.index(bytes(NAME_WINDOW), ins.off, ins.off + ins.length)
+            out[at:at + 4] = bytes(NAME_WINDOW_EN)
+    return bytes(out)
+
+
 def talk(texts: dict[str, str]) -> bytes | None:
     """DATA/TALK.BPE with the lines and speaker names in `texts`."""
     data = (disc.tree(1) / "DATA/TALK.BPE").read_bytes()
@@ -56,7 +67,7 @@ def talk(texts: dict[str, str]) -> bytes | None:
             if ins.op in tak.TEXT_OPS and text is not None:
                 new[ins.off] = encode(text, "")
         if new:
-            script = tak.build(script, new)
+            script = tak.build(wider(script), new)
             items[index] = bpe.compress(script)
             if max(len(script), len(items[index])) > engine.SCRIPT_BUFFER:
                 raise ValueError(f"script {index + 1:03d} grew to {len(script):#x} bytes ({len(items[index]):#x} packed): "

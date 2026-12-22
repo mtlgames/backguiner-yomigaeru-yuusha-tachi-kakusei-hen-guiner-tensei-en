@@ -1,113 +1,113 @@
 id	box	speaker	en	jp
-058:02c3	caption			執務室
-058:035b	talk	瀬川 巴		慎、なつみ、二人ともよく頑張ってくれたわね。[n]あんな危険な命令に、よく従ってくれました。[n]お礼を言うわ。[wait]
-058:03e1	talk	水樹 慎		そんな、大したことないですよ。[wait]
-058:0420	talk	矢代 要		謙遜することないじゃない。[n]慎君もなつみちゃんも、えらいわぁ。[wait]
-058:0480	talk	宮下 絵里		それにしても、驚きですよね。[n]慎君となつみちゃんが、突然ガイナーとかいうのに[n]変身しちゃうんだから。[wait]
-058:0506	talk	緑川 なつみ		ええ、自分でもまだちょっと信じられないところが[n]あるんですから…[wait]
-058:056a	talk	相田 ひびき		そうでしょうね。[n]以前の慎君の変身を見ているのは、私だけだから。[wait]
-058:05ca	talk	草加 雫		ところで、あの時出てきた小太郎って何者なんだ？[n]ひびきさんは知り合いみたいだけど。[wait]
-058:0640	talk	相田 ひびき		前に慎君が変身したとき、私を助けてくれたのよ。[n]見た目は子供みたいだけど、壁抜けとかしてたし、[n]人間以外の者「妖魔」でしょうね。[wait]
-058:06d1	talk	相田 ひびき		[clear]でも、このことは以前の会議で報告したはずだけど…[wait]
-058:0724	talk	草加 雫		うっ……[wait]
-058:074f	talk	宮下 絵里		それは、あれですね。[n]雫ちゃんは、睡眠欲を満足させるのに[n]忙しかったんでしょう。[wait]
-058:086c	caption	宮下 絵里		１Ｆ
-058:08bd	talk	水樹 慎		ここは…、警備室か。[wait]
-058:0942	talk	警備員		こら、ここに勝手に入ってきちゃいかん！[wait]
-058:09f7	talk	瀬川 巴		あら、慎君。何か用？　
-058:0a14	choice	瀬川 巴		話をする[n]やめておく
-058:0a56	talk	水樹 慎		瀬川隊長、このあいだ言っていた敵の目的って[n]わかったんですか？[wait]
-058:0ab4	talk	瀬川 巴		ごめんなさい。[n]残念ながら、まだはっきりしてないの。[wait]
-058:0aef	talk	瀬川 巴		[clear]でも、彼らが人間を襲うのには理由があるはずよ。[n]「シンクロレベルの高い人間」をねらうという[n]行動は、その証拠。[wait]
-058:0b7d	talk	水樹 慎		でも、人間の発明したシェルの適性と敵の目標に[n]共通点があるなんておかしいですね。[wait]
-058:0bed	talk	瀬川 巴		そうね、その疑問は私も以前からもっているの。[wait]
-058:0c3a	talk	瀬川 巴		シェル…一般にはＰ兵器とよばれる、この汎用人型[n]機動兵器の進歩は、あまりに急激すぎる。[wait]
-058:0c97	talk	瀬川 巴		[clear]陸上自衛隊関連の研究機関で開発されたという話[n]だけれど、軍事機密とはいえこれだけのシステムが[n]他に知られなかったとは考えられない。[wait]
-058:0d21	talk	瀬川 巴		[clear]Ｐ兵器は、ある日突然現れた。[n]…そう言っても過言ではないわね。[wait]
-058:0d68	talk	瀬川 巴		[clear]……行ってみるしかない……か。[wait]
-058:0da8	talk	水樹 慎		どうしたんですか、隊長？[wait]
-058:0de1	talk	瀬川 巴		いいえ、こっちの話よ。[n]とにかく、もう少し待って、[n]きっと情報をつかんでみせるわ。[wait]
-058:0ea5	talk	水樹 慎		正面玄関ロビーへの出入り口だ。[n]ここから出れば家に帰れるんだけど…[n]俺一人逃げ出すわけにもいかないよな…[wait]
-058:0f89	talk	水樹 慎		おや、須田警視はいないな。[wait]
-058:0fab	talk	水樹 慎		[clear]あ、そうだ。[n]前々回の作戦の件で防衛庁に抗議に行ったって、[n]隊長が言ってたな。[wait]
-058:1037	talk	水樹 慎		ここには、誰もいないな。[wait]
-058:10a9	talk	水樹 慎		わっ！何だ、オマエ！[n]なんで、俺の部屋にいるんだ？[wait]
-058:10fa	talk	小太郎		やあ、ライゼツ、ひさしぶりだね。[wait]
-058:113a	talk	水樹 慎		ひさしぶりだねって、俺はオマエなんか知らないぞ。[n]オマエ、ひびきさんが言ってた妖魔だろう。[wait]
-058:11b3	talk	小太郎		あれ？そうか、この時代のライゼツは、まだオイラの[n]ことを知らないのか…[wait]
-058:120b	talk	小太郎		[clear]ま、いいさ。オイラは小太郎。[n]鈴音様の命でライゼツ達を助けにきたのさ。[wait]
-058:1272	talk	水樹 慎		なに言ってんだ、オマエ？[wait]
-058:12aa	talk	小太郎		その様子じゃ、人間の時には記憶が薄れるようだね。[n]ガイナー化を繰り返せば思い出してくれるかな？[wait]
-058:131a	talk	小太郎		[clear]とにかく、オイラは味方だよ。[n]それだけ、おぼえておいておくれ。[wait]
-058:13a1	talk	水樹 慎		なんだったんだ、アイツは？[wait]
-058:13db	talk	水樹 慎		でも……すずね……、どこかで聞いたような…[wait]
-058:143f	talk	水樹 慎		特に部屋でやることもないし、[n]もう少し本部内を廻ってみよう。[wait]
-058:14a2	talk	水樹 慎		さて、そろそろ休もうかな？[wait]
-058:14c4	talk	水樹 慎		[clear]今日は、もう休む？　
-058:14e1	choice	水樹 慎		休む[n]休まない
-058:1522	talk	水樹 慎		今日はもう、休むとしよう。[wait]
-058:15d3	free			[half]緑川 なつみ
-058:15fe	talk	水樹 慎		なつみは、いないみたいだな。[wait]
-058:1662	free			[half]苗場 菜々美
-058:168d	talk	水樹 慎		菜々美さんは、いないみたいだな。[wait]
-058:16f6	talk	水樹 慎		ここは空き部屋だな。[wait]
-058:1747	free			[half]瀬川 巴
-058:176e	talk	水樹 慎		瀬川隊長は、いないみたいだな。[wait]
-058:17d5	talk	水樹 慎		ここは空き部屋だな。[wait]
-058:1826	free			[half]草加 雫
-058:184d	talk	水樹 慎		雫さんは、いないみたいだな。[wait]
-058:18b1	free			[half]宮下 絵里
-058:18da	talk	水樹 慎		絵里さんは、いないみたいだな。[wait]
-058:1940	free			[half]矢代 要
-058:1967	talk	水樹 慎		要さんは、いないみたいだな。[wait]
-058:19cb	free			[half]相田 ひびき
-058:19f6	talk	水樹 慎		ひびきさんは、いないみたいだな。[wait]
-058:1a83	talk	水樹 慎		ここには、誰もいないな。[wait]
-058:1af6	talk	草加 雫		よお、慎、何か用か？　
-058:1b13	choice	草加 雫		話しをする[n]やめておく
-058:1b53	talk	水樹 慎		そうだ、雫さん。[n]この間はありがとうございました。[wait]
-058:1ba5	talk	草加 雫		エ？なんのことだ？[wait]
-058:1bd7	talk	水樹 慎		俺やなつみのこと心配して、隊長にくってかかった[n]そうじゃないですか。[n]絵里さんから聞きましたよ。[wait]
-058:1c56	talk	草加 雫		あのおしゃべりめ…[wait]
-058:1c89	talk	草加 雫		別に……慎達のことをかばった訳じゃないさ。[n]ただ…ほら…うーん…そう、子供に任せてさ、[n]大人が見てるだけってのが気に入らなかったのさ。[wait]
-058:1d2d	talk	水樹 慎		へー、そうですか。[n]じゃ、そういうことにしておきますね。[wait]
-058:1d85	talk	草加 雫		それよりさ、また泳がないか？[n]スカッとするぜ。[wait]
-058:1dd2	talk	水樹 慎		いや、それだけは…遠慮しておきます。[wait]
-058:1e40	talk	水樹 慎		ここには、誰もいないな。[wait]
-058:1ed9	talk	宮下 絵里		あら、慎君、銃を撃ちに来たの？　
-058:1f00	choice	宮下 絵里		話しをする[n]やめておく
-058:1f4e	talk	宮下 絵里		ちょうどよかったわ、慎君。[n]今日も菜々美ちゃんが射撃訓練をするの。[n]あなたも参加しなさいよ。[wait]
-058:2236	talk	宮下 絵里		あーあ、二人ともひどいものねぇ。[n]だいたい、一気に全弾撃ちつくしてどうするのよ。[n]また、慎君も真似しなくていいの。[wait]
-058:22b9	talk	宮下 絵里		[clear]特に菜々美ちゃんは後方支援担当なんだから、[n]射撃は大事よ。もっと、訓練が必要ね。[wait]
-058:232f	talk	苗場 菜々美		はーい、がんばります。[wait]
-058:23b7	talk	相田 ひびき		あら、慎君、何か用？　
-058:23d4	choice	相田 ひびき		話しをする[n]やめておく
-058:2418	talk	水樹 慎		あれ、なつみがきてるんですか。[wait]
-058:245b	talk	相田 ひびき		ええ、例の「ガイナー」への変身で身体に[n]異常は出てないか調べているの。[wait]
-058:24c0	talk	水樹 慎		え…、なんかまずいところでも…[wait]
-058:2503	talk	相田 ひびき		やっぱり、気になる？[n]ボーイフレンドとしては？[wait]
-058:2550	talk	水樹 慎		べ、べつに……そんなんじゃないっスよ。[wait]
-058:259e	talk	緑川 なつみ		ちょっと、なによ！[n]慎はあたしなんかどうなってもいいってわけ？[wait]
-058:25fb	talk	水樹 慎		あのな…そういうこと言ってんじゃないって。[wait]
-058:264a	talk	相田 ひびき		まあ、身体の方には異常ないけれど……[n]こっちの方が問題みたいね。[wait]
-058:269c	talk	相田 ひびき		[clear]後は、慎君に任すからよろしくね。[n]メンタルケアの専門家でも手を出せない[n]領域ってものがあるから……ね。[wait]
-058:2722	talk	水樹 慎		そんなぁ～、ひびきさーん。[wait]
-058:27a3	talk	矢代 要		ウェルカム、慎君。何か用？　
-058:27c6	choice	矢代 要		話しをする[n]やめておく
-058:2807	talk	矢代 要		この前は、大活躍だったわね。[n]でも、あの妖魔さんとか、なつみちゃんの力のこと[n]いつから知ってたの？[wait]
-058:2887	talk	水樹 慎		妖魔？なつみの力？[wait]
-058:28ba	talk	矢代 要		おぼえてないの？[n]ガイナーになったときのこと。[n]だって、意識ははっきりしてたじゃない？[wait]
-058:292e	talk	水樹 慎		はあ、その時ははっきりしてたと思うんですけど[n]今はガイナーの時、わかっていたことや[n]記憶がはっきりしないんですよ。[wait]
-058:29bf	talk	矢代 要		そう…、不思議なこともあるものね。[n]なつみちゃんもそうなのかなぁ？[wait]
-058:2a20	talk	水樹 慎		たぶん……[n]俺は２回目だから、まだ憶えているけれど[n]なつみはほとんど忘れているみたいです。[wait]
-058:2a99	talk	矢代 要		そうなの…[wait]
-058:2ac4	talk	矢代 要		[clear]でも、こんな時だからこそ、慎君がしっかりしなきゃダメよ。[wait]
-058:2b11	talk	矢代 要		[clear]やっぱり女の子は、自分を守って支えてくれる人を[n]求めているんだから。[wait]
-058:2b76	talk	水樹 慎		そうですね…、俺がしっかりしなきゃな。[wait]
-058:2bbd	talk	矢代 要		そうそう。[wait]
-058:2c40	talk	水樹 慎		シェルの武装を交換する？[n]　
-058:2c62	choice	水樹 慎		交換する[n]交換しない
-058:2c88	talk	水樹 慎		[clear]どの機体の武装を交換する？
-058:2cb7	unit_choice			キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン[n]ミカガミ
-058:2de1	caption			シェル格納庫
-058:2e5e	talk	水樹 慎		ここには、誰もいないな。[wait]
+058:02c3	caption		Office	執務室
+058:035b	talk	瀬川 巴	Shin, Natsumi, you both did wonderfully.[n]That was a dangerous order, and you followed[n]it all the same. Thank you.[wait]	慎、なつみ、二人ともよく頑張ってくれたわね。[n]あんな危険な命令に、よく従ってくれました。[n]お礼を言うわ。[wait]
+058:03e1	talk	水樹 慎	Aw, it was no big deal.[wait]	そんな、大したことないですよ。[wait]
+058:0420	talk	矢代 要	No need to be modest! You were great,[n]Shin-kun, and you too, Natsumi-chan.[wait]	謙遜することないじゃない。[n]慎君もなつみちゃんも、えらいわぁ。[wait]
+058:0480	talk	宮下 絵里	It was quite a shock, though.[n]All of a sudden, Shin-kun and Natsumi-chan go[n]and transform into those Guiner things.[wait]	それにしても、驚きですよね。[n]慎君となつみちゃんが、突然ガイナーとかいうのに[n]変身しちゃうんだから。[wait]
+058:0506	talk	緑川 なつみ	I know. I still can't quite believe it myself...[wait]	ええ、自分でもまだちょっと信じられないところが[n]あるんですから…[wait]
+058:056a	talk	相田 ひびき	I imagine not. Until now, I was the only one[n]who had seen Shin-kun transform.[wait]	そうでしょうね。[n]以前の慎君の変身を見ているのは、私だけだから。[wait]
+058:05ca	talk	草加 雫	So who's that Kotaro who showed up?[n]You seem to know him, Hibiki-san.[wait]	ところで、あの時出てきた小太郎って何者なんだ？[n]ひびきさんは知り合いみたいだけど。[wait]
+058:0640	talk	相田 ひびき	He helped me the last time Shin-kun transformed.[n]He looks like a child, but he can walk through[n]walls, among other things.[wait][clear]I'd say he isn't human but a demon.[wait]	前に慎君が変身したとき、私を助けてくれたのよ。[n]見た目は子供みたいだけど、壁抜けとかしてたし、[n]人間以外の者「妖魔」でしょうね。[wait]
+058:06d1	talk	相田 ひびき	[clear]But I'm quite sure I reported all of this[n]at an earlier meeting...[wait]	[clear]でも、このことは以前の会議で報告したはずだけど…[wait]
+058:0724	talk	草加 雫	Urk...[wait]	うっ……[wait]
+058:074f	talk	宮下 絵里	Oh, I know what happened. Little Shizuku-chan was[n]too busy that day satisfying her need for sleep.[wait]	それは、あれですね。[n]雫ちゃんは、睡眠欲を満足させるのに[n]忙しかったんでしょう。[wait]
+058:086c	caption	宮下 絵里	1F	１Ｆ
+058:08bd	talk	水樹 慎	This is... the Security Room, I guess.[wait]	ここは…、警備室か。[wait]
+058:0942	talk	警備員	Hey! You can't just come waltzing in here![wait]	こら、ここに勝手に入ってきちゃいかん！[wait]
+058:09f7	talk	瀬川 巴	Oh, Shin-kun. Can I help you with something?[n]  	あら、慎君。何か用？　
+058:0a14	choice	瀬川 巴	Talk[n]Never mind	話をする[n]やめておく
+058:0a56	talk	水樹 慎	Captain Segawa, did you find out what the enemy's[n]after? You said you were looking into it.[wait]	瀬川隊長、このあいだ言っていた敵の目的って[n]わかったんですか？[wait]
+058:0ab4	talk	瀬川 巴	I'm sorry. Unfortunately, it still isn't clear.[wait]	ごめんなさい。[n]残念ながら、まだはっきりしてないの。[wait]
+058:0aef	talk	瀬川 巴	[clear]But they must have a reason for attacking[n]people. The proof is that they go after[n]those with a high Synchro Level.[wait]	[clear]でも、彼らが人間を襲うのには理由があるはずよ。[n]「シンクロレベルの高い人間」をねらうという[n]行動は、その証拠。[wait]
+058:0b7d	talk	水樹 慎	Isn't it weird, though? Humans invented Shells,[n]so why would being good at piloting one be the[n]same thing the enemy's looking for?[wait]	でも、人間の発明したシェルの適性と敵の目標に[n]共通点があるなんておかしいですね。[wait]
+058:0bed	talk	瀬川 巴	Yes. I've been wondering about that[n]for a long time, too.[wait]	そうね、その疑問は私も以前からもっているの。[wait]
+058:0c3a	talk	瀬川 巴	Shells, or P-Weapons, as most people call them.[n]As all-purpose humanoid mobile weapons go,[n]they have advanced far too fast.[wait]	シェル…一般にはＰ兵器とよばれる、この汎用人型[n]機動兵器の進歩は、あまりに急激すぎる。[wait]
+058:0c97	talk	瀬川 巴	[clear]They were supposedly developed at a Ground[n]Self-Defense Force research institute.[wait][clear]But military secret or not, nobody could have[n]kept a system on this scale from leaking out.[wait]	[clear]陸上自衛隊関連の研究機関で開発されたという話[n]だけれど、軍事機密とはいえこれだけのシステムが[n]他に知られなかったとは考えられない。[wait]
+058:0d21	talk	瀬川 巴	[clear]One day, P-Weapons simply appeared. I don't think[n]it's an exaggeration to put it that way.[wait]	[clear]Ｐ兵器は、ある日突然現れた。[n]…そう言っても過言ではないわね。[wait]
+058:0d68	talk	瀬川 巴	[clear]...I'll just have to go and see for myself... won't I.[wait]	[clear]……行ってみるしかない……か。[wait]
+058:0da8	talk	水樹 慎	What is it, Captain?[wait]	どうしたんですか、隊長？[wait]
+058:0de1	talk	瀬川 巴	Oh, I'm only talking to myself. Just wait a little[n]longer. I'll get hold of that information, I promise.[wait]	いいえ、こっちの話よ。[n]とにかく、もう少し待って、[n]きっと情報をつかんでみせるわ。[wait]
+058:0ea5	talk	水樹 慎	This leads out to the front lobby.[n]I could walk out of here and go home...[n]but I can't exactly run away on my own, can I...?[wait]	正面玄関ロビーへの出入り口だ。[n]ここから出れば家に帰れるんだけど…[n]俺一人逃げ出すわけにもいかないよな…[wait]
+058:0f89	talk	水樹 慎	Huh. Superintendent Suda's not here.[wait]	おや、須田警視はいないな。[wait]
+058:0fab	talk	水樹 慎	[clear]Oh, right. The captain said he'd gone to the Defense[n]Agency to protest about the mission before last.[wait]	[clear]あ、そうだ。[n]前々回の作戦の件で防衛庁に抗議に行ったって、[n]隊長が言ってたな。[wait]
+058:1037	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+058:10a9	talk	水樹 慎	Whoa! Who are you!?[n]What are you doing in my room?[wait]	わっ！何だ、オマエ！[n]なんで、俺の部屋にいるんだ？[wait]
+058:10fa	talk	小太郎	Hiya, Raizetsu. Long time no see![wait]	やあ、ライゼツ、ひさしぶりだね。[wait]
+058:113a	talk	水樹 慎	What do you mean, "long time no see"?[n]I don't know you. Hey, you're that demon[n]Hibiki-san told us about, aren't you?[wait]	ひさしぶりだねって、俺はオマエなんか知らないぞ。[n]オマエ、ひびきさんが言ってた妖魔だろう。[wait]
+058:11b3	talk	小太郎	Huh? Oh, right. The Raizetsu of this age[n]doesn't know me yet...[wait]	あれ？そうか、この時代のライゼツは、まだオイラの[n]ことを知らないのか…[wait]
+058:120b	talk	小太郎	[clear]Ah, well. I'm Kotaro. Suzune-sama sent me[n]to help you guys out, Raizetsu.[wait]	[clear]ま、いいさ。オイラは小太郎。[n]鈴音様の命でライゼツ達を助けにきたのさ。[wait]
+058:1272	talk	水樹 慎	What the heck are you talking about?[wait]	なに言ってんだ、オマエ？[wait]
+058:12aa	talk	小太郎	Looks like your memories get fuzzy while[n]you're human. Maybe they'll come back if[n]you keep turnin' into a Guiner?[wait]	その様子じゃ、人間の時には記憶が薄れるようだね。[n]ガイナー化を繰り返せば思い出してくれるかな？[wait]
+058:131a	talk	小太郎	[clear]Anyway, I'm on your side.[n]Just remember that much, okay?[wait]	[clear]とにかく、オイラは味方だよ。[n]それだけ、おぼえておいておくれ。[wait]
+058:13a1	talk	水樹 慎	What was that all about?[wait]	なんだったんだ、アイツは？[wait]
+058:13db	talk	水樹 慎	But... Suzune... I feel like I've heard[n]that name somewhere...[wait]	でも……すずね……、どこかで聞いたような…[wait]
+058:143f	talk	水樹 慎	There's nothing much to do in my room.[n]I'll look around headquarters some more.[wait]	特に部屋でやることもないし、[n]もう少し本部内を廻ってみよう。[wait]
+058:14a2	talk	水樹 慎	Well, maybe I should get some rest.[wait]	さて、そろそろ休もうかな？[wait]
+058:14c4	talk	水樹 慎	[clear]Rest for today?[n]  	[clear]今日は、もう休む？　
+058:14e1	choice	水樹 慎	Rest[n]Don't rest	休む[n]休まない
+058:1522	talk	水樹 慎	I think I'll call it a day.[wait]	今日はもう、休むとしよう。[wait]
+058:15d3	free		Natsumi Midorikawa	[half]緑川 なつみ
+058:15fe	talk	水樹 慎	Looks like Natsumi isn't in.[wait]	なつみは、いないみたいだな。[wait]
+058:1662	free		Nanami Naeba	[half]苗場 菜々美
+058:168d	talk	水樹 慎	Looks like Nanami-san isn't in.[wait]	菜々美さんは、いないみたいだな。[wait]
+058:16f6	talk	水樹 慎	This is an empty room.[wait]	ここは空き部屋だな。[wait]
+058:1747	free		Tomoe Segawa	[half]瀬川 巴
+058:176e	talk	水樹 慎	Looks like Captain Segawa isn't in.[wait]	瀬川隊長は、いないみたいだな。[wait]
+058:17d5	talk	水樹 慎	This is an empty room.[wait]	ここは空き部屋だな。[wait]
+058:1826	free		Shizuku Kusaka	[half]草加 雫
+058:184d	talk	水樹 慎	Looks like Shizuku-san isn't in.[wait]	雫さんは、いないみたいだな。[wait]
+058:18b1	free		Eri Miyashita	[half]宮下 絵里
+058:18da	talk	水樹 慎	Looks like Eri-san isn't in.[wait]	絵里さんは、いないみたいだな。[wait]
+058:1940	free		Kaname Yashiro	[half]矢代 要
+058:1967	talk	水樹 慎	Looks like Kaname-san isn't in.[wait]	要さんは、いないみたいだな。[wait]
+058:19cb	free		Hibiki Aida	[half]相田 ひびき
+058:19f6	talk	水樹 慎	Looks like Hibiki-san isn't in.[wait]	ひびきさんは、いないみたいだな。[wait]
+058:1a83	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+058:1af6	talk	草加 雫	Yo, Shin! Need somethin'?[n]  	よお、慎、何か用か？　
+058:1b13	choice	草加 雫	Talk[n]Never mind	話しをする[n]やめておく
+058:1b53	talk	水樹 慎	Oh, right. Shizuku-san, thanks for the other day.[wait]	そうだ、雫さん。[n]この間はありがとうございました。[wait]
+058:1ba5	talk	草加 雫	Huh? For what?[wait]	エ？なんのことだ？[wait]
+058:1bd7	talk	水樹 慎	I heard you were so worried about Natsumi and me[n]that you lit into the captain. Eri-san told me.[wait]	俺やなつみのこと心配して、隊長にくってかかった[n]そうじゃないですか。[n]絵里さんから聞きましたよ。[wait]
+058:1c56	talk	草加 雫	That blabbermouth...[wait]	あのおしゃべりめ…[wait]
+058:1c89	talk	草加 雫	I wasn't... stickin' up for ya or anything. I just...[n]y'know... uh... right, I just didn't like the grown-ups[n]standin' around watchin' while kids did the job.[wait]	別に……慎達のことをかばった訳じゃないさ。[n]ただ…ほら…うーん…そう、子供に任せてさ、[n]大人が見てるだけってのが気に入らなかったのさ。[wait]
+058:1d2d	talk	水樹 慎	Oh, yeah? Okay, we'll go with that, then.[wait]	へー、そうですか。[n]じゃ、そういうことにしておきますね。[wait]
+058:1d85	talk	草加 雫	Forget about that. Wanna go for another[n]swim? It'll clear your head right out.[wait]	それよりさ、また泳がないか？[n]スカッとするぜ。[wait]
+058:1dd2	talk	水樹 慎	Uh, anything but that... I'll pass.[wait]	いや、それだけは…遠慮しておきます。[wait]
+058:1e40	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+058:1ed9	talk	宮下 絵里	Oh, Shin-kun! Here to do some shooting?[n]  	あら、慎君、銃を撃ちに来たの？　
+058:1f00	choice	宮下 絵里	Talk[n]Never mind	話しをする[n]やめておく
+058:1f4e	talk	宮下 絵里	Perfect timing, Shin-kun! Nanami-chan's doing her[n]firing practice again today. You join in, too.[wait]	ちょうどよかったわ、慎君。[n]今日も菜々美ちゃんが射撃訓練をするの。[n]あなたも参加しなさいよ。[wait]
+058:2236	talk	宮下 絵里	Oh, dear. You're both terrible. For starters, what's[n]the point of emptying the whole clip at once?[n]And you didn't have to copy her, Shin-kun.[wait]	あーあ、二人ともひどいものねぇ。[n]だいたい、一気に全弾撃ちつくしてどうするのよ。[n]また、慎君も真似しなくていいの。[wait]
+058:22b9	talk	宮下 絵里	[clear]You're in rear support, Nanami-chan, so your[n]shooting really matters. You need more practice.[wait]	[clear]特に菜々美ちゃんは後方支援担当なんだから、[n]射撃は大事よ。もっと、訓練が必要ね。[wait]
+058:232f	talk	苗場 菜々美	Okaaay. I'll do my best.[wait]	はーい、がんばります。[wait]
+058:23b7	talk	相田 ひびき	Oh, Shin-kun. Do you need something?[n]  	あら、慎君、何か用？　
+058:23d4	choice	相田 ひびき	Talk[n]Never mind	話しをする[n]やめておく
+058:2418	talk	水樹 慎	Huh? Is Natsumi here?[wait]	あれ、なつみがきてるんですか。[wait]
+058:245b	talk	相田 ひびき	Yes. I'm checking whether transforming into[n]that "Guiner" did anything to her body.[wait]	ええ、例の「ガイナー」への変身で身体に[n]異常は出てないか調べているの。[wait]
+058:24c0	talk	水樹 慎	Wh...? Is something wrong with her?[wait]	え…、なんかまずいところでも…[wait]
+058:2503	talk	相田 ひびき	Worried after all? As her boyfriend?[wait]	やっぱり、気になる？[n]ボーイフレンドとしては？[wait]
+058:2550	talk	水樹 慎	N-no... It's not like that.[wait]	べ、べつに……そんなんじゃないっスよ。[wait]
+058:259e	talk	緑川 なつみ	Excuse me!? So you don't care what[n]happens to me, is that it, Shin?[wait]	ちょっと、なによ！[n]慎はあたしなんかどうなってもいいってわけ？[wait]
+058:25fb	talk	水樹 慎	Oh, come on... That's not what I'm saying.[wait]	あのな…そういうこと言ってんじゃないって。[wait]
+058:264a	talk	相田 ひびき	Well, there's nothing wrong with her body...[n]This is where the real problem seems to be.[wait]	まあ、身体の方には異常ないけれど……[n]こっちの方が問題みたいね。[wait]
+058:269c	talk	相田 ひびき	[clear]I leave the rest to you, Shin-kun.[n]There are some areas even a mental care[n]expert can't touch... you know.[wait]	[clear]後は、慎君に任すからよろしくね。[n]メンタルケアの専門家でも手を出せない[n]領域ってものがあるから……ね。[wait]
+058:2722	talk	水樹 慎	Aw, come on, Hibiki-saaan![wait]	そんなぁ～、ひびきさーん。[wait]
+058:27a3	talk	矢代 要	Welcome, Shin-kun! Need something?[n]  	ウェルカム、慎君。何か用？　
+058:27c6	choice	矢代 要	Talk[n]Never mind	話しをする[n]やめておく
+058:2807	talk	矢代 要	You were quite the hero the other day.[n]But since when did you know about Mr.[n]Demon and Natsumi-chan's powers?[wait]	この前は、大活躍だったわね。[n]でも、あの妖魔さんとか、なつみちゃんの力のこと[n]いつから知ってたの？[wait]
+058:2887	talk	水樹 慎	Demon? Natsumi's powers?[wait]	妖魔？なつみの力？[wait]
+058:28ba	talk	矢代 要	You don't remember?[n]When you turned into a Guiner?[n]But you seemed perfectly aware of everything.[wait]	おぼえてないの？[n]ガイナーになったときのこと。[n]だって、意識ははっきりしてたじゃない？[wait]
+058:292e	talk	水樹 慎	Yeah, I think it was all clear at the time.[n]But now I can't really remember what I knew[n]or what happened when I was a Guiner.[wait]	はあ、その時ははっきりしてたと思うんですけど[n]今はガイナーの時、わかっていたことや[n]記憶がはっきりしないんですよ。[wait]
+058:29bf	talk	矢代 要	Hmm... What a strange thing.[n]I wonder if it's the same for Natsumi-chan.[wait]	そう…、不思議なこともあるものね。[n]なつみちゃんもそうなのかなぁ？[wait]
+058:2a20	talk	水樹 慎	Probably... This was my second time, so I[n]still remember some of it, but Natsumi's[n]forgotten almost everything.[wait]	たぶん……[n]俺は２回目だから、まだ憶えているけれど[n]なつみはほとんど忘れているみたいです。[wait]
+058:2a99	talk	矢代 要	I see...[wait]	そうなの…[wait]
+058:2ac4	talk	矢代 要	[clear]But that's exactly why you've got to[n]be strong now, Shin-kun.[wait]	[clear]でも、こんな時だからこそ、慎君がしっかりしなきゃダメよ。[wait]
+058:2b11	talk	矢代 要	[clear]When it comes down to it, a girl wants someone[n]who'll protect her and be there for her.[wait]	[clear]やっぱり女の子は、自分を守って支えてくれる人を[n]求めているんだから。[wait]
+058:2b76	talk	水樹 慎	You're right... I've gotta pull myself together.[wait]	そうですね…、俺がしっかりしなきゃな。[wait]
+058:2bbd	talk	矢代 要	That's the spirit![wait]	そうそう。[wait]
+058:2c40	talk	水樹 慎	Swap the Shells' weapons?[n]  	シェルの武装を交換する？[n]　
+058:2c62	choice	水樹 慎	Swap[n]Don't swap	交換する[n]交換しない
+058:2c88	talk	水樹 慎	[clear]Which machine's weapons do you want to swap?	[clear]どの機体の武装を交換する？
+058:2cb7	unit_choice		Kinglead[n]Tsugumi[n]Baisch[n]Vascus[n]Suiran[n]Cygnus[n]Galvan[n]Mikagami	キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン[n]ミカガミ
+058:2de1	caption		Shell Hangar	シェル格納庫
+058:2e5e	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]

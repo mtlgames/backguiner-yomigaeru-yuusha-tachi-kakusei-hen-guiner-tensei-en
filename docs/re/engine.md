@@ -69,6 +69,7 @@ each side. "Natsumi Midorikawa" is 101 px wide.
 | pilot's profile (8003B1BC-8003B1F0) | y 152, h 48: 3 lines of 16 | y 146, h 60: 5 lines of 12 |
 | place and time, preset 6 (80065F28) | w 192 | 288: a building and a room share it |
 | battle messages and quotes (80040748-80040778) | y 184, h 32: 2 lines of 16 | y 183, h 36: 3 lines of 12 |
+| name under a portrait (op 1B in `TALK` 54-59, `insert.wider()`) | x 220, w 84 | x 192, w 112 |
 
 ## Marker discs
 `build.py --marker`: every line shows its own id and filler as wide as the Japanese (`tools/marker.py`).

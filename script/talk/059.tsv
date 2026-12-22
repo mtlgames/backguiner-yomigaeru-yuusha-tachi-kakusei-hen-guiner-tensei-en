@@ -1,131 +1,131 @@
 id	box	speaker	en	jp
-059:0291	caption			執務室
-059:0329	talk	瀬川 巴		慎、なつみ、昨日はどうもありがとう。[n]おかげで助かったわ。[n]それに敵の幹部を一人倒すことができたし…ね。[wait]
-059:03b3	talk	緑川 なつみ		でも、新しい敵も出てきましたよね。[n]モリマサとかいってたっけ…ね、慎？[wait]
-059:0418	talk	水樹 慎		ああ、俺がそう言ったと思うんだけど[n]今になってみると、どうもはっきりしないんだよな。[wait]
-059:0490	talk	相田 ひびき		どうやら、相変わらず記憶の混乱が見られるようね。[wait]
-059:04e5	talk	苗場 菜々美		変身している時だけ、相手がわかるみたいね。[n]敵の幹部「死鬼龍」の一人だって知ってたし…[wait]
-059:055b	talk	瀬川 巴		ま、いいわ。その件はひとまず置くとして…[n]要に雫、二人ともちょっと来てくれる。[n]大事な話があるの。[wait]
-059:05dc	talk	矢代 要		アタシと雫ですか？[wait]
-059:060f	talk	草加 雫		えぇっ！俺、なんにも悪いことしてないぜ。[n]あ…それとも、この間、絵里とエスケープしたのが[n]バレたとか？[wait]
-059:0696	talk	宮下 絵里		あぁっ、雫のバカ……[wait]
-059:06cb	talk	瀬川 巴		ふーん、そんなことしてたの。[n]その件に関しては、後でじっくりしぼってあげる。[wait]
-059:0737	talk	瀬川 巴		でも、今回は仕事の話よ。[n]詳しい話をするから来てちょうだい。[wait]
-059:085a	caption	瀬川 巴		１Ｆ
-059:08ab	talk	水樹 慎		ここは…、警備室か。[wait]
-059:0930	talk	警備員		こら、ここに勝手に入ってきちゃいかん！[wait]
-059:09c8	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:0a48	talk	水樹 慎		正面玄関ロビーへの出入り口だ。[n]ここから出れば家に帰れるんだけど…[n]俺一人逃げ出すわけにもいかないよな…[wait]
-059:0b2c	talk	水樹 慎		おや、今日も須田警視はいないな。[wait]
-059:0b54	talk	水樹 慎		[clear]この頃、警察庁と防衛庁の間の連絡会議で[n]忙しいって聞いたけど…[wait]
-059:0bd1	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:0c47	talk	水樹 慎		特に部屋でやることもないし、[n]もう少し本部内を廻ってみよう。[wait]
-059:0cce	talk	水樹 慎		それにしても、瀬川隊長達はどこにいったんだ？[wait]
-059:0d30	talk	水樹 慎		おや、誰だろう？[wait]
-059:0dac	talk	緑川 なつみ		ねえ、ちょっと話があるんだけど。[n]外に出ない？[wait]
-059:0df9	talk	水樹 慎		[clear]なつみと外に出る？　
-059:0e16	choice	水樹 慎		外に出る[n]ちょっと待って
-059:0ea2	talk	水樹 慎		ちょっと待ってくれよ。[n]まだ、やっておきたいことがあるんだ。[wait]
-059:0f01	talk	緑川 なつみ		わかったわ。[n]じゃ、また後で来るわね。[wait]
-059:0faa	free			[half]緑川 なつみ
-059:0fd5	talk	水樹 慎		なつみは、いないみたいだな。[wait]
-059:1039	free			[half]苗場 菜々美
-059:1064	talk	水樹 慎		菜々美さんは、いないみたいだな。[wait]
-059:10cd	talk	水樹 慎		ここは空き部屋だな。[wait]
-059:111e	free			[half]瀬川 巴
-059:1145	talk	水樹 慎		瀬川隊長は、いないみたいだな。[wait]
-059:11ac	talk	水樹 慎		ここは空き部屋だな。[wait]
-059:11fd	free			[half]草加 雫
-059:1224	talk	水樹 慎		雫さんは、いないみたいだな。[wait]
-059:12a8	talk	宮下 絵里		慎くん、何か用？　
-059:12c1	choice	宮下 絵里		話しをする[n]やめておく
-059:1305	talk	水樹 慎		隊長達、どこ行っちゃったんでしょうね。[n]本部内に姿を見ないんですけど…[wait]
-059:136d	talk	宮下 絵里		そうねぇ、隊長、要さん、雫、奇妙な取り合わせよね。[wait]
-059:13b2	talk	宮下 絵里		[clear]あっ、そうだ。[n]瀬川隊長と言えば、こんな噂があるのを知ってる？[wait]
-059:1411	talk	水樹 慎		なんですか、いったい？[wait]
-059:144a	talk	宮下 絵里		じつはね、瀬川隊長って結婚してたんだって。[wait]
-059:1494	talk	水樹 慎		えぇっ！ホントですか？[n]だって、隊長はみんなと一緒に、ここに[n]住んでいるじゃないですか。[wait]
-059:150d	talk	宮下 絵里		さあ、詳しいことはわからないんだけど…[n]いろいろ複雑らしいのよ。[wait]
-059:156c	talk	水樹 慎		はあ？[n]なんか、大人の話ってあんまり深く追求しない方が[n]いいみたいですね。[wait]
-059:15d7	talk	宮下 絵里		おっ、わかっとるな、少年。[n]まだ、慎くんには、理解できない世界があるのだよ。[wait]
-059:166b	free			[half]矢代 要
-059:1692	talk	水樹 慎		要さんは、いないみたいだな。[wait]
-059:16f6	free			[half]相田 ひびき
-059:1721	talk	水樹 慎		ひびきさんは、いないみたいだな。[wait]
-059:17ae	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:1804	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:185a	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:18d4	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:194b	talk	相田 ひびき		あら、慎君、何か用？　
-059:1968	choice	相田 ひびき		話しをする[n]やめておく
-059:19c3	talk	苗場 菜々美		あ、慎くん。[n]どう、ガイナーに変身した後って、身体に異常はない？[wait]
-059:1a22	talk	水樹 慎		ええ、全然平気ですよ。[wait]
-059:1a5d	talk	苗場 菜々美		でも、念のためいろいろ調べておいた方がいいかなぁ。[n]どう思います、ひびきさん。[wait]
-059:1ad2	talk	相田 ひびき		そうね、念のため検査しておきましょう。[wait]
-059:1b1d	talk	相田 ひびき		じゃあ、慎君。[n]裸になって、そこのベッドに横になってくれる。[wait]
-059:1b78	talk	水樹 慎		えっ、ハダカですか。[n]まさか、下も脱げっていうんじゃ…[wait]
-059:1bd2	talk	相田 ひびき		もちろんよ、内科検診じゃないんだから。[n]全身くまなく調べないとね。[wait]
-059:1c33	talk	水樹 慎		そんなぁ、菜々美さんだって見てるじゃないですか。[wait]
-059:1c92	talk	苗場 菜々美		あっ……[wait]
-059:1cbf	talk	苗場 菜々美		へ、平気ですよ。[n]あ、あた、あたし、ぜ、全然、気にしませんから…[wait]
-059:1d1e	talk	水樹 慎		気にしてるじゃないですか。[n]せっかくですが、またにします！[wait]
-059:1da1	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:1e26	talk	水樹 慎		シェルの武装を交換する？[n]　
-059:1e48	choice	水樹 慎		交換する[n]交換しない
-059:1e6e	talk	水樹 慎		[clear]どの機体の武装を交換する？
-059:1e9d	unit_choice			キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン[n]ミカガミ
-059:1fc7	caption			シェル格納庫
-059:2044	talk	水樹 慎		ここには、誰もいないな。[wait]
-059:20a6	win6			陸上自衛隊 岩田駐屯地
-059:20ef	win6			付近に隠された特機のパトカー
-059:2201	win6			陸上自衛隊 研究施設 警備室
-059:2247	talk	草加 雫		[pause]まっ[pause]たく、[pause]強引なんだから要って…[wait]
-059:22da	win6			陸上自衛隊 研究施設 １Ｆ
-059:2416	win6			研究施設 コンピュータールーム
-059:2480	talk	瀬川 巴		[pause]これは！！[n][pause][pause][pause]予想していたけど、[pause]ここまでやっているなんて…[wait]
-059:24ee	win6			陸上自衛隊 師団長室
-059:254a	talk	師団長		[pause]うん？…[pause][pause]誰だ？[pause][n]極秘ファイルにアクセスしているのは…[wait]
-059:25ce	talk	師団長		コード２８だ。[pause][pause]何者かが、[pause]Ｇコンから情報を引き出し[n]ている。[pause]ああ、そうだ。[pause]うむ。[pause][pause]防壁を破っての[n]アクセスだ。[pause]施設内に潜入している可能性がある。[wait]
-059:2682	talk	師団長		捜して捕らえるんだ。[pause][n]抵抗したら、[pause]わかってるだろうな。[pause][n]後の処理は、こちらで…[wait]
-059:271e	talk	師団長		いったい、誰が…[wait]
-059:275c	win6			研究施設 コンピュータールーム
-059:27d2	talk	瀬川 巴		[pause]バレた！[wait]
-059:27ef	talk	瀬川 巴		[clear]（ともかく、この情報の記録ディスクだけでも[n]持ち帰らなくては…）[wait]
-059:287f	win6			陸上自衛隊 研究施設 ５Ｆ
-059:299e	talk	矢代 要		隊長、そっちは出口じゃないですよ！[pause][n]どこに行くんですか！！[wait]
-059:2a27	talk	瀬川 巴		まともに逃げたんじゃ、[pause]すぐに捕まります。[pause]こんな事[n]もあろうかと、[pause]脱出経路も調べておきました。[wait]
-059:2ab3	talk	草加 雫		しかし、[pause]このまま行くと地下になっちまうぜ。[wait]
-059:2b0c	talk	矢代 要		私の記憶では、[pause]この駐屯地に[pause]地下施設なんてなかった[n]はずなんですが、[pause]あったんですね。[wait]
-059:2c04	talk	草加 雫		[pause][pause]なに。[pause]この頑丈そうなシャッターは？[wait]
-059:2c57	talk	瀬川 巴		どうしても隠したいものがあるのよ。[pause][pause][n]雫、[pause]かまわないから爆破して。[wait]
-059:2cc7	talk	矢代 要		ＯＨ！[pause]派手ですね、隊長。[wait]
-059:2d0e	talk	草加 雫		[pause]へへっ！[pause][n]このためにあたいをつれてきたんでしょうが！[wait]
-059:2e1e	win6			研究施設 地下 特別保管庫
-059:2e8e	talk	矢代 要		何ここ？[wait]
-059:2ec4	talk	草加 雫		セラミック合金の壁の向こうから聞こえるなんて、[pause][n]かなりの数の動物が保管されてるんだな。[wait]
-059:2f48	talk	瀬川 巴		そうね、[pause][pause]大変な数よね…[wait]
-059:2f8e	talk	矢代 要		何がいるんですか？[wait]
-059:2fce	talk	瀬川 巴		要、[pause][pause]さっきの端末から盗み出したパスワードを入力[n]して。[pause]それで覗き窓が開くわ。[wait]
-059:304a	talk	矢代 要		[pause]イエッサー！[wait]
-059:3167	talk	矢代 要		きゃっ、[pause]ばばば、[pause]化け物！[wait]
-059:31af	talk	草加 雫		リゴルズ！[pause][pause]でもなんでここにいるんだ！[wait]
-059:3225	talk	瀬川 巴		いいえ、[pause]彼らはリゴルズとは違う、[pause][pause]富士野の機甲兵団[n]パイロット…[wait]
-059:3293	talk	矢代 要		富士野のパイロットって、[pause]あの４年前にクーデターを[n]起こして失敗し、[pause]国外へ逃げたっていう部隊の事？[wait]
-059:3322	talk	瀬川 巴		そう、[pause]逃げたはずの部隊が[pause]人間の姿ではなくなって、[n]ここにいるのよ！！[wait]
-059:3395	talk	草加 雫		デタラメな情報を流して、[pause]隠したってわけか。[n][pause][pause]隊長はなんで、そんな事知ってるんだ。[wait]
-059:3415	talk	瀬川 巴		矢代は知っているわね。[pause][pause]防衛庁特殊戦略局調査室、[pause][pause][pause][pause][n]私が特警の前に働いていたところよ…。[pause][pause]世界中の[n]軍事関連の情報が集まるところだわ。[wait]
-059:34c9	talk	草加 雫		へー、[pause][pause][pause]隊長ってエリート官僚なんだ。[wait]
-059:351c	talk	矢代 要		馬鹿ね、[pause]特上級試験の女性合格者１号って、話題に[n]なった人なんだから。[wait]
-059:358e	talk	瀬川 巴		[pause]昔の話よ、[pause][pause]昔の…。[pause][pause][pause][pause][pause]あなたたちを巻き込んじゃった[n]わね。[pause][pause][pause]無事帰れたら、[pause]このデータに全てが記録[n]されてるから、見てみるといいわ。[wait]
-059:3642	talk	瀬川 巴		この一連の事件がつながるわよ！[wait]
-059:3684	win6			陸上自衛隊 研究施設 地下
-059:3712	win6			旧日本軍の防空壕
-059:375e	talk	矢代 要		旧日本軍の防空壕ね。[wait]
-059:37a0	talk	草加 雫		うわーっ、[pause]さみー！[pause][n]こんなところに出るんだー[wait]
-059:37fb	talk	瀬川 巴		さ、[pause]まっすぐ行けば外に出られるはずだから、[pause][n]がんばって！[wait]
-059:386c	talk	要＆雫		[pause]はい！[wait]
-059:38e2	win6			防空壕の出口
-059:3932	talk	瀬川 巴		[pause]どう、[pause]矢代？[wait]
-059:396e	talk	矢代 要		[pause]見えませんが、[pause]やはり囲まれてますね。[wait]
-059:39c2	talk	瀬川 巴		そう、[pause][pause]やっぱ無茶だったかな。[pause][n]こんなとこに来るなんて…[wait]
-059:3a31	talk	草加 雫		でも[pause]なさそうですよ。[wait]
+059:0291	caption		Office	執務室
+059:0329	talk	瀬川 巴	Shin, Natsumi, thank you so much for yesterday.[n]You saved me. And we managed to take down[n]one of the enemy's leaders, too.[wait]	慎、なつみ、昨日はどうもありがとう。[n]おかげで助かったわ。[n]それに敵の幹部を一人倒すことができたし…ね。[wait]
+059:03b3	talk	緑川 なつみ	But now there's a new enemy.[n]Morimasa, wasn't it...? Right, Shin?[wait]	でも、新しい敵も出てきましたよね。[n]モリマサとかいってたっけ…ね、慎？[wait]
+059:0418	talk	水樹 慎	Yeah, I think I'm the one who said that.[n]But now that I think back, it's all kind of a blur.[wait]	ああ、俺がそう言ったと思うんだけど[n]今になってみると、どうもはっきりしないんだよな。[wait]
+059:0490	talk	相田 ひびき	It seems your memories are as jumbled as ever.[wait]	どうやら、相変わらず記憶の混乱が見られるようね。[wait]
+059:04e5	talk	苗場 菜々美	You only seem to recognize them while you're[n]transformed. You even knew he was one of[n]the enemy's leaders, a Death Dragon...[wait]	変身している時だけ、相手がわかるみたいね。[n]敵の幹部「死鬼龍」の一人だって知ってたし…[wait]
+059:055b	talk	瀬川 巴	Well, never mind. We'll set that aside for now...[n]Kaname, Shizuku, would you come with me?[n]There's something important we need to discuss.[wait]	ま、いいわ。その件はひとまず置くとして…[n]要に雫、二人ともちょっと来てくれる。[n]大事な話があるの。[wait]
+059:05dc	talk	矢代 要	Shizuku and me?[wait]	アタシと雫ですか？[wait]
+059:060f	talk	草加 雫	Whaaat!? I didn't do anything! Oh... unless ya found[n]out about me and Eri sneakin' off the other day?[wait]	えぇっ！俺、なんにも悪いことしてないぜ。[n]あ…それとも、この間、絵里とエスケープしたのが[n]バレたとか？[wait]
+059:0696	talk	宮下 絵里	Ohh, Shizuku, you moron...[wait]	あぁっ、雫のバカ……[wait]
+059:06cb	talk	瀬川 巴	Hmm, so that's what you were up to. I'll be putting[n]you two through the wringer for that later.[wait]	ふーん、そんなことしてたの。[n]その件に関しては、後でじっくりしぼってあげる。[wait]
+059:0737	talk	瀬川 巴	But this time it's about work.[n]Come along and I'll give you the details.[wait]	でも、今回は仕事の話よ。[n]詳しい話をするから来てちょうだい。[wait]
+059:085a	caption	瀬川 巴	1F	１Ｆ
+059:08ab	talk	水樹 慎	This is... the Security Room, I guess.[wait]	ここは…、警備室か。[wait]
+059:0930	talk	警備員	Hey! You can't just come waltzing in here![wait]	こら、ここに勝手に入ってきちゃいかん！[wait]
+059:09c8	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:0a48	talk	水樹 慎	This leads out to the front lobby.[n]I could walk out of here and go home...[n]but I can't exactly run away on my own, can I...?[wait]	正面玄関ロビーへの出入り口だ。[n]ここから出れば家に帰れるんだけど…[n]俺一人逃げ出すわけにもいかないよな…[wait]
+059:0b2c	talk	水樹 慎	Huh. Superintendent Suda's not here again today.[wait]	おや、今日も須田警視はいないな。[wait]
+059:0b54	talk	水樹 慎	[clear]I heard he's been busy lately with liaison[n]meetings between the National Police Agency[n]and the Defense Agency...[wait]	[clear]この頃、警察庁と防衛庁の間の連絡会議で[n]忙しいって聞いたけど…[wait]
+059:0bd1	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:0c47	talk	水樹 慎	There's nothing much to do in my room.[n]I'll look around headquarters some more.[wait]	特に部屋でやることもないし、[n]もう少し本部内を廻ってみよう。[wait]
+059:0cce	talk	水樹 慎	Still, where did Captain Segawa and[n]the others get to?[wait]	それにしても、瀬川隊長達はどこにいったんだ？[wait]
+059:0d30	talk	水樹 慎	Hm? Who could that be?[wait]	おや、誰だろう？[wait]
+059:0dac	talk	緑川 なつみ	Hey, there's something I want to talk about.[n]Can we go outside?[wait]	ねえ、ちょっと話があるんだけど。[n]外に出ない？[wait]
+059:0df9	talk	水樹 慎	[clear]Go outside with Natsumi?[n]  	[clear]なつみと外に出る？　
+059:0e16	choice	水樹 慎	Go outside[n]Ask her to wait	外に出る[n]ちょっと待って
+059:0ea2	talk	水樹 慎	Hang on a sec. There's still something I want to do.[wait]	ちょっと待ってくれよ。[n]まだ、やっておきたいことがあるんだ。[wait]
+059:0f01	talk	緑川 なつみ	Okay. I'll come back later, then.[wait]	わかったわ。[n]じゃ、また後で来るわね。[wait]
+059:0faa	free		Natsumi Midorikawa	[half]緑川 なつみ
+059:0fd5	talk	水樹 慎	Looks like Natsumi isn't in.[wait]	なつみは、いないみたいだな。[wait]
+059:1039	free		Nanami Naeba	[half]苗場 菜々美
+059:1064	talk	水樹 慎	Looks like Nanami-san isn't in.[wait]	菜々美さんは、いないみたいだな。[wait]
+059:10cd	talk	水樹 慎	This is an empty room.[wait]	ここは空き部屋だな。[wait]
+059:111e	free		Tomoe Segawa	[half]瀬川 巴
+059:1145	talk	水樹 慎	Looks like Captain Segawa isn't in.[wait]	瀬川隊長は、いないみたいだな。[wait]
+059:11ac	talk	水樹 慎	This is an empty room.[wait]	ここは空き部屋だな。[wait]
+059:11fd	free		Shizuku Kusaka	[half]草加 雫
+059:1224	talk	水樹 慎	Looks like Shizuku-san isn't in.[wait]	雫さんは、いないみたいだな。[wait]
+059:12a8	talk	宮下 絵里	Shin-kun, did you need something?[n]  	慎くん、何か用？　
+059:12c1	choice	宮下 絵里	Talk[n]Never mind	話しをする[n]やめておく
+059:1305	talk	水樹 慎	Where do you think the captain and[n]the others went? I haven't seen them[n]anywhere in headquarters...[wait]	隊長達、どこ行っちゃったんでしょうね。[n]本部内に姿を見ないんですけど…[wait]
+059:136d	talk	宮下 絵里	Good question. The captain, Kaname-san and[n]Shizuku. What an odd combination.[wait]	そうねぇ、隊長、要さん、雫、奇妙な取り合わせよね。[wait]
+059:13b2	talk	宮下 絵里	[clear]Oh, that reminds me! Speaking of Captain Segawa,[n]have you heard the rumor about her?[wait]	[clear]あっ、そうだ。[n]瀬川隊長と言えば、こんな噂があるのを知ってる？[wait]
+059:1411	talk	水樹 慎	What rumor?[wait]	なんですか、いったい？[wait]
+059:144a	talk	宮下 絵里	Well, they say Captain Segawa was married once.[wait]	じつはね、瀬川隊長って結婚してたんだって。[wait]
+059:1494	talk	水樹 慎	Whaaat!? Seriously? But the captain lives[n]here with everybody else.[wait]	えぇっ！ホントですか？[n]だって、隊長はみんなと一緒に、ここに[n]住んでいるじゃないですか。[wait]
+059:150d	talk	宮下 絵里	I don't know the details, but...[n]apparently it's complicated.[wait]	さあ、詳しいことはわからないんだけど…[n]いろいろ複雑らしいのよ。[wait]
+059:156c	talk	水樹 慎	Huh? Sounds like one of those grown-up[n]things I'm better off not digging into.[wait]	はあ？[n]なんか、大人の話ってあんまり深く追求しない方が[n]いいみたいですね。[wait]
+059:15d7	talk	宮下 絵里	Oho! Thou art wise, young man.[n]There are worlds yet beyond thy ken, Shin-kun.[wait]	おっ、わかっとるな、少年。[n]まだ、慎くんには、理解できない世界があるのだよ。[wait]
+059:166b	free		Kaname Yashiro	[half]矢代 要
+059:1692	talk	水樹 慎	Looks like Kaname-san isn't in.[wait]	要さんは、いないみたいだな。[wait]
+059:16f6	free		Hibiki Aida	[half]相田 ひびき
+059:1721	talk	水樹 慎	Looks like Hibiki-san isn't in.[wait]	ひびきさんは、いないみたいだな。[wait]
+059:17ae	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:1804	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:185a	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:18d4	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:194b	talk	相田 ひびき	Oh, Shin-kun. Do you need something?[n]  	あら、慎君、何か用？　
+059:1968	choice	相田 ひびき	Talk[n]Never mind	話しをする[n]やめておく
+059:19c3	talk	苗場 菜々美	Oh, Shin-kun! How have you been since you turned[n]into a Guiner? Is your body all right?[wait]	あ、慎くん。[n]どう、ガイナーに変身した後って、身体に異常はない？[wait]
+059:1a22	talk	水樹 慎	Yeah, I'm totally fine.[wait]	ええ、全然平気ですよ。[wait]
+059:1a5d	talk	苗場 菜々美	But maybe we should run some checks, just to[n]be safe. What do you think, Hibiki-san?[wait]	でも、念のためいろいろ調べておいた方がいいかなぁ。[n]どう思います、ひびきさん。[wait]
+059:1ad2	talk	相田 ひびき	Good idea. Let's examine him, just to be safe.[wait]	そうね、念のため検査しておきましょう。[wait]
+059:1b1d	talk	相田 ひびき	All right, Shin-kun. Take off your clothes[n]and lie down on that bed, please.[wait]	じゃあ、慎君。[n]裸になって、そこのベッドに横になってくれる。[wait]
+059:1b78	talk	水樹 慎	What, naked? You don't mean my pants, too...[wait]	えっ、ハダカですか。[n]まさか、下も脱げっていうんじゃ…[wait]
+059:1bd2	talk	相田 ひびき	Of course I do. This isn't a school checkup.[n]We have to go over every inch of you.[wait]	もちろんよ、内科検診じゃないんだから。[n]全身くまなく調べないとね。[wait]
+059:1c33	talk	水樹 慎	No way! Nanami-san's right there watching![wait]	そんなぁ、菜々美さんだって見てるじゃないですか。[wait]
+059:1c92	talk	苗場 菜々美	Ah...[wait]	あっ……[wait]
+059:1cbf	talk	苗場 菜々美	I-I'm fine! I, um, I d-don't mind at all, r-really...[wait]	へ、平気ですよ。[n]あ、あた、あたし、ぜ、全然、気にしませんから…[wait]
+059:1d1e	talk	水樹 慎	You obviously do mind![n]Thanks, but I'll take a rain check![wait]	気にしてるじゃないですか。[n]せっかくですが、またにします！[wait]
+059:1da1	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:1e26	talk	水樹 慎	Swap the Shells' weapons?[n]  	シェルの武装を交換する？[n]　
+059:1e48	choice	水樹 慎	Swap[n]Don't swap	交換する[n]交換しない
+059:1e6e	talk	水樹 慎	[clear]Which machine's weapons do you want to swap?	[clear]どの機体の武装を交換する？
+059:1e9d	unit_choice		Kinglead[n]Tsugumi[n]Baisch[n]Vascus[n]Suiran[n]Cygnus[n]Galvan[n]Mikagami	キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン[n]ミカガミ
+059:1fc7	caption		Shell Hangar	シェル格納庫
+059:2044	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
+059:20a6	win6		Ground Force, Iwata Garrison	陸上自衛隊 岩田駐屯地
+059:20ef	win6		Mobile Unit Patrol Car, Hidden Nearby	付近に隠された特機のパトカー
+059:2201	win6		Ground Force Research Facility, Security Room	陸上自衛隊 研究施設 警備室
+059:2247	talk	草加 雫	[pause]Man, [pause]oh, man. [pause]Kaname sure doesn't fool around...[wait]	[pause]まっ[pause]たく、[pause]強引なんだから要って…[wait]
+059:22da	win6		Ground Force Research Facility, 1F	陸上自衛隊 研究施設 １Ｆ
+059:2416	win6		Research Facility, Computer Room	研究施設 コンピュータールーム
+059:2480	talk	瀬川 巴	[pause]Oh my God! [pause][pause][pause]I expected as much, [pause]but I never[n]thought they'd gone this far...[wait]	[pause]これは！！[n][pause][pause][pause]予想していたけど、[pause]ここまでやっているなんて…[wait]
+059:24ee	win6		Ground Force, Division Commander's Office	陸上自衛隊 師団長室
+059:254a	talk	師団長	[pause]Hm...? [pause][pause]Who is that?[n][pause]Who is accessing the top secret files...?[wait]	[pause]うん？…[pause][pause]誰だ？[pause][n]極秘ファイルにアクセスしているのは…[wait]
+059:25ce	talk	師団長	Code 28. [pause][pause]Someone is [pause]pulling data from the G-Con.[n][pause]Yes, that's right. [pause]Mm. [pause][pause]They broke through the[n]firewall. [pause]They may be inside the facility.[wait]	コード２８だ。[pause][pause]何者かが、[pause]Ｇコンから情報を引き出し[n]ている。[pause]ああ、そうだ。[pause]うむ。[pause][pause]防壁を破っての[n]アクセスだ。[pause]施設内に潜入している可能性がある。[wait]
+059:2682	talk	師団長	Find them and take them in. [pause]If they resist, [pause]you know[n]what to do. [pause]I will handle the cleanup from here...[wait]	捜して捕らえるんだ。[pause][n]抵抗したら、[pause]わかってるだろうな。[pause][n]後の処理は、こちらで…[wait]
+059:271e	talk	師団長	Who in the world could it be...?[wait]	いったい、誰が…[wait]
+059:275c	win6		Research Facility, Computer Room	研究施設 コンピュータールーム
+059:27d2	talk	瀬川 巴	[pause]We've been found out![wait]	[pause]バレた！[wait]
+059:27ef	talk	瀬川 巴	[clear](I have to get this data disc out of[n]here, if nothing else...)[wait]	[clear]（ともかく、この情報の記録ディスクだけでも[n]持ち帰らなくては…）[wait]
+059:287f	win6		Ground Force Research Facility, 5F	陸上自衛隊 研究施設 ５Ｆ
+059:299e	talk	矢代 要	Captain, that's not the way out![n][pause]Where are you going!?[wait]	隊長、そっちは出口じゃないですよ！[pause][n]どこに行くんですか！！[wait]
+059:2a27	talk	瀬川 巴	If we run for the exit, [pause]they'll catch us in no[n]time. [pause]I thought something like this [pause]might happen,[n]so I looked up another escape route.[wait]	まともに逃げたんじゃ、[pause]すぐに捕まります。[pause]こんな事[n]もあろうかと、[pause]脱出経路も調べておきました。[wait]
+059:2ab3	talk	草加 雫	But [pause]if we keep goin' this way, we're[n]gonna end up underground.[wait]	しかし、[pause]このまま行くと地下になっちまうぜ。[wait]
+059:2b0c	talk	矢代 要	As far as I remember, [pause]this garrison [pause]isn't supposed to[n]have any underground facilities. [pause]But I guess it does.[wait]	私の記憶では、[pause]この駐屯地に[pause]地下施設なんてなかった[n]はずなんですが、[pause]あったんですね。[wait]
+059:2c04	talk	草加 雫	[pause][pause]Whoa. [pause]What's with this heavy-duty shutter?[wait]	[pause][pause]なに。[pause]この頑丈そうなシャッターは？[wait]
+059:2c57	talk	瀬川 巴	There's something in there they want to hide at[n]any cost. [pause][pause]Shizuku, [pause]go ahead and blow it open.[wait]	どうしても隠したいものがあるのよ。[pause][pause][n]雫、[pause]かまわないから爆破して。[wait]
+059:2cc7	talk	矢代 要	Oh! [pause]How dramatic, Captain![wait]	ＯＨ！[pause]派手ですね、隊長。[wait]
+059:2d0e	talk	草加 雫	[pause]Heh heh! [pause]That's why ya brought me along, isn't it!?[wait]	[pause]へへっ！[pause][n]このためにあたいをつれてきたんでしょうが！[wait]
+059:2e1e	win6		Research Facility Basement, Special Vault	研究施設 地下 特別保管庫
+059:2e8e	talk	矢代 要	What is this place?[wait]	何ここ？[wait]
+059:2ec4	talk	草加 雫	If we can hear 'em through a ceramic[n]alloy wall, [pause]they've gotta be keepin' a[n]whole lotta animals in here.[wait]	セラミック合金の壁の向こうから聞こえるなんて、[pause][n]かなりの数の動物が保管されてるんだな。[wait]
+059:2f48	talk	瀬川 巴	Yes. [pause][pause]A terrible number of them...[wait]	そうね、[pause][pause]大変な数よね…[wait]
+059:2f8e	talk	矢代 要	What's in there?[wait]	何がいるんですか？[wait]
+059:2fce	talk	瀬川 巴	Kaname, [pause][pause]type in the password we stole from that[n]terminal. [pause]It'll open the observation window.[wait]	要、[pause][pause]さっきの端末から盗み出したパスワードを入力[n]して。[pause]それで覗き窓が開くわ。[wait]
+059:304a	talk	矢代 要	[pause]Yes, ma'am![wait]	[pause]イエッサー！[wait]
+059:3167	talk	矢代 要	Eek! [pause]M-m-m-[pause]monsters![wait]	きゃっ、[pause]ばばば、[pause]化け物！[wait]
+059:31af	talk	草加 雫	Rigolz! [pause][pause]But what're they doin' here!?[wait]	リゴルズ！[pause][pause]でもなんでここにいるんだ！[wait]
+059:3225	talk	瀬川 巴	No, [pause]these aren't Rigolz. [pause][pause]They're the pilots[n]of the Fujino Armored Corps...[wait]	いいえ、[pause]彼らはリゴルズとは違う、[pause][pause]富士野の機甲兵団[n]パイロット…[wait]
+059:3293	talk	矢代 要	The Fujino pilots? [pause]You mean the ones who[n]tried to stage that coup four years ago,[n]failed, [pause]and fled the country?[wait]	富士野のパイロットって、[pause]あの４年前にクーデターを[n]起こして失敗し、[pause]国外へ逃げたっていう部隊の事？[wait]
+059:3322	talk	瀬川 巴	Yes. [pause]The unit that supposedly fled the country[n][pause]is right here, and they aren't human anymore![wait]	そう、[pause]逃げたはずの部隊が[pause]人間の姿ではなくなって、[n]ここにいるのよ！！[wait]
+059:3395	talk	草加 雫	So they put out a phony story [pause]and hid 'em away[n]down here? [pause][pause]How do ya know all this, Captain?[wait]	デタラメな情報を流して、[pause]隠したってわけか。[n][pause][pause]隊長はなんで、そんな事知ってるんだ。[wait]
+059:3415	talk	瀬川 巴	Yashiro knows already. [pause][pause]The Research Office of the[n]Special Strategy Bureau, at the Defense Agency.[n][pause][pause][pause][pause]That's where I worked before the Special Police...[wait][clear][pause][pause]Military intelligence from all over the world[n]comes together there.[wait]	矢代は知っているわね。[pause][pause]防衛庁特殊戦略局調査室、[pause][pause][pause][pause][n]私が特警の前に働いていたところよ…。[pause][pause]世界中の[n]軍事関連の情報が集まるところだわ。[wait]
+059:34c9	talk	草加 雫	Huh. [pause][pause][pause]So you're one of those elite[n]bureaucrats, Captain.[wait]	へー、[pause][pause][pause]隊長ってエリート官僚なんだ。[wait]
+059:351c	talk	矢代 要	Don't be silly. [pause]She was the first woman ever to[n]pass the top-grade civil service exam.[n]It was all over the news.[wait]	馬鹿ね、[pause]特上級試験の女性合格者１号って、話題に[n]なった人なんだから。[wait]
+059:358e	talk	瀬川 巴	[pause]That's ancient history. [pause][pause]Ancient... [pause][pause][pause][pause][pause]I've dragged you[n]two into this, haven't I? [pause][pause][pause]It's all recorded [pause]in this[n]data. If we get home safely, take a look at it.[wait]	[pause]昔の話よ、[pause][pause]昔の…。[pause][pause][pause][pause][pause]あなたたちを巻き込んじゃった[n]わね。[pause][pause][pause]無事帰れたら、[pause]このデータに全てが記録[n]されてるから、見てみるといいわ。[wait]
+059:3642	talk	瀬川 巴	Then you'll see how this whole string of[n]incidents fits together![wait]	この一連の事件がつながるわよ！[wait]
+059:3684	win6		Ground Force Research Facility, Basement	陸上自衛隊 研究施設 地下
+059:3712	win6		Old Japanese Army Air-Raid Shelter	旧日本軍の防空壕
+059:375e	talk	矢代 要	An old army air-raid shelter, huh?[wait]	旧日本軍の防空壕ね。[wait]
+059:37a0	talk	草加 雫	Brrrr, [pause]it's freezin'! [pause]So this is where it comes out...[wait]	うわーっ、[pause]さみー！[pause][n]こんなところに出るんだー[wait]
+059:37fb	talk	瀬川 巴	Come on, [pause]it should be straight ahead to[n]the outside. [pause]Hang in there![wait]	さ、[pause]まっすぐ行けば外に出られるはずだから、[pause][n]がんばって！[wait]
+059:386c	talk	要＆雫	[pause]Yes, ma'am![wait]	[pause]はい！[wait]
+059:38e2	win6		Exit of the Air-Raid Shelter	防空壕の出口
+059:3932	talk	瀬川 巴	[pause]How does it look, [pause]Yashiro?[wait]	[pause]どう、[pause]矢代？[wait]
+059:396e	talk	矢代 要	[pause]I can't see anyone, [pause]but we're definitely surrounded.[wait]	[pause]見えませんが、[pause]やはり囲まれてますね。[wait]
+059:39c2	talk	瀬川 巴	I see. [pause][pause]Maybe it was reckless after all,[n][pause]coming to a place like this...[wait]	そう、[pause][pause]やっぱ無茶だったかな。[pause][n]こんなとこに来るなんて…[wait]
+059:3a31	talk	草加 雫	Doesn't look like it [pause]to me.[wait]	でも[pause]なさそうですよ。[wait]
