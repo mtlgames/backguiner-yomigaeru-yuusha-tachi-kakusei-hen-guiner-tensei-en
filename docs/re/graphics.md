@@ -32,14 +32,30 @@ anything Japanese left on screen is a graphic. It found G20. It sees one moment 
 | G19 | 武 scroll | `WALL0` 64 | dojo calligraphy, part of the painting |
 | G20 | 次回予告 | `MOV035`, its first seconds (scene `mov35`) | "Next time": white on black, before the sequel teaser |
 
-G18 and G19 are scenery, not titles, menus, banners or cards (D5), so the default is to keep them; settle it in
-phase 6. Everything else is redrawn.
+G18 and G19 stay Japanese: they are markings and calligraphy inside animation and painted art, not titles, menus, banners or
+cards (D5, D16).
+
+Redrawn in English (phase 6), all with our own code and free fonts:
+
+| # | English | Files |
+|---|---|---|
+| G1-G9 | chapter cards | `tools/redraw.py` -> `graphics/en/WALL2_0.png` to `WALL2_8.png` |
+| G10, G11 | Back Guiner logo, The Heroes Reborn, Awakening Chapter: "Guiner Reincarnation" | `graphics/en/WALL1_89.png`, `WALL1_94.png` |
+| G12 | Ving Co., Ltd. | `tools/redraw.py` `publisher()`; drawn on the disc's own picture, so the build makes it (sheet: `work/gfx/en_sheet.png`) |
+| G13, G14, G16, G17, G20 | staff studios, Galderant caption, sequel title, To Be Continued, Next Time | `movies/cards.tsv`, `tools/movtext.py` -> `graphics/en/movies/*.png` (grey masks), preview `work/gfx/movie_cards.png` |
+| G15 | full credits, 160 lines | `movies/credits.tsv` (row in the strip of `tools/credits.py`), preview beside the original `work/gfx/credits_MOV031.png`, `credits_MOV032.png` |
+
+`WALL1` and `WALL2` pictures are 8bpp TIMs with their own 256-colour CLUT (index 0 = see-through): the import can choose the colours.
 
 Already English: WEAPON, UNIT, PILOT, Normal, TARGET, Player Turn, Enemy Turn, STAGE CLEAR, GAME OVER, PUSH START
 (font text), A.D. 2008 TOKYO, BACK GUINER.
 
 ## Movies
-STR, 320x240 (BTL 192x144), 15 fps, stereo 18.9 kHz XA. The story movies show characters talking with no on-screen text and
-the credits list a voice cast, so plan on English subtitles (skill default); nobody has listened to or transcribed them
-yet. Changing G13-G17, G20 or burning subtitles re-encodes footage: weigh patch
-size (`patchaudit.py` limit) in phase 6.
+STR, 320x240 (BTL 192x144), 15 fps, stereo 18.9 kHz XA. `tools/movies.py` cuts them from the discs, `tools/voice_whisper.py`
+transcribes. Subtitles: `movies/subs.tsv` (417 lines, start and end in seconds). `MOV014`, `030`, `033` and `034` have no words (cries,
+music); the songs over the credits are not subtitled (D17).
+
+The movies are not re-encoded (D15). The player at 80030334 (called from 8003055C) decodes 24-bit MDEC strips, 16 px
+wide, into RAM; the callback near 8002FAA8 uploads them; gp+0x384 holds the frame number. Phase 7 hooks that callback to change the
+strips before the upload: subtitles in the game's 12 px font with an outline, cards from the masks, credits as text on
+cleared rows 124-239, scrolling as in `work/mov/credits_scroll.tsv` (`tools/credits.py`).

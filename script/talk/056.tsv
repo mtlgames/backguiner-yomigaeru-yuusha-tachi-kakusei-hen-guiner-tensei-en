@@ -8,7 +8,7 @@ id	box	speaker	en	jp
 056:053c	talk	瀬川 巴	Please be mindful of the emotional scars, too.[wait]	被害者の心の傷の方にも注意してあげて。[wait]
 056:0587	talk	相田 ひびき	Understood. You can leave the mental[n]care to me as well.[wait]	わかりました。[n]メンタルケアの方もまかせて下さい。[wait]
 056:05d8	talk	水樹 慎	Uh... that's not exactly how I got treated. I don't[n]remember anybody being that considerate of me...[wait]	あ…なんか俺の時とは待遇がちがうっスね。[n]俺、そんなに気を使ってもらった覚えが[n]ないんですけど…[wait]
-056:0663	talk	宮下 絵里	That's not true! Believe it or not, we're[n]being considerate of you. Very.[wait]	そんなことないわよ。[n]これでも、気を使っているのよ、けっこう。[wait]
+056:0663	talk	宮下 絵里	That's not true! Believe it or not, we are being[n]considerate of you. Quite a bit, actually.[wait]	そんなことないわよ。[n]これでも、気を使っているのよ、けっこう。[wait]
 056:06c4	talk	矢代 要	Mm-hm.[wait]	そうそう。[wait]
 056:06e1	talk	矢代 要	[clear]But to think Shin-kun sees us that way...[wait]	[clear]でも慎君にそんな風に思われていたなんて…[wait]
 056:072b	talk	水樹 慎	Ah, no, I didn't mean it like that...[wait]	あ、いや、そんなつもりじゃ…[wait]
@@ -27,11 +27,11 @@ id	box	speaker	en	jp
 056:0c57	talk	水樹 慎	Captain Segawa, who was that woman who[n]turned up at the end of the last battle?[n]The one with that shrill laugh.[wait]	瀬川隊長、この前の戦闘で最後に出た[n]あの高笑いを上げる女って、何者なんでしょうか？[wait]
 056:0cc9	talk	瀬川 巴	Hmm, that's a tough question. She seems to[n]be one of the enemy's leaders, but...[wait]	うーん、むずかしい質問ね。[n]どうやら、敵の幹部のようなんだけれども…[wait]
 056:0d14	talk	瀬川 巴	[clear]As things stand, we don't know much about[n]how the Rigolz are organized or what they[n]want, so I can't even guess.[wait]	[clear]リゴルズの組織やその目的がはっきりしていない[n]現状では、推測もできないわ。[wait]
-056:0d7f	talk	水樹 慎	It was the same with that Masamitsu guy we[n]beat before, now that I think of it...[n]I feel like I've seen them somewhere.[wait]	そういえば、以前に倒したマサミツって奴も[n]そうだったんですけど…[n]俺、なんとなく見覚えがあるんですよ。[wait]
+056:0d7f	talk	水樹 慎	Come to think of it, I got the same feeling from[n]that Masamitsu guy we beat before...[n]Like I've seen them somewhere.[wait]	そういえば、以前に倒したマサミツって奴も[n]そうだったんですけど…[n]俺、なんとなく見覚えがあるんですよ。[wait]
 056:0e04	talk	瀬川 巴	You mean deja vu?[wait]	デジャヴュではないの？[wait]
 056:0e3a	talk	水樹 慎	No, it's a lot clearer than that.[n]And when I see them, it's like this anger comes[n]welling up from deep inside me.[wait]	いいえ、もっとはっきりした感じです。[n]それに、奴らの姿を見ると胸の奥から怒りが[n]こみ上げてくるような気がするんです。[wait]
 056:0eb4	talk	水樹 慎	[clear]They seem to have a thing about me, too...[wait]	[clear]敵の方でも、俺を意識しているみたいに[n]思えるんですけど…[wait]
-056:0f0e	talk	瀬川 巴	So the enemy knows who you are. No, it's more than[n]that. They hate you... and they're afraid of you.[wait]	そう、敵の方ではあなたを知っている。[n]いいえ、それだけではなく、憎み……[n]そして、恐れているわ。[wait]
+056:0f0e	talk	瀬川 巴	That's right. The enemy knows you.[n]And it's more than that. They hate you...[n]and they're afraid of you.[wait]	そう、敵の方ではあなたを知っている。[n]いいえ、それだけではなく、憎み……[n]そして、恐れているわ。[wait]
 056:0f8c	talk	水樹 慎	You think it's got to do with that "Guiner"[n]thing Hibiki-san told me about?[n]The form I transformed into?[wait]	ひびきさんの言ってた、俺が変身した姿、[n]例の「ガイナー」ってのと関係あるんでしょうか？[wait]
 056:1002	talk	瀬川 巴	Very likely. I'm looking into it on my own, so[n]please give me a little more time.[wait]	おそらく、そうでしょう。[n]私の方でも、独自に調査を進めているから[n]もう少し、時間をちょうだい。[wait]
 056:107e	talk	水樹 慎	Okay. I'm counting on you.[wait]	わかりました。よろしく頼みます。[wait]
@@ -64,7 +64,7 @@ id	box	speaker	en	jp
 056:1b41	talk	緑川 なつみ	When the Rigolz was about to absorb me, something[n]deep in my chest got so hot, like it was on fire.[n]And I think I heard a woman's voice...[wait]	リゴルズに取り込まれかけた時、なにか胸の奥が[n]燃えるように熱くなったの。そして、女の人の声を[n]聞いたような気がするんだけど…[wait]
 056:1bdb	talk	水樹 慎	Was it a beautiful girl in a kimono?[n]Was she calling out to you?[wait]	それって、着物を着たきれいな女の子で[n]何か呼びかけていなかったか？[wait]
 056:1c40	talk	緑川 なつみ	Now that you mention it, I think I heard a[n]voice saying "Zel" something...[wait]	そういえば、「ゼル…」なんとかって言う声を[n]聞いたような気がする…[wait]
-056:1ca9	talk	緑川 なつみ	Hey, wait just a minute! Shin, so what you really[n]want to know about is that "beautiful girl"![wait]	って、ちょっと待って！[n]じゃあ、慎はあの「きれいな女の子」のことが[n]知りたいってわけ！[wait]
+056:1ca9	talk	緑川 なつみ	Hey, wait just a minute! So what you really want[n]to know about is that "beautiful girl," Shin![wait]	って、ちょっと待って！[n]じゃあ、慎はあの「きれいな女の子」のことが[n]知りたいってわけ！[wait]
 056:1d1d	talk	水樹 慎	H-hold on, that's not what we're talking about here...[wait]	ちょ、ちょっと、今はそういうことを[n]言ってるんじゃ…[wait]
 056:1d6e	talk	緑川 なつみ	Oh, yes, it is! You've been drooling over women[n]ever since we got here, Shin...[wait]	いーえ、そうに決まってるわ！[n]だいたい、慎はここに来てから鼻の下[n]のばしてばっかりなんだから…[wait]
 056:1dea	talk	水樹 慎	(Uh-oh, this is getting ugly...[n]I'd better make a run for it.)[wait]	（いかん、まずい雰囲気だ…、さっさと退散しよう）[wait]
@@ -84,7 +84,7 @@ id	box	speaker	en	jp
 056:2243	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
 056:233c	talk	草加 雫	Awright, you made it![n]Then let's get right to the strength trainin'.[wait]	よぉし、来たな[n]じゃあ、さっそく筋力トレーニングを始めるぜ。[wait]
 056:237f	talk	草加 雫	[clear]...Oh, but first, you're not goin' anywhere dressed[n]like that. Go get changed, on the double.[wait]	[clear]…と、その前に、その格好じゃあ話にならないぞ。[n]さっさと着替えて来いよ。[wait]
-056:23e8	talk	水樹 慎	Yes, ma'am...[wait]	はーい。[wait]
+056:23e8	talk	水樹 慎	Okay, okay...[wait]	はーい。[wait]
 056:2547	talk	草加 雫	Awright, looks like you're ready to go.[wait]	よぉし、準備ＯＫだな。[wait]
 056:257d	talk	水樹 慎	Yeah. But why are we swimming for[n]strength training? There are plenty of[n]other exercises we could do.[wait]	はい。[n]でも、筋力トレーニングに何で水泳なんですか？[n]他にも、運動はいくらでもあるのに。[wait]
 056:25f4	talk	草加 雫	Don't be dumb. Swimmin' works your whole body,[n]and it uses a ton of muscle. Plus ya don't have[n]to worry about hurtin' your bones or joints.[wait]	ばっかだなぁ。[n]水泳は全身運動で、とても筋肉を使うんだ。[n]それに、骨や関節を傷めるようなこともないしな。[wait]
@@ -122,7 +122,7 @@ id	box	speaker	en	jp
 056:3666	talk	水樹 慎	*Sigh*...[wait]	ハァ。[wait]
 056:36e5	talk	水樹 慎	Swap the Shells' weapons?[n]  	シェルの武装を交換する？[n]　
 056:3707	choice	水樹 慎	Swap[n]Don't swap	交換する[n]交換しない
-056:372d	talk	水樹 慎	[clear]Which machine's weapons do you want to swap?	[clear]どの機体の武装を交換する？
+056:372d	talk	水樹 慎	[clear]Which machine's weapons[n]do you want to swap?	[clear]どの機体の武装を交換する？
 056:375c	unit_choice		Kinglead[n]Tsugumi[n]Baisch[n]Vascus[n]Suiran[n]Cygnus[n]Galvan	キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン
 056:3868	caption		Shell Hangar	シェル格納庫
 056:38e5	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]

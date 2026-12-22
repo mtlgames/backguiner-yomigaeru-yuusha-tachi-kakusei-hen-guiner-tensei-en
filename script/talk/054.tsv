@@ -37,7 +37,7 @@ id	box	speaker	en	jp
 054:0fdf	talk	草加 雫	[clear]We're out there riskin' our necks beatin' up Rigolz![n]What the heck are those guys upstairs thinkin'?[wait]	[clear]こっちは命をはってリゴルズどもを[n]やっつけてんのに、上の連中は何を考えているんだ。[wait]
 054:1055	talk	宮下 絵里	I don't think it's just that they're cheap.[wait]	それは、ケチなだけじゃないとおもうなぁ。[wait]
 054:109e	talk	矢代 要	Mm-hm. It's because a certain someone[n]keeps breaking the equipment.[wait]	そうそう、誰かさんがよく備品を壊すからでしょ。[wait]
-054:10ef	talk	宮下 絵里	Speaking of which, who was it that broke the[n]elevator control panel in the central building and left[n]the staff packed in there like sardines for three[wait][clear]hours?[wait]	そういえば、本部中央ビルのエレベーターの[n]操作パネルを壊して職員を３時間もカンヅメに[n]したのは誰でしたっけ？[wait]
+054:10ef	talk	宮下 絵里	Speaking of which, who was it that broke the[n]elevator control panel in the central building and[n]trapped the staff in there for three hours?[wait]	そういえば、本部中央ビルのエレベーターの[n]操作パネルを壊して職員を３時間もカンヅメに[n]したのは誰でしたっけ？[wait]
 054:117a	talk	草加 雫	Urk... O-okay, next up, the Security Room![wait]	う……[n]さ、さあ、次は警備室だ。[wait]
 054:11e0	caption	草加 雫	1F	１Ｆ
 054:120d	talk	宮下 絵里	Ooh, she ran away.[wait]	あ～、逃げた。[wait]
@@ -80,7 +80,7 @@ id	box	speaker	en	jp
 054:1df0	caption	草加 雫	B3F	Ｂ３Ｆ
 054:1e2c	caption	草加 雫	Shell Hangar	シェル格納庫
 054:1e58	talk	草加 雫	This is the Shell Hangar. There's nothin' but[n]Librals out right now, but our own machines[n]are in here too, behind the shutters.[wait]	ここは、シェル格納庫。[n]今はリブラルしか出てないけれどシャッターの[n]奥には、俺達の機体も格納してある。[wait]
-054:1eeb	talk	草加 雫	And so are the ones you two are gonna ride.[wait]	そして、二人が乗ることになる機体も[n]格納されているぜ。[wait]
+054:1eeb	talk	草加 雫	And so are the ones you two are gonna pilot.[wait]	そして、二人が乗ることになる機体も[n]格納されているぜ。[wait]
 054:1f5e	talk	草加 雫	This is Shin's own machine, the Kinglead.[n]They say it's built with hand-to-hand fighting[n]in mind. Its Laser Knife packs a punch.[wait]	これは慎専用機「キングリード」だ。[n]格闘戦能力を重視した機体なんだそうだ。[n]レーザーナイフが強力だな。[wait]
 054:2000	talk	草加 雫	[clear]And this is Natsumi's own machine, the Tsugumi.[n]This one's more of an all-rounder.[n]The missiles on its arms are pretty mean.[wait]	[clear]そして、これはなつみ専用機「ツグミ」だ。[n]こちらは比較的バランスのとれた機体だ。[n]腕に装備されたミサイルが強力だな。[wait]
 054:209f	talk	草加 雫	They'll swap out the weapons here any[n]way the pilot wants.[wait]	ここでは、パイロットの要望に応じて[n]機体の武装を交換してくれるんだ。[wait]

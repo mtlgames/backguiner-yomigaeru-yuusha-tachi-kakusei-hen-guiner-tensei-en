@@ -119,8 +119,8 @@ sta1:025	pilot		Geben Tiger	ゲーベンタイガー
 sta1:026	pilot		Suda	須田
 sta1:027	pilot		Kanda	神田
 sta1:028	pilot		Elder	長老
-sta1:029	pilot		Police Officer	特警隊員
-sta1:030	pilot		Ground Soldier	陸自隊員
+sta1:029	pilot		Special Police	特警隊員
+sta1:030	pilot		Ground Force	陸自隊員
 sta1:031	pilot		Air Force Soldier	空自隊員
 sta1:032	pilot		Division Commander	師団長
 sta1:033	pilot		Shin Mizuki	水樹 慎
@@ -170,7 +170,7 @@ sta2:039	weapon		20mm Autocannon	20ﾐﾘ機関砲
 sta2:040	weapon		Psychowave	ｻｲｺｳｪｰﾌﾞ
 sta2:041	weapon		Set Hopper	ｾｯﾄﾎｯﾊﾟｰ
 sta2:042	weapon		Heinkel 12	ﾊｲﾝｹﾙ12
-sta2:043	weapon		G. Blasty	G･ﾌﾞﾗｽﾃｨｰ
+sta2:043	weapon		G-Blasty	G･ﾌﾞﾗｽﾃｨｰ
 sta2:044	weapon		Cypress 7	ｻｲﾌﾟﾚｽ7
 sta2:045	weapon		Maverick Rifle	ﾏｰﾍﾞﾘｯｸﾗｲﾌﾙ
 sta2:046	weapon		Blood Eagle	ﾌﾞﾗｯﾄﾞｲｰｸﾞﾙ
@@ -179,7 +179,7 @@ sta2:049	weapon		Darsh Cannon	ﾀﾞﾙｼｭｶﾉﾝ
 sta2:050	weapon		Legion 21	ﾚｷﾞｵﾝ21
 sta2:051	weapon		Red Eye	ﾚｯﾄﾞｱｲ
 sta2:052	weapon		Dragoon	ﾄﾞﾗｸﾞｰﾝ
-sta2:054	weapon		Thermit Burner	ﾃﾙﾐｯﾄﾊﾞｰﾅｰ
+sta2:054	weapon		Thermite Burner	ﾃﾙﾐｯﾄﾊﾞｰﾅｰ
 sta2:055	weapon		Jack Thruster	ｼﾞｬｯｸﾄﾗｽﾀｰ
 sta2:056	weapon		Micro Missile	ﾏｲｸﾛﾐｻｲﾙ
 sta2:057	weapon		Arm Missiles	ｱｰﾑﾐｻｲﾙﾗﾝﾁｬｰ

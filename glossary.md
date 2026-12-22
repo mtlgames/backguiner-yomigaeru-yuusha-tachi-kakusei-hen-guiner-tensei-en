@@ -97,6 +97,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 空自 | Air Self-Defense Force / Air Force | | | |
 | 海上自衛隊 | Maritime Self-Defense Force | | | |
 | 陸自隊員 | Ground Force Soldier | | speaker | |
+| 陸自さん | the Ground Force people | | Nanami, in a movie; no -san on an organization | |
 | 空自隊員 | Air Force Soldier | | | |
 | 岩田駐屯地 | Iwata Garrison | | | |
 | 木更津 | Kisarazu | | | |

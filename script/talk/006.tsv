@@ -20,14 +20,14 @@ id	box	speaker	en	jp
 006:10ad	talk	矢代 要	Captain, it looks like the Self-Defense Force[n]folks are having some kind of trouble.[wait]	隊長。[n]自衛隊のみなさん、なんかトラブっちゃっている[n]みたいですよ。[wait]
 006:1118	talk	瀬川 巴	So it seems.[n]I just hope we don't end up paying for it...[wait]	そのようね。[n]こっちにツケが回ってこなければいいけど…[wait]
 006:11aa	talk	グローベックス	Now, then! Let us put the power of my[n]modified, artificial Rigolz to the test.[wait]	どれ、今度はワシの改造した人造リゴルズの力を[n]試させてもらうぞ。[wait]
-006:12a2	talk	グローベックス	Even among the Rigolz, a poor vessel is bound[n]to produce weaklings. But this enhancement[n]experiment of mine makes even them anew.[wait]	リゴルズとて、その器に応じて未熟者どもが[n]出てくるのは避けられん。しかし、そやつらとて[n]この強化実験により、うまれかわる。[wait]
+006:12a2	talk	グローベックス	Even among the Rigolz, a poor vessel is bound[n]to produce weaklings. But with my enhancement[n]experiment, even they are born anew.[wait]	リゴルズとて、その器に応じて未熟者どもが[n]出てくるのは避けられん。しかし、そやつらとて[n]この強化実験により、うまれかわる。[wait]
 006:13ae	talk	グローベックス	[clear]And yet people refused to accept this[n]magnificent technology... when it might even[n]let mankind evolve into a new species...[wait]	[clear]しかし、このすばらしい技術を人は認めよう[n]とはしなかった……これで、人は新たな種として[n]進化することも可能であるかもしれぬのに…[wait]
 006:1441	talk	グローベックス	[clear]Enough! I have given up on mankind.[n]Cowardly, small-minded fools who fear[n]change have no tomorrow.[wait][clear]The Rigolz stand at the pinnacle of[n]life, beyond humanity![wait]	[clear]もうよい、ワシは人を見放したのだ。[n]変革を恐れる臆病な俗物どもに明日はない。[n]リゴルズこそ人類を超えた生物の頂点に立つのだ！[wait]
 006:1510	talk	ヤタ	I was concerned when I heard Juri-sama had taken in[n]a human... but you do good work. Grobex, was it?[wait]	ジュリ様が、人間を仲間に引き入れたと聞き[n]心配していましたが…やるではありませんか。[n]グローベックスとやら。[wait]
 006:15aa	talk	グローベックス	Ah, Yata-dono. This is nothing but a little[n]entertainment. Once I get my hands on that[n]certain something... keh heh heh heh.[wait]	これは、ヤタ殿。[n]この程度、余興にすぎませんよ。[n]例の物が手に入れば…クックックック。[wait]
 006:1624	talk	ヤタ	Oh? That sounds intriguing. Very well.[n]You may use my own troops, too.[wait]	ほう、面白そうですね。[n]いいでしょう。私の手勢もお使いなさい。[wait]
 006:16f5	talk	グローベックス	My, my! I am much obliged. I shall have something nice[n]for you later on, Yata-dono. Do look forward to it.[wait]	これは、これは、感謝しますぞ。[n]後ほど、ヤタ殿にはよい物を提供致しましょう。[n]楽しみに、お待ちあれ。[wait]
-006:177d	talk	ヤタ	Heh. I expect I shall.[wait]	フッ、期待していますよ。[wait]
+006:177d	talk	ヤタ	Heh. I have high hopes for it.[wait]	フッ、期待していますよ。[wait]
 006:17d7	talk	グローベックス	Keh heh heh heh! Come now, fight harder![n]Make it a spectacle! That is how I get good[n]data. Eee-hee-hee-hee-hee![wait]	ククククク、そら、もっと派手に戦え！[n]それでこそ、よいデータも得られるのだ。[n]イーヒッヒッヒッヒッ！[wait]
 006:1883	talk	瀬川 巴	No! We're out of time.[n]They're going to blow up the base![wait]	しまった！時間切れだわ。[n]基地が爆破されてしまう！[wait]
 006:198f	talk	須田 警視	Come in, Segawa-kun! We have an emergency![wait]	応答してくれ、瀬川君！[n]非常事態だ！[wait]
@@ -39,8 +39,8 @@ id	box	speaker	en	jp
 006:1c28	talk	草加 雫	Aw, geez, here we go! Why can't they just[n]come out and say "please help us"?[wait]	かーっ、これだよ！[n]どうして、素直に助けてくれっていえないのかね。[wait]
 006:1c8c	talk	須田 警視	Be that as it may, we must strike the enemy.[n]And we must do it at once![wait]	いずれにせよ、我々は敵を叩かねばならない。[n]それも、早急にだ！[wait]
 006:1cf4	talk	宮下 絵里	What do you mean, Superintendent Suda?[wait]	どういうことですか、須田警視？[wait]
-006:1d35	talk	須田 警視	The Defense Agency's leadership has decided to[n]blow up the base immediately if the Ground Force[n]combat unit is wiped out, or if the enemy is not[wait][clear]eliminated within 25 minutes.[wait]	防衛庁上層部によって、陸自戦闘部隊が壊滅した場合[n]または２５分を経過しても敵を排除できない場合は[n]即刻、基地を爆破することが決定された。[wait]
-006:1de3	talk	水樹 慎	But we're here! And there are still wounded[n]people inside the base...[wait]	そんなぁ、ここには僕らがいるじゃないですか。[n]それに、基地内部にも負傷者が残っているし…[wait]
+006:1d35	talk	須田 警視	The Defense Agency has decided to blow up the[n]base at once if the Ground Force unit is wiped out,[n]or if the enemy is not eliminated within 25 minutes.[wait]	防衛庁上層部によって、陸自戦闘部隊が壊滅した場合[n]または２５分を経過しても敵を排除できない場合は[n]即刻、基地を爆破することが決定された。[wait]
+006:1de3	talk	水樹 慎	No way! We're still here! And there are[n]wounded people left inside the base...[wait]	そんなぁ、ここには僕らがいるじゃないですか。[n]それに、基地内部にも負傷者が残っているし…[wait]
 006:1e5d	talk	須田 警視	It is all "to protect classified information."[n]I did my best to argue, but they will not[n]change their decision.[wait]	すべては、「機密保持のため」。[n]私もねばってみたのだが、決定は変わらないそうだ。[wait]
 006:1ed9	talk	相田 ひびき	In other words, we have to fight the Rigolz while[n]protecting the Self-Defense Force's unit.[wait]	つまり、我々は自衛隊の部隊を守りながら[n]リゴルズと戦わなくてはならないということですね。[wait]
 006:1f5c	talk	緑川 なつみ	Hahh... It looks like it's going to be a hard day.[wait]	はあ～、ハードな一日になりそうですね。[wait]
@@ -54,4 +54,4 @@ id	box	speaker	en	jp
 006:2371	win6		Stage	[half]ステージ [wide]
 006:238b	win6		  Turn	[/wide]  ターン[wide]
 006:23b5	win3		Objective: Defend the Kisarazu Base of the[n]Maritime Self-Defense Force[n]Victory: All Rigolz destroyed[n]Defeat: All allies destroyed	作戦目的：海上自衛隊木更津基地の防衛[n]勝利条件：リゴルズの全滅[n]敗北条件：味方の全滅
-006:2416	win3		Objective: Defend the Kisarazu Base of the[n]Maritime Self-Defense Force[n]Victory: All Rigolz destroyed[n]Defeat: Ground Force Dabails lost, or 30 turns pass	作戦目的：海上自衛隊木更津基地の防衛[n]勝利条件：リゴルズの全滅[n]敗北条件：陸自ダバイル隊の全滅[n]　　　　　または３０ターンを経過した場合
+006:2416	win3		Objective: Defend the Kisarazu Base of the[n]Maritime Self-Defense Force[n]Victory: All Rigolz destroyed[n]Defeat: All Ground Force Dabails lost / 30 turns pass	作戦目的：海上自衛隊木更津基地の防衛[n]勝利条件：リゴルズの全滅[n]敗北条件：陸自ダバイル隊の全滅[n]　　　　　または３０ターンを経過した場合

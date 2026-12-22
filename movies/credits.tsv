@@ -1,0 +1,161 @@
+movie	row	style	en	jp
+MOV031	425	title	Back Guiner	バックガイナー
+MOV031	448	yellow	The Heroes Reborn	よみがえる勇者たち
+MOV031	481	white	Awakening Chapter: "Guiner Reincarnation"	覚醒編「ガイナー転生」
+MOV031	637	head	Cast	キャスト
+MOV031	708	pair	Shin Mizuki | Yuji Ueda	水樹 慎 | 上田 祐司
+MOV031	735	pair	Natsumi Midorikawa | Yuka Imai	緑川 なつみ | 今井 由香
+MOV031	809	pair	Suzune Aso | Akemi Okamura	麻生 鈴音 | 岡村 明美
+MOV031	882	pair	Tomoe Segawa | Masako Katsuki	瀬川 巴 | 勝生 真砂子
+MOV031	907	pair	Hibiki Aida | Misa Watanabe	相田 ひびき | 渡辺 美佐
+MOV031	933	pair	Eri Miyashita | Yuri Amano	宮下 絵里 | 天野 由梨
+MOV031	958	pair	Shizuku Kusaka | Michiko Neya	草加 雫 | 根谷 美智子
+MOV031	983	pair	Kaname Yashiro | Yumi Takada	矢代 要 | 高田 由美
+MOV031	1007	pair	Nanami Naeba | Manami Nakayama	苗場 菜々美 | 中山 真奈美
+MOV031	1033	pair	Ryuji Suda | Hidetoshi Nakamura	須田 隆二 | 中村 秀利
+MOV031	1103	pair	Kotaro | Michiko Neya	小太郎 | 根谷 美智子
+MOV031	1131	pair	Kotaro, demon form | Nobuo Tobita	妖魔小太郎 | 飛田 展男
+MOV031	1158	pair	Lucita | Yoko Soumi	ルシータ | 沢海 陽子
+MOV031	1183	pair	Masamitsu | Wataru Takagi	マサミツ | 高木 渉
+MOV031	1207	pair	Yata | Toshiyuki Morikawa	ヤタ | 森川 智之
+MOV031	1232	pair	Juri | Yuri Amano	ジュリ | 天野 由梨
+MOV031	1256	pair	Morimasa | Ryotaro Okiayu	モリマサ | 置鮎 龍太郎
+MOV031	1320	pair	Giju | Ryuzaburo Otomo	ギジュウ | 大友 龍三郎
+MOV031	1346	pair	Grobex | Tomomichi Nishimura	グローベックス | 西村 知道
+MOV031	1496	yellow	Game Staff	ゲームスタッフ
+MOV031	1588	head	System Design	システムデザイン
+MOV031	1613	head	Program	プログラム
+MOV031	1658	white	Kenichi Hirasawa	平澤 健一
+MOV031	1736	head	Graphics	グラフィック
+MOV031	1773	white	Masayoshi Onuki	小貫 昌賀
+MOV031	1808	white	Hirotsugu Nakagawa	中川 広嗣
+MOV031	1890	head	Map Graphics	マップグラフィック
+MOV031	1933	white	Naohiro Washio	鷲尾 直広
+MOV031	1964	white	Kenichi Maejima	前島 健一
+MOV031	1994	white	Arata Hirai	平井 新
+MOV031	2091	head	Scenario	シナリオ
+MOV031	2123	white	Takashi Noto	能戸 隆
+MOV031	2231	head	Battle Animation	戦闘アニメーション作画
+MOV031	2263	white	Kenichi Umemoto	梅本 賢一
+MOV031	2376	head	Manual	マニュアル作成
+MOV031	2406	white	Shunsuke Ogasawara	小笠原 俊介
+MOV031	2525	yellow	Event	イベント
+MOV031	2548	yellow	Animation Staff	アニメーションスタッフ
+MOV031	2648	head	Screenplay, Direction, Storyboards	脚本 演出 絵コンテ
+MOV031	2690	white	Takashi Noto	能戸 隆
+MOV031	2767	head	Character Animation Director	キャラクター作監
+MOV031	2804	white	Nao Tajima	田島 直
+MOV031	2884	head	Mechanical Animation Director	メカニック作監
+MOV031	2915	white	Ken Otsuka	大塚 健
+MOV031	2940	small	(Studio Hercules)	（スタジオへらくれす）
+MOV031	3045	head	Backgrounds	背景
+MOV031	3077	white	Takumi Jizomoto	地蔵本 拓嗣
+MOV031	3101	small	(Jizo Studio)	（地蔵スタジオ）
+MOV031	3142	white	Yoshito Watanabe	渡辺 佳人
+MOV031	3171	white	Keita Suzuki	鈴木 慶太
+MOV031	3282	head	Key Animation	原画
+MOV031	3333	white	Kenichi Umemoto	梅本 賢一
+MOV031	3361	white	Noriko Takahashi	高橋 典子
+MOV031	3390	white	Manabu Fukazawa	深澤 学
+MOV031	3420	white	Michinori Chiba	千葉 道徳
+MOV031	3448	white	Noboru Jitsuhara	実原 登
+MOV031	3478	white	Hideaki Sakaguchi	阪口 英昭
+MOV031	3505	white	Kazunori Ota	大田 和範
+MOV031	3535	white	Hideki Hashimoto	橋本 英樹
+MOV031	3631	head	In-Between Animation	動画
+MOV031	3675	white	Takao Kishida	岸田 隆夫
+MOV031	3706	white	Noriko Takahashi	高橋 典子
+MOV031	3772	white	Anime Spot	アニメ・スポット
+MOV031	3809	white	Fumiko Tateyama	館山 富美子
+MOV031	3838	white	Tomoko Isobe	磯部 智子
+MOV031	3867	white	Hirokazu Nakazawa	中沢 宏和
+MOV031	3895	white	Hirokazu Hanai	花井 宏和
+MOV031	3922	white	Asuka Yamanaka	山中 明日香
+MOV031	4025	white	XEBEC	XEBEC
+MOV031	4078	white	Akiko Asago	朝来 昭子
+MOV031	4105	white	Shingo Adachi	足立 慎吾
+MOV031	4134	white	Osamu Iwata	岩田 修
+MOV031	4160	white	Atsushi Otsuki	大槻 敦史
+MOV031	4186	white	Yoko Ito	伊藤 陽子
+MOV031	4212	white	Ryuji Fujita	藤田 竜司
+MOV031	4238	white	Kaori Takahashi	高橋 香織
+MOV031	4265	white	Tadashi Ishimaru	石丸 直
+MOV031	4292	white	Hiroshi Echigoya	越後谷 寛
+MOV031	4321	white	Nobuo Horii	堀井 信雄
+MOV031	4349	white	Junji Goto	後藤 潤二
+MOV031	4376	white	Yun-geun Jang	張 允根
+MOV031	4492	white	Trans Arts	トランス アーツ
+MOV031	4528	white	Light Box	ライト BOX
+MOV031	4560	white	Daizo Pro	ダイゾープロ
+MOV031	4592	white	Angle	アングル
+MOV031	4623	white	AIC	AIC
+MOV031	4655	white	K-Production	K・PRODUCTION
+MOV031	4687	white	V-ni Animation	V-ni Animation
+MOV032	201	head	In-Between Check	動画チェック
+MOV032	235	white	Takao Kishida	岸田 隆夫
+MOV032	282	white	Ayumi Tsukamoto	塚本 あゆみ
+MOV032	305	small	(XEBEC)	（ジーベック）
+MOV032	340	white	Taeko Hori	堀 たえ子
+MOV032	363	small	(XEBEC)	（ジーベック）
+MOV032	479	head	Color Design	色指定
+MOV032	515	white	Yuichi Masuda	増田 雄一
+MOV032	625	head	Background and Animation Scans	背景・動画スキャン
+MOV032	655	white	Harutsugu Ishiguro	石黒 晴嗣
+MOV032	681	white	Takao Kishida	岸田 隆夫
+MOV032	780	head	Coloring	彩色
+MOV032	823	white	Harutsugu Ishiguro	石黒 晴嗣
+MOV032	851	white	Takao Kishida	岸田 隆夫
+MOV032	878	white	Noriko Takahashi	高橋 典子
+MOV032	907	white	Shunsuke Ogasawara	小笠原 俊介
+MOV032	932	white	Arata Hirai	平井 新
+MOV032	957	white	Yuichi Masuda	増田 雄一
+MOV032	1050	head	Special Effects	特殊効果
+MOV032	1091	white	Harutsugu Ishiguro	石黒 晴嗣
+MOV032	1123	white	Yuichi Masuda	増田 雄一
+MOV032	1243	head	Photography and Editing	撮影・編集
+MOV032	1290	white	Takashi Noto	能戸 隆
+MOV032	1322	white	Yuichi Masuda	増田 雄一
+MOV032	1446	head	Sound Effects	効果
+MOV032	1485	white	Yasuyuki Konno	今野 康之
+MOV032	1509	small	(Swara Production)	（スワラ・プロダクション）
+MOV032	1635	head	Theme Songs	主題歌
+MOV032	1687	white	Opening Theme	オープニングテーマ
+MOV032	1714	white	"CELEBRATION"	「CELEBRATION」
+MOV032	1762	pair	Lyrics | Tatsuya Ogawa	作詞 | 小川 達也
+MOV032	1791	pair	Music, Arrangement | Takashi Furukawa	作曲・編曲 | 古川 崇
+MOV032	1822	pair	Vocals | Yuka Imai	歌 | 今井 由香
+MOV032	1893	white	Ending Theme	エンディングテーマ
+MOV032	1922	white	"Can't Turn Away"	「Can't Turn Away」
+MOV032	1972	pair	Lyrics, Music | Kenichi Nohira	作詞・作曲 | 野平 賢一
+MOV032	2002	pair	Arrangement | Takehiro Kawabe	編曲 | 河辺 健宏
+MOV032	2031	pair	Vocals | Erina Nakajima	歌 | 中島 えりな
+MOV032	2133	head	Sound Editor	サウンドエディター
+MOV032	2168	white	Kenichi Nohira	野平 賢一
+MOV032	2235	head	Main Composer	メインコンポーザー
+MOV032	2267	white	Takashi Furukawa	古川 崇
+MOV032	2325	head	Movie BGM Composers	ムービーBGMコンポーザー
+MOV032	2357	white	Kenichi Nohira	野平 賢一
+MOV032	2385	white	Takashi Furukawa	古川 崇
+MOV032	2464	head	Recording	レコーディング
+MOV032	2487	head	&	&
+MOV032	2511	head	Mixing Engineer	ミキシングエンジニア
+MOV032	2548	white	Koichiro Matsumoto	松本 幸一郎
+MOV032	2624	head	Music Producers	ミュージックプロデューサー
+MOV032	2667	white	Yoshihiro Ohno	大野 善寛
+MOV032	2695	small	(SCITRON AND ART)	(SCITRON AND ART)
+MOV032	2733	white	Hiroshi Fukuda	福田 浩
+MOV032	2761	small	(HORMONE)	(HORMONE)
+MOV032	2832	small	GREEN BIRD STUDIO 1997	GREEN BIRD STUDIO 1997
+MOV032	2989	head	Voice Recording Scripts	アフレコ台本
+MOV032	3024	white	Platanus	プラタナス
+MOV032	3152	head	Production	制作
+MOV032	3190	white	Takao Kishida	岸田 隆夫
+MOV032	3219	white	Masaki Kimura	木村 正樹
+MOV032	3243	small	(XEBEC)	（ジーベック）
+MOV032	3337	head	Production Cooperation	制作協力
+MOV032	3378	white	Ving Kid's	ビングキッズ
+MOV032	3404	white	XEBEC	ジーベック
+MOV032	3595	head	Producer	プロデューサー
+MOV032	3642	white	Takashi Noto	能戸 隆
+MOV032	3862	yellow	Produced by	製作
+MOV032	3905	white	Ving	ビング

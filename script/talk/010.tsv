@@ -1,4 +1,4 @@
 id	box	speaker	en	jp
 010:0272	win6		Stage	[half]ステージ [wide]
 010:028c	win6		  Turn	[/wide]  ターン[wide]
-010:02ac	win3		Objective: Wipe out the Rigolz, the demons![n]Victory: All monsters destroyed[n]Defeat: The Libral piloted by Shin Mizuki is destroyed	作戦目的：妖魔「リゴルズ」を撃滅せよ！[n]勝利条件：怪物の全滅[n]敗北条件：「水樹 慎」搭乗のリブラルの撃破
+010:02ac	win3		Objective: Wipe out the demon Rigolz![n]Victory: All monsters destroyed[n]Defeat: The Libral piloted by Shin Mizuki is destroyed	作戦目的：妖魔「リゴルズ」を撃滅せよ！[n]勝利条件：怪物の全滅[n]敗北条件：「水樹 慎」搭乗のリブラルの撃破

@@ -7,7 +7,7 @@ id	box	speaker	en	jp
 059:04e5	talk	苗場 菜々美	You only seem to recognize them while you're[n]transformed. You even knew he was one of[n]the enemy's leaders, a Death Dragon...[wait]	変身している時だけ、相手がわかるみたいね。[n]敵の幹部「死鬼龍」の一人だって知ってたし…[wait]
 059:055b	talk	瀬川 巴	Well, never mind. We'll set that aside for now...[n]Kaname, Shizuku, would you come with me?[n]There's something important we need to discuss.[wait]	ま、いいわ。その件はひとまず置くとして…[n]要に雫、二人ともちょっと来てくれる。[n]大事な話があるの。[wait]
 059:05dc	talk	矢代 要	Shizuku and me?[wait]	アタシと雫ですか？[wait]
-059:060f	talk	草加 雫	Whaaat!? I didn't do anything! Oh... unless ya found[n]out about me and Eri sneakin' off the other day?[wait]	えぇっ！俺、なんにも悪いことしてないぜ。[n]あ…それとも、この間、絵里とエスケープしたのが[n]バレたとか？[wait]
+059:060f	talk	草加 雫	Whaaat!? I ain't done nothin' wrong![n]Oh... unless ya found out about me and Eri[n]sneakin' off the other day?[wait]	えぇっ！俺、なんにも悪いことしてないぜ。[n]あ…それとも、この間、絵里とエスケープしたのが[n]バレたとか？[wait]
 059:0696	talk	宮下 絵里	Ohh, Shizuku, you moron...[wait]	あぁっ、雫のバカ……[wait]
 059:06cb	talk	瀬川 巴	Hmm, so that's what you were up to. I'll be putting[n]you two through the wringer for that later.[wait]	ふーん、そんなことしてたの。[n]その件に関しては、後でじっくりしぼってあげる。[wait]
 059:0737	talk	瀬川 巴	But this time it's about work.[n]Come along and I'll give you the details.[wait]	でも、今回は仕事の話よ。[n]詳しい話をするから来てちょうだい。[wait]
@@ -43,7 +43,7 @@ id	box	speaker	en	jp
 059:136d	talk	宮下 絵里	Good question. The captain, Kaname-san and[n]Shizuku. What an odd combination.[wait]	そうねぇ、隊長、要さん、雫、奇妙な取り合わせよね。[wait]
 059:13b2	talk	宮下 絵里	[clear]Oh, that reminds me! Speaking of Captain Segawa,[n]have you heard the rumor about her?[wait]	[clear]あっ、そうだ。[n]瀬川隊長と言えば、こんな噂があるのを知ってる？[wait]
 059:1411	talk	水樹 慎	What rumor?[wait]	なんですか、いったい？[wait]
-059:144a	talk	宮下 絵里	Well, they say Captain Segawa was married once.[wait]	じつはね、瀬川隊長って結婚してたんだって。[wait]
+059:144a	talk	宮下 絵里	Well, they say Captain Segawa's actually married.[wait]	じつはね、瀬川隊長って結婚してたんだって。[wait]
 059:1494	talk	水樹 慎	Whaaat!? Seriously? But the captain lives[n]here with everybody else.[wait]	えぇっ！ホントですか？[n]だって、隊長はみんなと一緒に、ここに[n]住んでいるじゃないですか。[wait]
 059:150d	talk	宮下 絵里	I don't know the details, but...[n]apparently it's complicated.[wait]	さあ、詳しいことはわからないんだけど…[n]いろいろ複雑らしいのよ。[wait]
 059:156c	talk	水樹 慎	Huh? Sounds like one of those grown-up[n]things I'm better off not digging into.[wait]	はあ？[n]なんか、大人の話ってあんまり深く追求しない方が[n]いいみたいですね。[wait]
@@ -72,17 +72,17 @@ id	box	speaker	en	jp
 059:1da1	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
 059:1e26	talk	水樹 慎	Swap the Shells' weapons?[n]  	シェルの武装を交換する？[n]　
 059:1e48	choice	水樹 慎	Swap[n]Don't swap	交換する[n]交換しない
-059:1e6e	talk	水樹 慎	[clear]Which machine's weapons do you want to swap?	[clear]どの機体の武装を交換する？
+059:1e6e	talk	水樹 慎	[clear]Which machine's weapons[n]do you want to swap?	[clear]どの機体の武装を交換する？
 059:1e9d	unit_choice		Kinglead[n]Tsugumi[n]Baisch[n]Vascus[n]Suiran[n]Cygnus[n]Galvan[n]Mikagami	キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン[n]ミカガミ
 059:1fc7	caption		Shell Hangar	シェル格納庫
 059:2044	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
 059:20a6	win6		Ground Force, Iwata Garrison	陸上自衛隊 岩田駐屯地
 059:20ef	win6		Mobile Unit Patrol Car, Hidden Nearby	付近に隠された特機のパトカー
 059:2201	win6		Ground Force Research Facility, Security Room	陸上自衛隊 研究施設 警備室
-059:2247	talk	草加 雫	[pause]Man, [pause]oh, man. [pause]Kaname sure doesn't fool around...[wait]	[pause]まっ[pause]たく、[pause]強引なんだから要って…[wait]
+059:2247	talk	草加 雫	[pause]Man, [pause]oh, man. [pause]Kaname sure is pushy...[wait]	[pause]まっ[pause]たく、[pause]強引なんだから要って…[wait]
 059:22da	win6		Ground Force Research Facility, 1F	陸上自衛隊 研究施設 １Ｆ
 059:2416	win6		Research Facility, Computer Room	研究施設 コンピュータールーム
-059:2480	talk	瀬川 巴	[pause]Oh my God! [pause][pause][pause]I expected as much, [pause]but I never[n]thought they'd gone this far...[wait]	[pause]これは！！[n][pause][pause][pause]予想していたけど、[pause]ここまでやっているなんて…[wait]
+059:2480	talk	瀬川 巴	[pause]This is...!! [pause][pause][pause]I expected as much, [pause]but I never[n]thought they'd gone this far...[wait]	[pause]これは！！[n][pause][pause][pause]予想していたけど、[pause]ここまでやっているなんて…[wait]
 059:24ee	win6		Ground Force, Division Commander's Office	陸上自衛隊 師団長室
 059:254a	talk	師団長	[pause]Hm...? [pause][pause]Who is that?[n][pause]Who is accessing the top secret files...?[wait]	[pause]うん？…[pause][pause]誰だ？[pause][n]極秘ファイルにアクセスしているのは…[wait]
 059:25ce	talk	師団長	Code 28. [pause][pause]Someone is [pause]pulling data from the G-Con.[n][pause]Yes, that's right. [pause]Mm. [pause][pause]They broke through the[n]firewall. [pause]They may be inside the facility.[wait]	コード２８だ。[pause][pause]何者かが、[pause]Ｇコンから情報を引き出し[n]ている。[pause]ああ、そうだ。[pause]うむ。[pause][pause]防壁を破っての[n]アクセスだ。[pause]施設内に潜入している可能性がある。[wait]
@@ -99,7 +99,7 @@ id	box	speaker	en	jp
 059:2c04	talk	草加 雫	[pause][pause]Whoa. [pause]What's with this heavy-duty shutter?[wait]	[pause][pause]なに。[pause]この頑丈そうなシャッターは？[wait]
 059:2c57	talk	瀬川 巴	There's something in there they want to hide at[n]any cost. [pause][pause]Shizuku, [pause]go ahead and blow it open.[wait]	どうしても隠したいものがあるのよ。[pause][pause][n]雫、[pause]かまわないから爆破して。[wait]
 059:2cc7	talk	矢代 要	Oh! [pause]How dramatic, Captain![wait]	ＯＨ！[pause]派手ですね、隊長。[wait]
-059:2d0e	talk	草加 雫	[pause]Heh heh! [pause]That's why ya brought me along, isn't it!?[wait]	[pause]へへっ！[pause][n]このためにあたいをつれてきたんでしょうが！[wait]
+059:2d0e	talk	草加 雫	[pause]Heh heh! [pause]That's why ya brought me along, ain't it!?[wait]	[pause]へへっ！[pause][n]このためにあたいをつれてきたんでしょうが！[wait]
 059:2e1e	win6		Research Facility Basement, Special Vault	研究施設 地下 特別保管庫
 059:2e8e	talk	矢代 要	What is this place?[wait]	何ここ？[wait]
 059:2ec4	talk	草加 雫	If we can hear 'em through a ceramic[n]alloy wall, [pause]they've gotta be keepin' a[n]whole lotta animals in here.[wait]	セラミック合金の壁の向こうから聞こえるなんて、[pause][n]かなりの数の動物が保管されてるんだな。[wait]
@@ -114,13 +114,13 @@ id	box	speaker	en	jp
 059:3322	talk	瀬川 巴	Yes. [pause]The unit that supposedly fled the country[n][pause]is right here, and they aren't human anymore![wait]	そう、[pause]逃げたはずの部隊が[pause]人間の姿ではなくなって、[n]ここにいるのよ！！[wait]
 059:3395	talk	草加 雫	So they put out a phony story [pause]and hid 'em away[n]down here? [pause][pause]How do ya know all this, Captain?[wait]	デタラメな情報を流して、[pause]隠したってわけか。[n][pause][pause]隊長はなんで、そんな事知ってるんだ。[wait]
 059:3415	talk	瀬川 巴	Yashiro knows already. [pause][pause]The Research Office of the[n]Special Strategy Bureau, at the Defense Agency.[n][pause][pause][pause][pause]That's where I worked before the Special Police...[wait][clear][pause][pause]Military intelligence from all over the world[n]comes together there.[wait]	矢代は知っているわね。[pause][pause]防衛庁特殊戦略局調査室、[pause][pause][pause][pause][n]私が特警の前に働いていたところよ…。[pause][pause]世界中の[n]軍事関連の情報が集まるところだわ。[wait]
-059:34c9	talk	草加 雫	Huh. [pause][pause][pause]So you're one of those elite[n]bureaucrats, Captain.[wait]	へー、[pause][pause][pause]隊長ってエリート官僚なんだ。[wait]
+059:34c9	talk	草加 雫	Huh. [pause][pause][pause]So you're one of them elite[n]bureaucrats, Captain.[wait]	へー、[pause][pause][pause]隊長ってエリート官僚なんだ。[wait]
 059:351c	talk	矢代 要	Don't be silly. [pause]She was the first woman ever to[n]pass the top-grade civil service exam.[n]It was all over the news.[wait]	馬鹿ね、[pause]特上級試験の女性合格者１号って、話題に[n]なった人なんだから。[wait]
 059:358e	talk	瀬川 巴	[pause]That's ancient history. [pause][pause]Ancient... [pause][pause][pause][pause][pause]I've dragged you[n]two into this, haven't I? [pause][pause][pause]It's all recorded [pause]in this[n]data. If we get home safely, take a look at it.[wait]	[pause]昔の話よ、[pause][pause]昔の…。[pause][pause][pause][pause][pause]あなたたちを巻き込んじゃった[n]わね。[pause][pause][pause]無事帰れたら、[pause]このデータに全てが記録[n]されてるから、見てみるといいわ。[wait]
 059:3642	talk	瀬川 巴	Then you'll see how this whole string of[n]incidents fits together![wait]	この一連の事件がつながるわよ！[wait]
 059:3684	win6		Ground Force Research Facility, Basement	陸上自衛隊 研究施設 地下
-059:3712	win6		Old Japanese Army Air-Raid Shelter	旧日本軍の防空壕
-059:375e	talk	矢代 要	An old army air-raid shelter, huh?[wait]	旧日本軍の防空壕ね。[wait]
+059:3712	win6		Imperial Army Air-Raid Shelter	旧日本軍の防空壕
+059:375e	talk	矢代 要	An old Imperial Army air-raid shelter, huh?[wait]	旧日本軍の防空壕ね。[wait]
 059:37a0	talk	草加 雫	Brrrr, [pause]it's freezin'! [pause]So this is where it comes out...[wait]	うわーっ、[pause]さみー！[pause][n]こんなところに出るんだー[wait]
 059:37fb	talk	瀬川 巴	Come on, [pause]it should be straight ahead to[n]the outside. [pause]Hang in there![wait]	さ、[pause]まっすぐ行けば外に出られるはずだから、[pause][n]がんばって！[wait]
 059:386c	talk	要＆雫	[pause]Yes, ma'am![wait]	[pause]はい！[wait]
@@ -128,4 +128,4 @@ id	box	speaker	en	jp
 059:3932	talk	瀬川 巴	[pause]How does it look, [pause]Yashiro?[wait]	[pause]どう、[pause]矢代？[wait]
 059:396e	talk	矢代 要	[pause]I can't see anyone, [pause]but we're definitely surrounded.[wait]	[pause]見えませんが、[pause]やはり囲まれてますね。[wait]
 059:39c2	talk	瀬川 巴	I see. [pause][pause]Maybe it was reckless after all,[n][pause]coming to a place like this...[wait]	そう、[pause][pause]やっぱ無茶だったかな。[pause][n]こんなとこに来るなんて…[wait]
-059:3a31	talk	草加 雫	Doesn't look like it [pause]to me.[wait]	でも[pause]なさそうですよ。[wait]
+059:3a31	talk	草加 雫	I dunno, [pause]looks like we might be okay.[wait]	でも[pause]なさそうですよ。[wait]

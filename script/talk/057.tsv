@@ -4,8 +4,8 @@ id	box	speaker	en	jp
 057:03cc	talk	草加 雫	I still don't buy it, though, Captain.[n]One wrong step and they'd have blown us[n]sky-high along with the base.[wait]	でもさ、隊長。やっぱ、納得できないぜ。[n]一歩間違えば基地ごと吹っ飛ばされてたんだ。[wait]
 057:0440	talk	宮下 絵里	Exactly! Even their own people, all to keep[n]some secret? Unbelievable![wait]	そうです！[n]機密保持のためには味方までなんて、[n]信じられません！[wait]
 057:04a3	talk	相田 ひびき	Captain, I can't make sense of it either. What[n]exactly is this secret they were trying to protect?[wait]	隊長、どうも納得できないのですが、[n]彼らが守ろうとしていた機密とは、いったい[n]なんなんでしょう？[wait]
-057:0522	talk	矢代 要	Wasn't it the Armored Troopers that got stolen?[n]But they weren't even finished. They could've[n]just made some more, couldn't they?[wait]	やっぱりぃ、奪われた機甲兵だったのかなぁ？[n]でもぉ、未完成だったし、あんなのまた作れば[n]いいじゃない。[wait]
-057:05a6	talk	水樹 慎	Yeah, right? You've gotta put people's lives first.[wait]	そうですよね、やっぱ人命優先ですよね。[wait]
+057:0522	talk	矢代 要	Mmm, maybe it was those stolen Armored Troopers[n]after all? But they weren't even fiiinished.[n]Can't they just make some more?[wait]	やっぱりぃ、奪われた機甲兵だったのかなぁ？[n]でもぉ、未完成だったし、あんなのまた作れば[n]いいじゃない。[wait]
+057:05a6	talk	水樹 慎	Yeah, exactly. You've gotta put people's lives first.[wait]	そうですよね、やっぱ人命優先ですよね。[wait]
 057:05ed	talk	瀬川 巴	No, I have a feeling that what they want[n]to hide is something else.[wait]	いいえ、彼らが隠したがっている物は[n]別にあるような気がするわ。[wait]
 057:064e	talk	緑川 なつみ	Now that you mention it, once we'd beaten the[n]enemy they told us to hurry up and leave.[wait]	そういえば、敵を倒すとさっさと現場から[n]立ち去るように言われましたね。[wait]
 057:06b4	talk	瀬川 巴	In any case, I'll ask Superintendent Suda[n]about this matter myself.[wait]	とにかく、この件に関しては、私から須田警視の方に[n]聞いておきます。[wait]
@@ -30,7 +30,7 @@ id	box	speaker	en	jp
 057:1181	talk	瀬川 巴	I see. If you won't explain it to me, I'll investigate[n]through channels of my own.[wait]	わかりました。[n]御説明いただけないのであれば、私は独自の筋から[n]調査を致します。[wait]
 057:11f2	talk	須田 警視	W-wait, Segawa-kun! You are not thinking[n]of pulling strings at the Defense Agency,[n]where you used to work, are you?[wait]	ま、待ちたまえ、瀬川君！[n]まさか、かつて君の所属していた防衛庁の方に[n]手を回すつもりではなかろうね？[wait]
 057:1275	talk	瀬川 巴	If that's what it takes, then so be it.[n]Though it's hardly what I would have wanted...[wait]	この際、そういう方法もやむを得ないでしょう。[n]私としても、不本意ではありますが…[wait]
-057:1319	talk	水樹 慎	I don't think I should be hearing this. I'd better stop.[wait]	聞いたらまずい話のような気がする。[n]やめておこう。[wait]
+057:1319	talk	水樹 慎	I don't think I should be hearing this. Better not.[wait]	聞いたらまずい話のような気がする。[n]やめておこう。[wait]
 057:1386	talk	水樹 慎	Huh? Superintendent Suda and the captain are gone.[wait]	あれ、須田警視や隊長がいないな。[wait]
 057:13e4	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
 057:1499	talk	水樹 慎	There's nothing much to do in my room.[n]I'll look around headquarters some more.[wait]	特に部屋でやることもないし、[n]もう少し本部内を廻ってみよう。[wait]
@@ -62,7 +62,7 @@ id	box	speaker	en	jp
 057:1cd5	talk	緑川 なつみ	How am I supposed to rate them[n]without eating them?[wait]	食べずにどうやって判定するのよ？[wait]
 057:1d15	talk	水樹 慎	That's nothing to brag about. Oh, man. Don't come[n]crying to me when you have to go on another diet.[wait]	そんなもん、いばってどうすんだよ。[n]あ～あ、しらないぞ、俺は。[n]また、後でダイエットってさわぐことになっても。[wait]
 057:1da5	talk	緑川 なつみ	Hmph! Unlike you, Shin, I take my job seriously,[n]so I work up an appetite![wait]	フンだ！あたしは慎と違って真面目に[n]仕事をしてるから、おなかがすくんです！[wait]
-057:1e30	talk	水樹 慎	Shizuku-san's not around, is she?[wait]	雫さんは、いないんだよな。[wait]
+057:1e30	talk	水樹 慎	Oh, right. Shizuku-san's out.[wait]	雫さんは、いないんだよな。[wait]
 057:1e92	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
 057:1f04	talk	水樹 慎	Hey, the door's halfway open...[wait]	おや、ドアが半開きだ…[wait]
 057:1f3a	talk	水樹 慎	Ah! Captain...[wait]	あっ、隊長…[wait]
@@ -71,7 +71,7 @@ id	box	speaker	en	jp
 057:206f	talk	緑川 なつみ	What are you so flustered about, Shin?[wait]	なにをあわてているの、慎？[wait]
 057:20a9	talk	水樹 慎	N-no, I'm not... It's nothing.[wait]	い、いや、別に…なんでもないよ。[wait]
 057:20f2	talk	緑川 なつみ	??? You're acting weird, Shin.[wait]	？？？、へんな慎。[wait]
-057:219f	talk	水樹 慎	Eri-san's not around, is she?[wait]	絵里さんは、いないんだよな。[wait]
+057:219f	talk	水樹 慎	Oh, right. Eri-san's out.[wait]	絵里さんは、いないんだよな。[wait]
 057:221e	talk	相田 ひびき	Oh, Shin-kun. Do you need something?[n]  	あら、慎君、何か用？　
 057:223b	choice	相田 ひびき	Talk[n]Never mind	話しをする[n]やめておく
 057:2295	talk	水樹 慎	Huh? Nanami-san, what's with that outfit...?[wait]	あれ、菜々美さん、その格好…[wait]
@@ -89,14 +89,14 @@ id	box	speaker	en	jp
 057:2669	talk	水樹 慎	Uh...[wait]	えっ……[wait]
 057:2691	talk	水樹 慎	Oh, no, I'm not falling for that one.[n]You mean judo practice, right?[wait]	って、その手にはのりませんよ。[n]柔道の稽古なんでしょう？[wait]
 057:26e9	talk	矢代 要	Ding-dong! That's correct![n]So let's start practice, shall we?[wait]	ピンポ～ン、大正解。[n]じゃ、そういうことで稽古開始よ。[wait]
-057:280f	talk	矢代 要	What's the matter, Shin-kun? You're a boy,[n]aren't you? Come on, fight, fight![wait]	どうしたの、慎君。[n]男の子でしょ、ファイト、ファイト。[wait]
+057:280f	talk	矢代 要	What's the matter, Shin-kun?[n]You're a boy, aren't you? Come on, go, go, go![wait]	どうしたの、慎君。[n]男の子でしょ、ファイト、ファイト。[wait]
 057:2891	talk	水樹 慎	Damn it, I can do this too! Raaaah![wait]	くっそー、俺だってぇぇぇ！[wait]
 057:28f9	talk	矢代 要	Aaahn! You're too rough![wait]	アアン！乱暴すぎるぅ！[wait]
 057:292f	talk	水樹 慎	Huh!?[wait]	えっ！[wait]
 057:29d0	talk	矢代 要	Never let your guard down in a fight, hon.[n]You've still got a lot to learn, Shin-kun.[wait]	戦いに油断は禁物ネ。[n]慎君は、まだまだ修行不足のようね。[wait]
 057:2ac5	talk	水樹 慎	Swap the Shells' weapons?[n]  	シェルの武装を交換する？[n]　
 057:2ae7	choice	水樹 慎	Swap[n]Don't swap	交換する[n]交換しない
-057:2b0d	talk	水樹 慎	[clear]Which machine's weapons do you want to swap?	[clear]どの機体の武装を交換する？
+057:2b0d	talk	水樹 慎	[clear]Which machine's weapons[n]do you want to swap?	[clear]どの機体の武装を交換する？
 057:2b3c	unit_choice		Kinglead[n]Tsugumi[n]Baisch[n]Vascus[n]Suiran[n]Cygnus[n]Galvan	キングリード[n]ツグミ[n]バイッシュ[n]バスクス[n]スイラン[n]シグナス[n]ガルバン
 057:2c48	caption		Shell Hangar	シェル格納庫
 057:2cc5	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]

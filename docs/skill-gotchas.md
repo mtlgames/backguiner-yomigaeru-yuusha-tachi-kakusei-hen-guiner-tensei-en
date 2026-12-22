@@ -30,3 +30,8 @@ One line each: the skill file it belongs in, then the fact.
 - Python: `str.splitlines()` also splits on 1C-1E, which games use as text codes. Use `split("\n")` on logs and scripts.
 - `references/pipeline.md` §Width gate: `boxes.py` leaves `px` groups to the project's own lint, so an unfinished lint passes. Run it on the Japanese once: what doesn't fit is a wrong size in the table or a box that wraps.
 - `references/platform-ps1.md`: strings that a menu copies through `sprintf` into a stack buffer have a byte limit next to the pixel one. List every `sprintf` call with its buffer.
+- SKILL.md ground rules: Claude Code's Write tool drops blanks at line ends, so English that must end in a space ("Fixed: ") loses it; write such TSV rows with a script and compare trailing blanks with the Japanese.
+- SKILL.md ground rules: an empty heredoc (`python - <<'E'` / `E`) or `python - ARGS` hangs the shell until the timeout; always give Python `< /dev/null`.
+- references/translation.md: `batches.py` reads every `.tsv` in `script/` as script text; lists such as waivers need another extension (`script/glossary_ok.txt`).
+- references/translation.md, story pass: every `## ` heading of the synopsis becomes a chapter file, so "Who is who" and "Late reveals" must be `###`.
+- references/translation.md, voiced FMV: whisper on whole movies loses lines under music; cutting 15 s clips around each gap (`highpass=f=120,dynaudnorm`) and a second pass with VAD recovered most. An `--initial_prompt` of names is echoed back as text on short clips.

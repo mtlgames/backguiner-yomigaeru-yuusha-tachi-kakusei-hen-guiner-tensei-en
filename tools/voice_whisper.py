@@ -29,6 +29,7 @@ def main():
     ap.add_argument("--model", default="large-v3")
     ap.add_argument("--prompt", default=None)
     ap.add_argument("--fast", action="store_true", help="one try per window (music tracks take minutes otherwise)")
+    ap.add_argument("--vad", action="store_true", help="speech detection on: a second opinion on noisy scenes")
     ap.add_argument("--words", action="store_true", help="one row per word instead of per segment")
     a = ap.parse_args()
     paths = [Path(p) for w in a.wav for p in (sorted(glob.glob(w)) or [w])]
@@ -38,7 +39,7 @@ def main():
         # ffmpeg, not faster-whisper's own loader: that one breaks on current PyAV (metadata_errors).
         pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(p), "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                              capture_output=True, check=True).stdout
-        segs, _ = model.transcribe(np.frombuffer(pcm, np.float32),language="ja", beam_size=5, vad_filter=False, word_timestamps=True,
+        segs, _ = model.transcribe(np.frombuffer(pcm, np.float32), language="ja", beam_size=5, vad_filter=a.vad, word_timestamps=True,
                                    condition_on_previous_text=False, initial_prompt=a.prompt,
                                    temperature=0 if a.fast else [0, 0.2, 0.4, 0.6, 0.8, 1])
         n = 0

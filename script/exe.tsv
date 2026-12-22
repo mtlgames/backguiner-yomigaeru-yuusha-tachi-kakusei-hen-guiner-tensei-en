@@ -15,7 +15,7 @@ exe:010388	weapon_note		Lays mines	地雷の敷設を行う
 exe:01039C	chapter		Secret of the P-Weapons	Ｐ兵器の秘密
 exe:0103AC	chapter		Yata's Challenge	ヤタの挑戦
 exe:0103B8	chapter		Hidden Power	秘められた力
-exe:0103C8	chapter		Armored Troopers	陸自の機甲兵
+exe:0103C8	chapter		Ground Force Troopers	陸自の機甲兵
 exe:0103D8	chapter		Juri's Revival	ジュリ復活
 exe:0103E4	chapter		Mobile Unit, Move Out!	特機隊出動
 exe:0103F0	chapter		The Guiner Awakens	ガイナー覚醒
@@ -63,9 +63,9 @@ exe:010934	quote	グローベックス: heavy damage	Eee-hee-hee-hee-hee![n]Hyah
 exe:010960	quote	グローベックス: more damage	Without destruction there can[n]be no progress in scieeence!	破壊なくして[n]科学の進歩はなぁぁい！
 exe:010984	quote	グローベックス: light damage	My theory is flawless!	私の理論は完璧なのだ！
 exe:01099C	quote	ヤタ: special attack	You would do well not to[n]underestimate a Death[n]Dragon's power.	死鬼龍の力、甘く見ない方がいいでしょう
-exe:0109C4	quote	ヤタ: withdraws	Kh! It would be wise to[n]withdraw for now.	クッ！ここはひとまず[n]引きさがるべきですね
+exe:0109C4	quote	ヤタ: withdraws	Tch! It would be wise to[n]withdraw for now.	クッ！ここはひとまず[n]引きさがるべきですね
 exe:0109F0	quote	ヤタ: can't move	And what will stopping me[n]from moving accomplish?	動きを止めたところで[n]どうなるものですか
-exe:010A18	quote	ヤタ: heavy damage	Kh! Have I made a mistake?	クッ！私はミスを犯したのか？
+exe:010A18	quote	ヤタ: heavy damage	Tch! Have I made a mistake?	クッ！私はミスを犯したのか？
 exe:010A38	quote	ヤタ: more damage	Tch. How unlike me...	チッ、この私としたことが…
 exe:010A54	quote	ヤタ: light damage	Heh heh. How adorable.	フフ、かわいいものですね
 exe:010A70	quote	マサミツ: special attack	Witness the power granted[n]to us Death Dragons!	我ら死鬼龍に授かりし力、見せてくれる！
@@ -96,7 +96,7 @@ exe:010D5C	quote	湊 響子: special attack	Let's go, Baisch![n]This will finish
 exe:010D84	quote	湊 響子: withdraws	I'm sorry, everyone. I'll have[n]to fall back to the rear.	ごめんなさい、みんな[n]後方に下がらせてもらうわ
 exe:010DB4	quote	湊 響子: can't move	Move, Baisch! Your true[n]master is waiting for you!	動けバイッシュ！お前の[n]本当の主が待っているのよ！
 exe:010DE8	quote	湊 響子: heavy damage	I can't afford to lose!	私は負けるわけにはいかない！
-exe:010E08	quote	湊 響子: more damage	Kh! I won't back down over[n]something like this!	クッ！この程度で[n]下がることはできない！
+exe:010E08	quote	湊 響子: more damage	Ngh! I won't back down over[n]something like this!	クッ！この程度で[n]下がることはできない！
 exe:010E30	quote	湊 響子: light damage	Good, I can keep going!	よし、まだまだいける
 exe:010E48	quote	鈴木 舞子: special attack	Okaaay, all you Rigolz![n]Please hold still right there!	よぉっし、リゴルズの皆さん！そこ動かないで下さいね
 exe:010E7C	quote	鈴木 舞子: withdraws	Waaah, I'm sorry, I'm[n]sorry, I'm sorry!	えーん、ごめんなさい[n]ごめんなさい、ごめんなさい
@@ -121,10 +121,10 @@ exe:0110D4	quote	草加 雫: withdraws	Ah ha ha, sorry, guys.[n]It's all yours n
 exe:0110F8	quote	草加 雫: can't move	Graaah, you rust bucket![n]I'm gonna sock ya one!	えーいっ、このオンボロッ！[n]ぶんなぐってやるぅ～
 exe:011128	quote	草加 雫: heavy damage	Yikes! Gimme a break, will ya!	ひぇ～、かんべんしてくれよぉ
 exe:011148	quote	草加 雫: more damage	Ow, ow... This is baaad.	イテテ、やっばいなぁ～
-exe:011160	quote	草加 雫: light damage	Heh heh! Didn't feel a thing!	へへっ！効いてないぜ！
+exe:011160	quote	草加 雫: light damage	Heh heh! That all ya got?	へへっ！効いてないぜ！
 exe:011178	quote	矢代 要: special attack	Hee hee, I'll take you to[n]heaven in no time.	ふふっすぐにいかせてあげるからね
 exe:01119C	quote	矢代 要: withdraws	Sorry! I can't move anymore.	ソーリー、もううごけないわ
-exe:0111B8	quote	矢代 要: can't move	It's too early to go down![n]I know you've got more in you!	ダウンするには早いデス[n]まだやれるハズネ！
+exe:0111B8	quote	矢代 要: can't move	Too early to go down, hon![n]I know you've got more in you!	ダウンするには早いデス[n]まだやれるハズネ！
 exe:0111E4	quote	矢代 要: heavy damage	Please... I really can't[n]take any more...	お願い[n]もうホントにダメなの…
 exe:011204	quote	矢代 要: more damage	Aahn! Not there![n]I told you, not there!	あぁん！[n]そこはだめだったらぁ
 exe:011224	quote	矢代 要: light damage	Oh, dear. Is that all you've got?	ダメねぇ、その程度なの
@@ -142,9 +142,9 @@ exe:01135C	quote	瀬川 巴: more damage	Ugh... I'm all right. I can do this!	�
 exe:011378	quote	瀬川 巴: light damage	This much is nothing to[n]worry about.	この程度なら[n]どうって事はないわ
 exe:011398	quote	麻生 朱鷺丸, transformed: special attack	Heh. O cold blade, cut[n]down my enemy!	フッ、冷たき刃よ我が敵を斬り裂け！
 exe:0113BC	quote	麻生 朱鷺丸, transformed: withdraws	Curse it! Is this as far as I go...?	おのれ！ここまでか…
-exe:0113D4	quote	麻生 朱鷺丸, transformed: can't move	Kh! Obey me, body of mine!	クッ！[n]身体よ、いうことをきいてくれっ！
+exe:0113D4	quote	麻生 朱鷺丸, transformed: can't move	Ngh! Obey me, body of mine!	クッ！[n]身体よ、いうことをきいてくれっ！
 exe:0113FC	quote	麻生 朱鷺丸, transformed: heavy damage	Guh! I cannot allow myself to fall!	グッ！[n]私は倒れるわけにはいかない
-exe:011420	quote	麻生 朱鷺丸, transformed: more damage	Kh! You're good!	クッ！やるなっ！
+exe:011420	quote	麻生 朱鷺丸, transformed: more damage	Ngh! You fight well!	クッ！やるなっ！
 exe:011434	quote	麻生 朱鷺丸, transformed: light damage	Hmph! That did nothing!	フン！効いてないっ！
 exe:01144C	quote	麻生 鈴音, transformed: special attack	Great power that sleeps in the[n]earth... lend me your strength!	大地に眠る大いなる力……その力を私に！
 exe:011474	quote	麻生 鈴音, transformed: withdraws	Shin-sama, your Suzune was[n]of no help to you.	慎様、鈴音は[n]お役に立てませんでした
@@ -155,12 +155,12 @@ exe:011500	quote	麻生 鈴音: withdraws	Shin-sama, your Suzune was[n]of no hel
 exe:011524	quote	麻生 鈴音: can't move	Please, move! Suzune wants to[n]be of help to Shin-sama...	お願い、動いて下さい[n]鈴音は慎様のお役に立ちたい…
 exe:011558	quote	麻生 鈴音: heavy damage	Aah... Please, hold out!	くぅっ[n]お願い耐えてっ！
 exe:011570	quote	麻生 鈴音: more damage / 麻生 鈴音, transformed: more damage	Eek! Shin-sama!	きゃあっ！[n]慎様ぁ！
-exe:011584	quote	麻生 鈴音: light damage / 麻生 鈴音, transformed: light damage	Uh... But if this is all it is...	うっ[n]でもこの程度なら…
+exe:011584	quote	麻生 鈴音: light damage / 麻生 鈴音, transformed: light damage	Ngh... But if this is all it is...	うっ[n]でもこの程度なら…
 exe:01159C	quote	緑川 なつみ, transformed: special attack	Zelwied... all of your power!	ゼルウィード……その力の全てを！
 exe:0115C0	quote	緑川 なつみ, transformed: withdraws	I'm sorry, Shin. If only I'd drawn[n]out more of my power...	ごめんね、慎。私がもっと[n]力を引き出せていれば…
 exe:0115F0	quote	緑川 なつみ, transformed: can't move	You can stop me from moving...[n]but I won't lose!	動きを止められても…[n]私は負けない！
 exe:011614	quote	緑川 なつみ, transformed: heavy damage	Aaaah! Not yet! I can still fight!	アァァ！[n]まだよ！まだ、やれる！
-exe:011634	quote	緑川 なつみ, transformed: more damage	Nnngh! You'll pay for that.	くぅぅぅ[n]やってくれるわね
+exe:011634	quote	緑川 なつみ, transformed: more damage	Nnngh! You've got some nerve!	くぅぅぅ[n]やってくれるわね
 exe:011650	quote	緑川 なつみ, transformed: light damage	Don't underestimate the[n]power of Zelwied!	ゼルウィードの力[n]甘く見ないで！
 exe:011670	quote	緑川 なつみ: special attack	Ahh, my body's burning up...[n]I can't hold it in!	あぁ、身体が熱い押さえきれないっ！
 exe:011694	quote	緑川 なつみ: withdraws	And I thought I could keep going...	まだいけると[n]思ったんだけどなぁ…
@@ -188,8 +188,8 @@ exe:0118C4	shout	ジュリ: attack	This is going to hurt!	痛いわよ
 exe:0118D0	shout	ギジュウ: attack	Your life is mine!	お命頂戴
 exe:0118DC	shout	ギジュウ: attack	Ooooohhhhhh!	おおおおおぉぉぉぉぉ
 exe:0118F4	shout	グローベックス: attack	Behold the fruits of my labor!	我が成果を見よ
-exe:011904	shout	グローベックス: attack	My very own special missiles!	わしの特製ミサイルじゃよ
-exe:011920	shout	グローベックス: attack	Hee hee hee hee!	いっひっひっひ
+exe:011904	shout	グローベックス: attack	Missiles of my own making, my dear!	わしの特製ミサイルじゃよ
+exe:011920	shout	グローベックス: attack	Eee-hee-hee-hee!	いっひっひっひ
 exe:011930	shout	ヤタ, transformed: attack	Uoooohhh!	うおぉぉぉ
 exe:01193C	shout	ヤタ, transformed: attack / モリマサ: attack	Take this!	くらえっ
 exe:011948	shout	ヤタ, transformed: attack	Deaaaah!	デァァァ
@@ -205,13 +205,13 @@ exe:0119D0	shout	湊 響子: attack	I'm counting on you, Baisch!	頼むわ、バ
 exe:0119E4	shout	鈴木 舞子: attack	Please hiiit!	あたってー
 exe:0119F0	shout	苗場 菜々美: attack	Heave-ho!	よいっしょっ
 exe:011A00	shout	苗場 菜々美: attack	And a-one, a-two...	せーのっ
-exe:011A0C	shout	苗場 菜々美: attack / ジュリ: attack	There you go!	そーれっ
+exe:011A0C	shout	苗場 菜々美: attack / ジュリ: attack	Heeere goes!	そーれっ
 exe:011A18	shout	宮下 絵里: attack	Hit the maaark!	あったれぇぇー
 exe:011A28	shout	宮下 絵里: attack	This one's hot!	熱いわよ
 exe:011A34	shout	宮下 絵里: attack / モリマサ: attack	Take that!	これでもかっ
 exe:011A44	shout	草加 雫: attack	Eat this!	おみまいするぜっ
 exe:011A58	shout	矢代 要: attack	Ah, aahn!	あっああん
-exe:011A64	shout	相田 ひびき: attack	There... go!	それっ、いっけー
+exe:011A64	shout	相田 ひびき: attack	Now, gooo!	それっ、いっけー
 exe:011A78	shout	相田 ひびき: attack	Hiyah!	えぇいっ
 exe:011A84	shout	瀬川 巴: attack	Here I come!	いくわよ！
 exe:011A90	shout	麻生 朱鷺丸, transformed: attack	Soaring Meteor!	飛天・流星弾！
@@ -237,17 +237,17 @@ exe:011BE0	shout	水樹 慎: attack	Daaaaaah!	だぁぁぁぁ！
 exe:011BF0	shout	水樹 慎: attack	Try this on for size!	これでもくらえっ
 exe:011C04	profile	about グローベックス	A human who works with the Rigolz.[n]He once belonged to a university research lab,[n]where he was shunned for his lack of ethics.	リゴルズに協力する人間。かつては某大学の研究所にいたが、その倫理観の欠如から白眼視されていた。
 exe:011C64	profile	about ヤタ	One of the Death Dragons of the Rigolz.[n]Like Masamitsu, he is a demon revived in[n]the present day. A strategist who values[n]schemes over brute strength.	リゴルズの死鬼龍の一人。マサミツ同様、現代に復活した妖魔。腕力よりも策を重んじる戦略家。
-exe:011CC0	profile	about マサミツ	One of the Death Dragons of the Rigolz.[n]Raizetsu defeated him long ago, but after[n]many years he has revived.	リゴルズの死鬼龍の一人。かつてライゼツに倒されたものの長い年月を経て復活した。
+exe:011CC0	profile	about マサミツ	One of the Death Dragons of the Rigolz.[n]Raizetsu defeated him long ago, but after[n]many years he has been revived.	リゴルズの死鬼龍の一人。かつてライゼツに倒されたものの長い年月を経て復活した。
 exe:011D10	profile	about 小太郎	A mysterious child who calls Shin "Raizetsu."[n]It seems he is really a demon.	「慎」を「ライゼツ」と呼ぶ謎の子供。実体は妖魔であるらしい。
 exe:011D50	profile	about 苗場 菜々美	Age 19. Her aptitude was noticed when she had[n]only just become a policewoman, and she joined[n]the Mobile Unit as its newest member. Her childlike[n]personality makes her seem younger than she is.	１９歳。婦警になりたてで適性を認められ、特機隊に入隊した新人。子どもっぽい性格のため年齢よりも幼く見える。
 exe:011DBC	profile	about 宮下 絵里	Age 22. A firearms expert in charge of rear support.[n]She is often paired with Shizuku, and keeping[n]Shizuku in line has practically become her job.	２２歳。銃器のエキスパートで後方支援担当。雫とコンビを組むことが多く、雫に対するツッコミ役が任務のようなものになっている。
-exe:011E38	profile	about 草加 雫	Age 20. An expert in handling explosives, and the[n]hot-blooded problem child of the Mobile Unit. She has[n]a rough tongue, but also an unexpectedly kind side.	２０歳。爆発物処理のエキスパート。とにかく血の気の多い特機隊内の問題児。言葉はきついが、意外に優しい一面もある。
+exe:011E38	profile	about 草加 雫	Age 20. An expert in bomb disposal, and the[n]hot-blooded problem child of the Mobile Unit. She has[n]a rough tongue, but also an unexpectedly kind side.	２０歳。爆発物処理のエキスパート。とにかく血の気の多い特機隊内の問題児。言葉はきついが、意外に優しい一面もある。
 exe:011EAC	profile	about 矢代 要	Age 24. Half American, the daughter of a U.S.[n]Navy officer. She holds a black belt in judo and[n]excels at hand-to-hand combat. A little too sexy[n]for her own good, and utterly carefree.	２４歳。アメリカ海軍将校を父に持つハーフ。柔道の有段者で格闘戦が得意。やや色気過剰で、脳天気な性格をしている。
 exe:011F1C	profile	about 相田 ひびき	Age 26. Vice-captain of the Mobile Unit. An expert[n]in psychoanalysis who handles the unit's medical and[n]mental care. She is a cool-headed adviser at all times,[n]but now and then shows an unexpected side.	２６歳。特機隊副隊長。精神分析のエキスパートで特機隊の医療及びメンタルケア担当。常に冷静な参謀タイプだが、時折意外な一面を見せる。
 exe:011FA0	profile	about 瀬川 巴	Age 29. Captain of the Mobile Unit. She is both a[n]brave field commander and a strategist. It seems she[n]was once an elite bureaucrat at the Defense Agency.	２９歳。特機隊隊長。勇敢な現場指揮官であると同時に戦略家でもある。かつては防衛庁のエリート官僚であったらしい。
-exe:012010	profile	about 緑川 なつみ	Age 16. Shin's childhood friend, a cheerful,[n]lively girl who acts before she thinks.[n]She was born with something like a sixth sense.	１６歳。慎とは幼なじみで明るく活発な行動派の女の子。生まれつき霊感のようなものをもっている。
+exe:012010	profile	about 緑川 なつみ	Age 16. Shin's childhood friend, a cheerful,[n]lively girl who's quick to take action.[n]She was born with something like a sixth sense.	１６歳。慎とは幼なじみで明るく活発な行動派の女の子。生まれつき霊感のようなものをもっている。
 exe:012070	profile	about 水樹 慎	Age 16. He was a rather sulky boy, until a certain[n]incident awakened the power hidden within him.	１６歳。少しいじけた少年であったが、ある事件をきっかけにその秘められた力に目覚める。
-exe:0122DC	card_title		Back Guiner: Data %s, Clear	バックガイナー覚醒編　データ%s：クリア
+exe:0122DC	card_title		Back Guiner: Data %s, Cleared	バックガイナー覚醒編　データ%s：クリア
 exe:012304	card_title		Back Guiner: Data %s, Chapter %s	バックガイナー覚醒編　データ%s：第%s話
 exe:012348	card		[clear]Loaded	[clear]ロードしました
 exe:01235C	card		[clear]No save data found	[clear]セーブデータがみつかりません
@@ -310,7 +310,7 @@ exe:012C40	replay_list		Stage 9-1[x:90]"Memories of a Guiner"	STAGE  9-1 「ガ�
 exe:012C60	replay_list		Stage 8-6[x:90]"Yata's Defeat"	STAGE  8-6 「ヤタの敗北」
 exe:012C7C	replay_list		Stage 8-5[x:90]"Kotaro Transforms"	STAGE  8-5 「小太郎変身」
 exe:012C98	replay_list		Stage 8-4[x:90]"Yata's Challenge"	STAGE  8-4 「ヤタの挑戦」
-exe:012CB4	replay_list		Stage 8-3[x:90]"How to Use Power"	STAGE  8-3 「力の使い方」
+exe:012CB4	replay_list		Stage 8-3[x:90]"How to Use the Power"	STAGE  8-3 「力の使い方」
 exe:012CD0	replay_list		Stage 8-2[x:90]"Shin's Dream"	STAGE  8-2 「慎の夢」
 exe:012CE8	replay_list		Stage 8-1[x:90]"Yata's Schemes"	STAGE  8-1 「策動のヤタ」
 exe:012D04	replay_list		Stage 7-6[x:90]"Raizetsu and Zelwied"	STAGE  7-6 「ライゼツとゼルウィード」
@@ -396,7 +396,7 @@ exe:013500	weapon_kind		For Shooting	射撃戦用
 exe:01350C	weapon_kind		Heals Allies	味方の回復
 exe:013518	weapon_kind		Special Weapon	特殊兵器
 exe:013524	pilot_stats		Melee[x:47]%3d[x:76]Synchro Limit[x:158]%2d	[half]格闘戦 %3d  ｼﾝｸﾛ限界　 %2d
-exe:013540	pilot_stats		[n]Close[x:47]%3d[x:76]Endurance[x:151]%3d	[n]近接戦 %3d  精神耐久値 %3d
+exe:013540	pilot_stats		[n]Close[x:47]%3d[x:76]Willpower[x:151]%3d	[n]近接戦 %3d  精神耐久値 %3d
 exe:01355C	pilot_stats		[n]Shooting[x:47]%3d[x:76]Focus[x:151]%3d	[n]射撃戦 %3d  精神集中値 %3d
 exe:013578	pilot_stats		[n][x:76]Passion[x:151]%3d	[n]　　　      熱血値　　 %3d
 exe:013594	pilot_record		Kills[x:40]%4d[n]	[half]撃破数%4d[n]
@@ -413,7 +413,7 @@ exe:013634	unit_name			[half]UNIT %s
 exe:013640	level_line			[half]LV%3d EXP%3d
 exe:013650	list_page			PAGE[n] %d/%d
 exe:013674	unit_help		Focus the mind to raise the Synchro Level[n]	[half]精神集中して、シンクロレベルをアップする[n]
-exe:0136A0	unit_help		Synchro Level is falling[x:216]BP Cost   0	シンクロレベル低下中　　　　　　　　必要BP   0
+exe:0136A0	unit_help		Synchro Level is down[x:216]BP Cost   0	シンクロレベル低下中　　　　　　　　必要BP   0
 exe:0136D0	unit_cost		BP Cost  %2d	必要BP  %2d
 exe:0136DC	unit_help		Guiner awakening: [c:D]%s[c:F]	ガイナー：[c:D]%s[c:F]の覚醒
 exe:0136F4	unit_help		Awaken as a Guiner (Synchro Level %d or higher)[n]%s[x:216]BP Cost %3d	ガイナーとして覚醒する（ｼﾝｸﾛﾚﾍﾞﾙ%d以上）[n]%-40s[half]必要BP %3d
@@ -421,8 +421,8 @@ exe:013730	unit_help		Unleash your full spirit for a temporary boost[n]Move +3, 
 exe:013788	unit_help		End this unit's action where it stands	[half]現在位置で行動終了する
 exe:0137B8	action_menu		%s[c:%c]Synchro[c:F][n][c:%c]%s[c:F][n]End Action	%s[c:%c]ｼﾝｸﾛ[c:F][n][c:%c]%s[c:F][n]行動終了
 exe:0137D8	action_menu		Guiner Change	ｶﾞｲﾅｰﾁｪﾝｼﾞ
-exe:0137E4	equip_head		Fixed:	固定装備:
-exe:0137F0	equip_head		Swappable:	交換可能:
+exe:0137E4	equip_head		Fixed: 	固定装備:
+exe:0137F0	equip_head		Swappable: 	交換可能:
 exe:0137FC	equip_note		This gear is fixed	固定装備は交換できません
 exe:013828	equip_prompt		Is this gear OK?  	この装備でいいですか？　
 exe:013844	equip_choice		OK[n]Redo	ＯＫ[n]やり直す
@@ -447,7 +447,7 @@ exe:0139F4	chant	麻生 鈴音, transformed: 霊球・滅砕弾	Wicked soul, by 
 exe:013A1C	chant	麻生 鈴音, transformed: 地精・還命流	Spirits who dwell in the earth,[n]share your life with us.	大地に宿る精霊達よ。その命を分け与えたまえ。
 exe:013A4C	chant	緑川 なつみ, transformed: ｴｱﾘｱﾙｴｯｼﾞ	Raging blade![n]Tear all asunder!	　　　猛き刃よ！[n]　　全てを切り裂け！
 exe:013A74	chant	緑川 なつみ, transformed: ﾋｰﾙ･ﾊﾚｰｼｮﾝ	O light of peace![pause][n]Bring the radiance of life[n]to all things!	　  やすらぎの光よ[pause][n]命の輝きを全てのものに！
-exe:013AA4	chant	緑川 なつみ, transformed: ﾋｰﾙ･ｼｬｲﾝ	O light of peace![pause][n]Grant us the sparkle of life!	　　やすらぎの光よ[pause][n]命のきらめきを与えよ！
+exe:013AA4	chant	緑川 なつみ, transformed: ﾋｰﾙ･ｼｬｲﾝ	O light of peace![pause][n]Grant us the glimmer of life!	　　やすらぎの光よ[pause][n]命のきらめきを与えよ！
 exe:013AD0	chant	水樹 慎, transformed: ﾃﾞｯﾄﾞﾘｰ･ｸﾗｽﾀｰ	My rage[pause][n]will cut through the[n]darkness of this world!	　　　俺の怒りが[pause][n]この世の闇を切り開く！
 exe:013AFC	chant	水樹 慎, transformed: ｿｳﾙ･ﾎﾞﾙｹｲﾄ	With all my rage in this hand...[n]shatter!	俺の怒りをこの手に込めて[n]　　　　砕け！
 exe:013B54	forecast_one		Synchro Level -%d%%	ｼﾝｸﾛﾚﾍﾞﾙ低下[half] [/half][wide]%d[/wide]％
@@ -462,18 +462,18 @@ exe:06A1AC	disc		Final Chapter	完結編
 exe:06A1B4	disc		Soaring Chapter	飛翔編
 exe:06A1BC	disc		Awakening Chapter	覚醒編
 exe:06A1D0	shout	ルシータ: attack	Heh.	フッ
-exe:06A1D8	shout	ジュリ: attack	Yay!	いぇい
+exe:06A1D8	shout	ジュリ: attack	Yeah!	いぇい
 exe:06A1E0	shout	ギジュウ: attack	Prepare yourself!	覚悟
 exe:06A1E8	shout	マサミツ: attack	Daaah!	ダァー
 exe:06A1F0	shout	勝屋 綾: attack	Hiyah...	とう
 exe:06A1F8	shout	湊 響子: attack	Hah!	はっ
-exe:06A200	shout	矢代 要: attack	Toh!	とぉっ
+exe:06A200	shout	矢代 要: attack	Hiyah!	とぉっ
 exe:06A208	shout	瀬川 巴: attack / 草加 雫: attack	Hah!	ハッ
-exe:06A210	shout	瀬川 巴: attack / 鈴木 舞子: attack / 小太郎: attack / マサミツ: attack	Hmph!	フンッ
-exe:06A218	shout	麻生 鈴音: attack	Why, you!	このっ
+exe:06A210	shout	瀬川 巴: attack / 鈴木 舞子: attack / 小太郎: attack / マサミツ: attack	Hngh!	フンッ
+exe:06A218	shout	麻生 鈴音: attack	Take this!	このっ
 exe:06A220	shout	麻生 鈴音: attack	There!	それっ
 exe:06A228	shout	麻生 鈴音: attack / 宮下 絵里: attack	Hiyaaah!	えーい
-exe:06A230	shout	緑川 なつみ: attack	Why, youuu!	このー
+exe:06A230	shout	緑川 なつみ: attack	Take thiiis!	このー
 exe:06A2A4	save_head		Load	ロード
 exe:06A2AC	save_head		Save	セーブ
 exe:06A364	weapon_range		Radius %d	周囲 %d
