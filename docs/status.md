@@ -2,18 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon is next (phase 0, setup, passed 2026-12-23). No build yet.
-- **Done:** repo wired (hooks, `rom.sha1` for both discs, `tools/check.py`, `tools/doctor_check.py`); PCSX-Redux
-  qa-2, SCPH-5500 BIOS, mkpsxiso, armips and xdelta3 in `tools/`; owner's standing rulings in `docs/decisions.md`.
-  Emulator self-check (boot, input, Lua) passes on disc 2: `--selfcheck --frames 1300`. Disc 1 fails it at the
-  default 900 frames because start does nothing during the VING logo; its input is shown working by
-  `tools/routes/boot.txt`, which skips the movie and opens the title menu. The guard hook blocks the canary in-session.
-- **Seen so far (original):** both discs boot on their own and show the same title menu (はじめから / データロード /
-  オプション, cursor on データロード). Disc 1 plays an opening movie with English staff cards (some with small Japanese
-  studio names). The load screen checks the memory card, then lists slots.
-- **Next:** phase 1 per the skill: earlier patches and official English names, disc file lists for both discs, text
-  encoding, pointers, control codes, compression, free space, graphics-text survey (title logo and subtitle, VING logo
-  card, movie cards already seen). Confirm publisher and year for the README, whose placeholders are still unfilled.
+- **Phase:** 2. Debug tool is next (phase 1, recon, passed 2026-12-23). No build yet.
+- **Done:** phase 0 setup; phase 1 recon, all in `docs/re/` (start at its `README.md`), proven by `tests/test_formats.py`.
+  - Both discs share one executable and one `DATA/`: one script to translate. Only the movies differ.
+  - Text is Shift-JIS: ~38,400 characters in `TALK.BPE` scripts (54, format fully parsed), ~7,300 in the EXE, and ~280
+    name records in `STATUS.BPE`.
+  - Graphics text is small: 9 chapter cards, 2 title logos, the publisher card and 5 movie items (G1-G19 in
+    `docs/re/graphics.md`).
+  - No earlier patch found (web search; MobyGames and VGMdb refused the fetch). One sequel exists, 飛翔編「うらぎりの戦場」.
+- **Next (phase 2):** build the warp from the developers' own menu: `TALK` entry 120 (`ＳＬＧモード`) lists every stage, map,
+  event and movie (`docs/re/text.md` §Debug leftovers). First try: force the path at 80021B78 (script 0x79), or load
+  entry 120. Hook example: `tools/debug/charlog.lua`; state `work/states/first_dialogue.state` (disc 1, first line).
+- **Known problems ahead:** script buffers are 0x5000 bytes and the largest script already uses 0x46F1, so phase 5 must
+  enlarge them (`docs/re/archives.md` §Memory). The 8 px font has no lowercase and there is no width table: plan a VWF
+  through `putchar` 8002596C. In strings a plain `,` is a pause: escape it as `&,`.
 - **Open bugs:** none.
-- **Waiting on the user:** (not blocking) the emulator window's keyboard input was not tried by hand, as nobody was
-  present. To check: open `tools/pcsx/pcsx-redux.exe`, load a disc, press the keys mapped to start and circle.
+- **Waiting on the user (not blocking):**
+  - The emulator window's keyboard input was not tried by hand. To check: open `tools/pcsx/pcsx-redux.exe`, load a disc,
+    press the keys mapped to start and circle.
+  - English subtitles and credits in the movies mean re-encoded footage inside the patch, likely a large download.
+    Default: measure the size in phase 6 and record it before choosing.

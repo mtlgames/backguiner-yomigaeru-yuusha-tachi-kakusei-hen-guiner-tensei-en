@@ -24,6 +24,12 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| バックガイナー | BackGuiner | | title spelling from the dump's name; check against official art in phase 1 | |
+| バックガイナー | Back Guiner | | official: the closing logo in `MOV035` reads BACK GUINER (D10) | BackGuiner, Back Gainer |
+| ガイナー | Guiner | | from the same logo | Gainer, Gyner |
+| ビング | Ving | | official logo VING | Bing |
+
+## Staff names the game itself spells in English (opening movie `MOV001`; use for the ending credits)
+Ryozo Sugawara, Hisashi Hirai, Ken Otsuka, Takumi Jizomoto, Yuichi Masuda, Hideyuki Tanaka, Noriko Takahashi,
+Takashi Furukawa (Studio F), Kenichi Nohira (Studio F), Takao Kishida, Ving Kid's, Kenichi Hirasawa, Takashi Noto.
 
 ## Decisions from earlier batches

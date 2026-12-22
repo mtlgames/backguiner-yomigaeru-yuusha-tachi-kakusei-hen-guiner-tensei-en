@@ -12,4 +12,10 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| `archives.md` | disc contents, `.BPE`/`.PAC` archives, `BPEver` compression, memory buffers, free space | verified; free space is candidates only |
+| `text.md` | text drawing, control codes, fonts, EXE strings, `STATUS.BPE` names, debug leftovers | verified; debug entry points partly guessed |
+| `scripts.md` | `TALK.BPE` event scripts: format, text opcodes, branch offsets | verified |
+| `graphics.md` | image formats and the graphics-text survey (G1-G19) | verified; survey limits listed there |
+
+Tools: `tools/disc.py` (unpack discs), `tools/bpe.py`, `tools/tak.py`, `tools/gfx.py`, `tools/exerefs.py` (who refers to an
+EXE address), `tools/debug/charlog.lua` (log drawn text).

@@ -17,3 +17,4 @@ D1-D9 come from the owner's standing answers for unattended runs (harness prompt
 | D7 | 2026-12-23 | Existing saves or states | any the user has | None provided; build the debug tool as usual. |
 | D8 | 2026-12-23 | Review agent | agent[:model[:effort]] | `claude:claude-opus-5-6:high`, through the skill's `scripts/review_agent.py` (harness setting). |
 | D9 | 2026-12-23 | Publishing | - | Commit and push to main. Never run `gh release create`, never change the repo's visibility: the run ends at a built and verified release zip. |
+| D10 | 2026-12-23 | Title spelling | BackGuiner (dump name), Back Guiner (in-game logo) | Back Guiner: the English logo at the end of the game (`MOV035`) is official (D2). The repo and file names keep the dump spelling. |
