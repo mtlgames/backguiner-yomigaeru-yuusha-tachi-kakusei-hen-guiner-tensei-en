@@ -14,12 +14,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Reviews by the independent agent: 18 batches, then the 10 chapters of `docs/synopsis.md`. Every Critical and Important
     finding is fixed, and nearly every Minor. The two chapters with Important findings were read again and passed. After any script or
     subtitle edit, `tools/phase6.py` says which chapters need a new verdict.
+  - Harness review of phase 6 (2026-12-23): its Important finding (frame ranges of the movie cards) and all Minor ones are fixed.
+    Cards measured again on every frame, with fades (D20, D21); 58 subtitles retimed, 8 shortened; the plate behind
+    "Ving Co., Ltd." has no visible patch. 17 subtitles stay at 17 to 18.2 letters a second: no silence around them.
+    The 5 chapters with shortened subtitles were reviewed again: ok.
   - Seen in the emulator: smoke on both discs, the changed windows and strings of this session.
 - **Next (phase 7):**
   1. Import `graphics/en/WALL2_0..8`, `WALL1_89`, `WALL1_94` and the publisher card (`tools/redraw.py`, `publisher()`) in
      `build.py`. They are 8bpp TIMs with their own CLUT, index 0 see-through.
   2. Movie text at run time (D15): hook the strip callback near 8002FAA8 (`docs/re/graphics.md`, Movies). Draw subtitles
-     (2 lines of 42 letters at most, outlined, no box) by frame number (15 fps), the cards from their masks, and the credits as scrolling text.
+     (2 lines of 42 letters at most, outlined, no box) by frame number (15 fps), the cards from their masks as `on_frame()` in `tools/movtext.py` does (fill, fade, black frames; frames count from 0), and the credits as scrolling text.
      The scroll table comes from `tools/credits.py` (`work/mov/credits_scroll.tsv`); the build must not need `work/`.
   3. Extend `tools/check.py` (lint, `romdiff.py` ranges) and set the phase 7 `check` in `docs/status.json`.
 - **Not reached by a scene:** the win and lose events of single stages (their text is in the string viewer).

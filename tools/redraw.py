@@ -115,21 +115,33 @@ def logo(chapter: bool) -> Image.Image:
 
 
 def publisher() -> Image.Image:
-    """ビング株式会社 off the brushed plate, "Ving Co., Ltd." in its place."""
+    """ビング株式会社 off the brushed plate, "Ving Co., Ltd." in its place.
+
+    Only the strokes are filled, each pixel with the mean of the metal around it and the grain of the plate 33 rows
+    below, so the patch has no outline."""
     im = original("WALL3", 0)
-    x0, y0, x1, y1 = 82, 151, 250, 180
-    src, soft = im.load(), im.filter(ImageFilter.GaussianBlur(9))
-    left, right = [soft.getpixel((x0 - 14, y)) for y in range(H)], [soft.getpixel((x1 + 14, y)) for y in range(H)]
-    grain = im.filter(ImageFilter.GaussianBlur(4)).load()
+    x0, y0, x1, y1 = 82, 150, 250, 181
+    src, grain = im.load(), im.filter(ImageFilter.GaussianBlur(4)).load()
+    strokes = Image.new("L", (W, H))
+    for y in range(y0, y1):
+        for x in range(x0, x1):
+            if min(src[x, y]) > 175 - 65 * (x - x0) / (x1 - x0):  # the plate and the lettering get darker to the right
+                strokes.putpixel((x, y), 255)
+    hidden, far = strokes.filter(ImageFilter.MaxFilter(3)).load(), 14
     out = im.copy()
     px = out.load()
-    for y in range(y0, y1):
-        fade = min(1, (y - y0 + 1) / 3)
-        for x in range(x0, x1):
-            sy, k = y + 33, (x - x0) / (x1 - x0)
-            low = [a + (b - a) * k for a, b in zip(left[y], right[y])]
-            new = [max(0, min(255, round(c + s - g))) for c, s, g in zip(low, src[x, sy], grain[x, sy])]
-            px[x, y] = tuple(round(o + (n - o) * fade) for o, n in zip(src[x, y], new))
+    for y in range(y0 - 2, y1 + 2):
+        for x in range(x0 - 2, x1 + 2):
+            if not hidden[x, y]:
+                continue
+            total, weight = [0.0, 0.0, 0.0], 0.0
+            for v in range(max(y - far, y0 - 2), y + far + 1):  # not up into the black sides of the logo
+                for u in range(x - far, x + far + 1):
+                    if not hidden[u, v]:
+                        w = 1 / ((u - x) ** 2 + (v - y) ** 2)
+                        weight += w
+                        total = [t + w * c for t, c in zip(total, src[u, v])]
+            px[x, y] = tuple(max(0, min(255, round(t / weight + s - g))) for t, s, g in zip(total, src[x, y + 33], grain[x, y + 33]))
     t = small(mask("Ving Co., Ltd.", font("LiberationSans-Bold.ttf", 23), 166, 173, spacing=0.6))
     out.paste((20, 24, 30), mask=ImageChops.offset(t, 1, 1).point(lambda v: v * 3 // 4))
     shade = Image.new("RGB", (W, 1))

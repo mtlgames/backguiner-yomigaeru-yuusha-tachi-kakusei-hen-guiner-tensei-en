@@ -1,12 +1,12 @@
 id	box	speaker	en	jp	start	end
 MOV001:01	movie	オペレーター	Synchro rate is good.	機体とのシンクロ率良好	58.2	59.8
-MOV001:02	movie	オペレーター	Control balancer running[n]normally. Ready when you are.	制御バランサー正常に作動中、いつでもどうぞ	60.2	63.3
+MOV001:02	movie	オペレーター	Control balancer running[n]normally. Ready when you are.	制御バランサー正常に作動中、いつでもどうぞ	60.2	63.6
 MOV001:03	movie	兵士	P-Weapon still operating.[n]No problems with the test unit.	P兵器、依然稼働中。実験機、異常なし	68.5	72.3
 MOV001:04	movie	指揮官	Everything seems to be on track.	順調なようだな	73.5	75.4
 MOV001:05	movie	指揮官	Order the anti-tank helicopters to attack.	対戦車ヘリに攻撃命令を	76.3	78.8
 MOV001:06	movie	パイロット	Target confirmed.	目標確認	111.1	112.3
 MOV001:07	movie	パイロット	Commencing attack.	これより攻撃に入ります	112.3	114.7
-MOV001:08	movie	パイロット	That P-Weapon's amazing.	すごいな、P兵器は	127.5	128.9
+MOV001:08	movie	パイロット	That P-Weapon's amazing.	すごいな、P兵器は	127.4	128.9
 MOV001:09	movie	パイロット	Once they mass-produce those,[n]we'll all be out of a job.	あんなものが量産化されたら我々はお払い箱だ	128.9	133.3
 MOV001:10	movie	パイロット	You said it.	本当に	133.5	134.6
 MOV001:11	movie	パイロット	I do hear some strange rumors, though.	しかし妙な噂も聞きますがね	134.7	137.2
@@ -19,49 +19,49 @@ MOV002:03	movie	ルシータ	But I shall not go alone.	だが、我一人では�
 MOV002:04	movie	ルシータ	You are coming with me!	お主も道連れだ	20.5	22.9
 MOV002:05	movie	水樹	That dream again...	また同じ夢	45.1	46.8
 MOV002:06	movie	水樹	But I can still feel it in my hands.	でも感触が手に残ってるのは	49.0	51.4
-MOV002:07	movie	水樹	Maybe it's all the weird[n]stuff going on lately.	最近変わった事件が増えたせいかな	53.8	56.4
-MOV002:08	movie	慎の母	Oh, Shin! What about breakfast?	ああ、慎、食事は？	71.7	73.4
+MOV002:07	movie	水樹	Maybe it's all the weird[n]stuff going on lately.	最近変わった事件が増えたせいかな	53.8	56.8
+MOV002:08	movie	慎の母	Oh, Shin! What about breakfast?	ああ、慎、食事は？	71.4	73.4
 MOV002:09	movie	水樹	I'm gonna be late for school,[n]so I'll skip it. See you later!	学校に遅れそうだからいいよ、行ってきます	73.4	77.3
 MOV002:10	movie	水樹	Natsumi!	なつみ	84.8	86.0
 MOV002:11	movie	緑川	Oh, hey, Shin. Good morning!	あら、慎じゃない、おはよう	89.3	92.6
 MOV002:12	movie	緑川	Didn't you see the news this[n]morning? It's a huge deal!	あんた朝のニュース見てないの？ 今大変なのよ	93.2	96.7
-MOV002:13	movie	緑川	Monsters! Everyone's in a panic because[n]they've shown up around here, too.	怪物よ、怪物がこの地区にも出たって今大騒ぎなの	96.7	100.6
+MOV002:13	movie	緑川	Monsters! Everyone's in a panic because[n]they've shown up around here, too.	怪物よ、怪物がこの地区にも出たって今大騒ぎなの	96.7	101.0
 MOV002:14	movie	緑川	Look, there are news helicopters[n]buzzing around right over our heads.	ほら、報道のヘリが頭の上をブンブン飛び回ってるじゃない	101.0	106.0
-MOV002:15	movie	水樹	Monsters? You mean those things[n]everybody's been going on about?	怪物って、例の騒がれているあれか？	106.1	109.8
+MOV002:15	movie	水樹	Monsters? You mean those things[n]everybody's been going on about?	怪物って、例の騒がれているあれか？	106.1	110.1
 MOV002:16	movie	水樹	Isn't that story made up?	嘘じゃないのか、あんな話	110.5	112.9
 MOV002:17	movie	緑川	It is not! Can't you feel[n]this incredible spirit energy?	嘘じゃないって、このものすごい霊波動を感じてないの？ あんたは	113.1	117.4
 MOV002:18	movie	水樹	Come to think of it, you've always[n]had a strong sixth sense, huh?	そういやお前、昔から霊感とか強かったんだよな	117.5	121.9
-MOV002:19	movie	緑川	I'm going to go and see where[n]this evil energy's coming from.	私、この邪悪な波動を確かめに行くから	122.6	125.6
+MOV002:19	movie	緑川	I'm going to go and see where[n]this evil energy's coming from.	私、この邪悪な波動を確かめに行くから	122.2	125.9
 MOV002:20	movie	水樹	Huh? Hey, Natsumi!	あ、おい、なつみ	125.9	127.9
 MOV002:21	movie	水樹	If we don't hurry, school's[n]gonna start without us!	早く行かないと学校が始まっちまうぞ	128.5	131.8
 MOV003:01	movie	水樹	Sheesh, Natsumi. Where'd you run off to?	まったく、なつみのやつ、どこ行ったんだよ	7.2	10.3
-MOV003:02	movie	水樹	I figured it was all made up,[n]but it looks like the real thing.	デタラメかと思ってたけど、これ本物みたいだな	11.2	14.8
+MOV003:02	movie	水樹	I figured it was all made up,[n]but it looks like the real thing.	デタラメかと思ってたけど、これ本物みたいだな	11.2	15.2
 MOV003:03	movie	警官	What? Are you sure?	何？ 本当か？	16.2	17.8
 MOV003:04	movie	警官	Understood.	了解した	18.6	19.9
 MOV003:05	movie	警官	It's coming out! Everyone,[n]fall back 400 meters!	出てくるぞ！ 全員400m後退しろ！	20.9	23.9
 MOV003:06	movie	警官	Get back, please! It's dangerous[n]here! Please hurry and get back!	下がってください！ ここは危険です！ 早く下がってください！	24.3	28.3
-MOV003:07	movie	草加	It's not syncin' with the machine one bit!	機体とさっぱり同調してないよ	45.0	47.4
+MOV003:07	movie	草加	It's not syncin' with the machine one bit!	機体とさっぱり同調してないよ	44.8	47.5
 MOV003:08	movie	宮下	It still won't move, Shizuku.	まだ動かないのよ、雫	47.5	49.5
-MOV003:09	movie	矢代	Here comes the next Libral, on the right.	右から次のリブラルが来るわ	49.6	51.7
+MOV003:09	movie	矢代	Next Libral coming from the right!	右から次のリブラルが来るわ	49.6	51.7
 MOV003:10	movie	草加	Roger!	了解	51.7	52.8
-MOV003:11	movie	リブラル隊員	Can you move?	動けるか？	58.4	59.3
+MOV003:11	movie	リブラル隊員	Can you move?	動けるか？	58.3	59.4
 MOV003:12	movie	リブラル隊員	No good. It won't budge an inch.	ダメだ、ビクともしない	59.4	61.8
-MOV003:13	movie	リブラル隊員	All right, abandon the[n]machine and get out!	よし、機体を放棄して脱出しろ	62.5	64.8
+MOV003:13	movie	リブラル隊員	All right, abandon the[n]machine and get out!	よし、機体を放棄して脱出しろ	62.2	64.9
 MOV003:14	movie	リブラル隊員	Roger!	了解	64.9	66.2
 MOV003:15	movie	草加	Aw, great, he bailed out on us.	あ〜ら、出ちゃったよ、まったく	69.2	71.5
 MOV003:16	movie	宮下	He's the worst.	最低ですね、彼	71.6	73.1
-MOV003:17	movie	矢代	I don't have high hopes[n]for the other two, either.	あとの2体もどうなることか	73.2	76.0
+MOV003:17	movie	矢代	I don't have high hopes[n]for the other two, either.	あとの2体もどうなることか	73.1	76.2
 MOV003:18	movie	警官	Get back, please! It's[n]dangerous here! Back, get back!	下がってください！ ここは危険です！ 下がって下がって！	76.2	79.8
 MOV003:19	movie	緑川	Yeah, I can't tell a thing[n]unless I see it up close.	やっぱ近くで見ないことにはよくわからないわ	80.3	83.4
 MOV003:20	movie	警官	Hey, that's dangerous! Come back!	おい、危ないぞ！ 戻りなさい！	85.3	87.8
 MOV003:21	movie	緑川	Wh-what IS that!?	な、なによこれ！	95.2	97.0
 MOV003:22	movie	リブラル隊員	Hey, there's a civilian[n]in the combat area!	おい、戦闘エリアに民間人が入ってきてるぞ！	98.6	101.5
 MOV003:23	movie	リブラル隊員	A girl? Damn, what the[n]hell is she doing here!?	女の子？ くっ、なんでこんな所に居やがるんだ！	102.0	105.6
-MOV003:24	movie	リブラル隊員	Here comes the second one!	2体目が来たんだ！	106.7	108.0
+MOV003:24	movie	リブラル隊員	Here comes the second one!	2体目が来たんだ！	106.7	108.4
 MOV003:25	movie	緑川	Hold on, there's more than one!?	ちょっと、1体じゃなかったの？	109.1	111.2
 MOV003:26	movie	緑川	Uh-oh! I've got to run!	やばい、逃げなきゃ	111.6	113.6
-MOV003:27	movie	リポーター	Look at this! Two monsters have suddenly[n]appeared in the middle of the city!	ご覧ください！ 突如、街中に2体の怪物が現れました！	123.9	128.2
-MOV003:28	movie	リポーター	The National Police Agency's humanoid[n]weapons have been sent to drive them out!	現在、警察庁の人型兵器がこれを排除するため出動しています！	128.4	132.9
+MOV003:27	movie	リポーター	Look at this! Two monsters have suddenly[n]appeared in the middle of the city!	ご覧ください！ 突如、街中に2体の怪物が現れました！	123.6	128.4
+MOV003:28	movie	リポーター	The National Police Agency's humanoid[n]weapons have been sent to drive them out!	現在、警察庁の人型兵器がこれを排除するため出動しています！	128.4	133.4
 MOV003:29	movie	水樹	Natsumi! Are you okay?	なつみ、大丈夫か？	151.5	153.3
 MOV003:30	movie	緑川	Shin... Yeah, sort of.[n]But I think I cut my leg.	慎…なんとか。でも足を切っちゃったみたい	153.4	156.7
 MOV003:31	movie	水樹	You're bleeding! We've gotta[n]get you to a hospital, quick!	血が出てるじゃないか！ 早く病院に行かないと！	156.8	160.4
@@ -69,7 +69,7 @@ MOV003:32	movie	水樹	I know! Natsumi, go hide somewhere safe!	そうだ、な�
 MOV003:33	movie	緑川	Shin!	慎！	165.5	166.6
 MOV003:34	movie	緑川	Don't do anything crazy![n]You'll get killed!	無茶なことはやめて！ 死んじゃう！	167.8	170.6
 MOV003:35	movie	水樹	H-how do you get this thing to move!?	ど…どうすりゃ動くんだ、こいつは	172.5	175.8
-MOV003:36	movie	鈴音	Raizetsu.	ライゼツ	176.4	177.1
+MOV003:36	movie	鈴音	Raizetsu.	ライゼツ	176.0	177.1
 MOV003:37	movie	水樹	What?	何？	177.1	178.4
 MOV003:38	movie	水樹	What the...!?	なんだ、急に	180.6	182.0
 MOV003:39	movie	リブラル	CONTACT POSSIBLE. CONTACT POSSIBLE.	コンタクト可能、コンタクト可能	182.0	184.9
@@ -83,17 +83,17 @@ MOV005:02	movie	矢代	To do all that in a mass-produced[n]Libral... That's some
 MOV005:03	movie	瀬川	Hmm... Interesting material,[n]I'll give you that.	うーん、面白い素材ではあるわね	15.6	18.6
 MOV005:04	movie	瀬川	It's a shame we never[n]got our turn, though.	私たちの出番がなかったのは残念だけど	18.9	21.8
 MOV005:05	movie	瀬川	Kaname, leave the data just as it is.	要、データはそのまま残しておいて	22.1	25.1
-MOV005:06	movie	瀬川	I'll report it to the[n]superintendent later.	後で課長に報告するから	25.2	27.5
+MOV005:06	movie	瀬川	I'll report it to the[n]superintendent later.	後で課長に報告するから	25.1	27.7
 MOV005:07	movie	矢代	Roger.	了解	27.7	29.0
 MOV005:08	movie	瀬川	All right, let's pull out.	じゃあ、撤収するわよ	29.5	31.4
 MOV005:09	movie	瀬川	Eri, Shizuku, help carry the Librals.	絵里と雫はリブラルの搬送を手伝って	31.6	34.3
 MOV005:10	movie	宮下	Roger.	了解	34.4	35.4
 MOV005:11	movie	草加	What, again?	またですか	35.7	37.0
-MOV005:12	movie	宮下	Shizuku, there you go again![n]Let's just get it over with.	雫、またあんたは。早く片付けましょう	37.4	40.4
+MOV005:12	movie	宮下	Shizuku, there you go again![n]Let's just get it over with.	雫、またあんたは。早く片付けましょう	37.0	40.6
 MOV005:13	movie	草加	Yeah, yeah. Officer Shizuku[n]Kusaka, on it, ma'am!	はいはい、草加雫巡査、了解しました	40.6	44.0
 MOV005:14	movie	瀬川	Kaname, sorry to ask, but could you[n]pull up detailed data on those kids?	要、悪いんだけど、あの子たちの詳細なデータを引き出しておいてくれる？	45.7	50.4
 MOV005:15	movie	矢代	Yes, ma'am.	了解しました	51.2	53.0
-MOV005:16	movie	瀬川	Before the day's out.	今日中にね	53.6	54.6
+MOV005:16	movie	瀬川	Before the day's out.	今日中にね	53.2	54.6
 MOV005:17	movie	矢代	Okey-dokey, I'll have it done today.	はいはい、今日中に処理します	54.6	57.4
 MOV005:18	movie	マサミツ	So this is where you were, Raizetsu.	こんなところにいたか、ライゼツ	61.3	63.5
 MOV005:19	movie	マサミツ	I have found you at long last.	ようやく探し当てたぞ	63.6	66.2
@@ -110,20 +110,20 @@ MOV006:10	movie	マサミツ	I see you have yet to awaken.	まだ覚醒してい
 MOV006:11	movie	マサミツ	Then I shall have you vanish here and now.	ならば、この場で消滅してもらおう	31.1	34.6
 MOV006:12	movie	宮下	Miyashita here. I was watching our[n]two kids, and some weirdo showed up.	こちら宮下、例の坊やたちを監視していたら変な奴が現れました	35.8	40.4
 MOV006:13	movie	宮下	It looks like they're under attack.	坊やたちは襲われている模様	40.9	43.2
-MOV006:14	movie	瀬川	Where's Shizuku? She was guarding them.	護衛につけていた雫は？	43.4	45.4
+MOV006:14	movie	瀬川	Where's Shizuku? She was guarding them.	護衛につけていた雫は？	43.2	45.7
 MOV006:15	movie	宮下	Goofing off somewhere, I imagine.	どっかでサボっていると思われます	45.7	48.9
 MOV006:16	movie	瀬川	Honestly, that problem child!	まったく、あの問題児が	49.0	51.2
-MOV006:17	movie	瀬川	I'll find Shizuku. Eri,[n]take the Cygnus out.	雫は私が探すから、絵里はシグナスで出て	51.3	53.8
-MOV006:18	movie	瀬川	I'll send Kaname's Suiran[n]and the Librals, too.	要のスイランとリブラル隊も出すわ	53.9	56.3
+MOV006:17	movie	瀬川	I'll find Shizuku. Eri,[n]take the Cygnus out.	雫は私が探すから、絵里はシグナスで出て	51.2	53.9
+MOV006:18	movie	瀬川	I'll send Kaname's Suiran[n]and the Librals.	要のスイランとリブラル隊も出すわ	53.9	56.3
 MOV006:19	movie	宮下	Roger!	了解	56.3	57.6
 MOV006:20	movie	水樹	What have you done!? Natsumi!	なんてことを！ なつみ！	68.5	71.0
 MOV006:21	movie	マサミツ	A Guiner who has yet to[n]awaken is no challenge at all.	まだ覚醒していないガイナーなど、たやすいものだ	71.1	75.0
 MOV006:22	movie	マサミツ	Now, then! I shall absorb you, too!	どれ、お前も取り込んでやろう！	76.6	79.0
-MOV006:23	movie	マサミツ	The wretch is turning into a Guiner!	こいつ、ガイナー化しやがる	93.3	95.3
+MOV006:23	movie	マサミツ	The wretch is turning into a Guiner!	こいつ、ガイナー化しやがる	93.0	95.3
 MOV006:24	movie	マサミツ	Has Raizetsu awakened!?	ライゼツが覚醒したのか	95.3	97.6
 MOV006:25	movie	マサミツ	Curse you, boy!	おのれ、小僧	107.0	109.6
 MOV006:26	movie	矢代	That's far enough, handsome.	そこまでよ、色男さん	110.3	113.2
-MOV006:27	movie	矢代	You're kind of my type, actually.	ちょっと私の好みかな	113.4	115.3
+MOV006:27	movie	矢代	You're kind of my type, actually.	ちょっと私の好みかな	113.3	115.4
 MOV006:28	movie	宮下	What are you saying, Kaname-san!?	何言ってんですか、要さん	115.4	117.8
 MOV006:29	movie	矢代	We'll be taking you on from here.	今度の相手は私たちがするわ	117.9	121.0
 MOV006:30	movie	マサミツ	Rrgh! You there, I leave the rest to you!	くっ、お前たち、後は任せたぞ	121.6	125.2
@@ -138,13 +138,13 @@ MOV007:08	movie	瀬川	and switch to the emergency line.	非常用回線を接�
 MOV007:09	movie	全員	Roger!	了解	32.4	34.0
 MOV008:01	movie	小太郎	So Raizetsu and Zelwied[n]were reborn in this age.	ライゼツとゼルウィードって、この時代に転生してたんだ	4.4	8.4
 MOV008:02	movie	小太郎	I finally found 'em! This is getting good.	やっと見つけたぞ、面白くなってきた	8.7	11.8
-MOV008:03	movie	瀬川	When those two are patched up, take[n]them to Special Police HQ, please.	ああ、その子たちは手当が済んだら特警本部へ運んでちょうだい	23.6	27.2
+MOV008:03	movie	瀬川	When those two are patched up, take[n]them to Special Police HQ, please.	ああ、その子たちは手当が済んだら特警本部へ運んでちょうだい	23.2	27.3
 MOV008:04	movie	特警隊員	Yes, ma'am.	了解しました	27.3	28.6
 MOV008:05	movie	瀬川	Kaname! Eri! Shizuku! We're pulling out.	矢代、絵里、雫、撤収するわよ	32.0	35.4
 MOV008:06	movie	三人	Roger! Roger! Roger!	了解、了解、了解	35.6	38.1
 MOV008:07	movie	瀬川	Why were they after those kids?	なぜ奴らはあの子たちを狙ったのか	38.6	41.3
 MOV008:08	movie	瀬川	It even looked like they were talking.	会話らしきものもしていたらしいし	41.5	43.8
-MOV008:09	movie	瀬川	I just hope this is the[n]clue that cracks the case.	これが解決の糸口になればいいんだけど	44.1	47.0
+MOV008:09	movie	瀬川	I just hope this is the[n]clue that cracks the case.	これが解決の糸口になればいいんだけど	43.8	47.0
 MOV009:01	movie	マサミツ	I shall take the credit for[n]killing Raizetsu before he awakens.	覚醒前にライゼツ抹殺の手柄をいただくとしよう	25.1	29.5
 MOV009:02	movie	相田	This can't be... I don't believe it.	こんなことって、信じられない	47.4	50.0
 MOV009:03	movie	小太郎	It's Guiner Raizetsu, all right.	まさしくガイナー・ライゼツ	52.5	55.1
@@ -159,9 +159,9 @@ MOV009:11	movie	マサミツ	Raizetsu, you wretch![n]All of you, destroy him!	�
 MOV010:01	movie	瀬川	How do you feel? Can you sit up?	どう？ 起きられる？	13.3	15.4
 MOV010:02	movie	水樹	Who are you people?[n]What's going on with me...?	あんたたち何者だ、俺は一体…	17.6	21.6
 MOV010:03	movie	水樹	What happened to me?	どうしちまったんだ？	21.7	23.6
-MOV010:04	movie	瀬川	Sorry, but you're going[n]to cooperate with us...	悪いけど、協力してもらうわよ	23.7	26.1
+MOV010:04	movie	瀬川	Sorry, but you're going[n]to help us out.	悪いけど、協力してもらうわよ	23.7	26.1
 MOV010:05	movie	瀬川	...Shin Mizuki-kun.	水樹慎君	26.2	28.2
-MOV010:06	movie	草加	Aw, jeez, look at the state of this place.	あ〜あ、こんなになっちゃって	28.4	30.7
+MOV010:06	movie	草加	Aw, jeez, look at the state of this place.	あ〜あ、こんなになっちゃって	28.3	31.0
 MOV010:07	movie	水樹	Where am I?	ここはどこなんだ	31.0	33.2
 MOV010:08	movie	矢代	That's quite the sexy look[n]you've got there, sweetie.	なかなかセクシーな格好してるじゃない、坊や	35.5	39.0
 MOV010:09	movie	宮下	With the state things are in out there,[n]cleaning up's going to be rough.	結構、外のあの状態だと後片付けが大変ですね	39.9	44.5
@@ -170,16 +170,16 @@ MOV011:01	movie	相田	Synchro rate is good. Holding at Level 20.	シンクロ�
 MOV011:02	movie	瀬川	We could barely manage 10, and[n]they double it just like that.	せいぜい10が限度だったのに、一気に2倍とはね	4.6	8.8
 MOV011:03	movie	相田	I'd heard the stories, but[n]I never expected this much.	話には聞いていましたが、これほどとは	10.0	13.7
 MOV011:04	movie	瀬川	Something about them is[n]fundamentally different from us.	我々とは根本的に何か違うわね	16.2	19.5
-MOV011:05	movie	放送	Emergency message. Code Zero in progress.	緊急入電、現在コード0が進行中	19.6	22.0
+MOV011:05	movie	放送	Emergency message. Code Zero in progress.	緊急入電、現在コード0が進行中	19.5	22.1
 MOV011:06	movie	放送	Special alert in effect.[n]Deploy at once with C equipment.	特別警戒態勢実施、C装備で至急急行されたし	22.1	26.2
 MOV011:07	movie	瀬川	Shut down the BCS!	BCSを止めて	26.4	28.2
-MOV011:08	movie	矢代	You two, hurry and change into these.	二人は早くこれに着替えて	40.6	42.6
+MOV011:08	movie	矢代	You two, hurry and change into these.	二人は早くこれに着替えて	40.2	42.6
 MOV011:09	movie	矢代	They're inner suits.	インナースーツよ	42.6	43.9
 MOV011:10	movie	矢代	Put them on, then board your own Shells.	それを着て自分のシェルへ搭乗するの	44.0	46.5
-MOV011:11	movie	矢代	There are powerful microwaves[n]inside those things.	あの中は強力なマイクロウェーブが発生してるから	46.7	49.3
+MOV011:11	movie	矢代	There are powerful microwaves[n]inside those things.	あの中は強力なマイクロウェーブが発生してるから	46.5	49.4
 MOV011:12	movie	矢代	These suits are made to block them.	それを遮断する特殊スーツなの	49.4	51.8
 MOV011:13	movie	矢代	Go in without one, and your[n]cells will go all funny.	それを着ないと細胞がおかしくなっちゃうんだからね	52.0	55.2
-MOV011:14	movie	水樹	You want us to ride in[n]something that dangerous!?	そんな危ないものに乗れって言うんですか	55.5	58.2
+MOV011:14	movie	水樹	You want us to ride in[n]something that dangerous!?	そんな危ないものに乗れって言うんですか	55.5	58.6
 MOV011:15	movie	矢代	My, Natsumi-chan! That looks great on you.	あら、なつみちゃん、お似合いよ	59.4	62.0
 MOV011:16	movie	緑川	Ugh, it shows my figure.[n]It's kind of embarrassing...	いや、体の線が出ちゃうから、ちょっと恥ずかしいかな	64.9	69.0
 MOV011:17	movie	水樹	Y'know, this suit isn't half bad.	このスーツ、結構いいかも	72.7	75.4
@@ -193,14 +193,14 @@ MOV013:05	movie	ヤタ	But if they mean to stand in our way,[n]I cannot very wel
 MOV015:01	movie	リブラル隊員	We've found the missing woman.	行方不明の女性を発見	5.4	7.4
 MOV015:02	movie	リブラル隊員	But the enemy's holding her[n]hostage. We can't get close.	しかし敵は女性を人質に取り、うかつに近寄れません	7.4	11.2
 MOV016:01	movie	水樹	H-hello? Hello...? No good, huh?	え、え…ダメか	13.4	17.0
-MOV016:02	movie	水樹	What's that?	なんだ？	18.2	19.1
+MOV016:02	movie	水樹	What's that?	なんだ？	18.1	19.2
 MOV016:03	movie	矢代	Hey, sweetie! Where have[n]you been wandering off to?	こーら坊や！ どこほっつき歩いてんだ？	19.2	22.4
 MOV016:04	movie	矢代	You're a beginner, so you can't[n]stray from the team, okay?	素人なんだから隊とはぐれちゃダメでしょ	22.5	26.0
 MOV016:05	movie	水樹	Oh, Yashiro-san! I'm saved!	あ、矢代さん！ 助かった！	26.5	29.2
-MOV016:06	movie	水樹	I kept calling you,[n]but all I got was static,	呼びかけても雑音しか入らないから	29.5	32.1
+MOV016:06	movie	水樹	I kept calling you,[n]but all I got was static,	呼びかけても雑音しか入らないから	29.3	32.2
 MOV016:07	movie	水樹	so I was scared you'd[n]all crashed and blown up.	みんな落ちて爆発したんじゃないかと心配しちゃいましたよ	32.2	35.7
 MOV016:08	movie	矢代	Radio silence, silly!	バカ、無線封鎖よ	36.1	37.8
-MOV016:09	movie	矢代	Let's hurry and join the captain's group.	早いとこ隊長たちと合流するわよ	37.8	40.0
+MOV016:09	movie	矢代	Let's hurry and join the captain's group.	早いとこ隊長たちと合流するわよ	37.8	40.1
 MOV016:10	movie	矢代	Stay close to me now.	ちゃんとついて来なさい	40.1	42.4
 MOV017:01	movie	瀬川	Has anyone confirmed[n]where the other one is?	もう一名の行方は確認できたの？	15.4	18.2
 MOV017:02	movie	相田	No. We're searching the area[n]now, but nothing so far.	いえ、現在周辺を捜索してますが、いまだ確認できず	18.3	22.9
@@ -224,9 +224,9 @@ MOV018:05	movie	瀬川	The scene is a Maritime[n]Self-Defense Force base.	現場
 MOV018:06	movie	瀬川	The Ground Force's Dabail Armored[n]Troopers are already deployed.	陸自の機甲兵ダバイルがすでに展開しているわ	50.6	54.5
 MOV018:07	movie	瀬川	We're here because the Defense[n]Agency did ask us to come.	一応、防衛庁から出動要請があったので出たけど	54.7	59.0
 MOV018:08	movie	瀬川	This time it's a base, so we'll be[n]working with the Armored Troopers.	今回は基地が現場だから機甲兵との共同作戦になるけど	59.1	63.5
-MOV018:09	movie	瀬川	Don't push yourselves, all right?	無理はしないでね	63.5	65.4
+MOV018:09	movie	瀬川	Don't push yourselves, all right?	無理はしないでね	63.5	65.5
 MOV018:10	movie	水樹	Roger!	了解	65.5	67.2
-MOV019:01	movie	グローベックス	Heh heh! And how are we all[n]today, ladies and gentlemen?	へへ、ご機嫌いかがかな、諸君	5.1	8.2
+MOV019:01	movie	グローベックス	Heh heh! And how are we all[n]today, ladies and gentlemen?	へへ、ご機嫌いかがかな、諸君	5.1	8.6
 MOV019:02	movie	草加	Hey, who's that guy?	おい、なんだあいつ	11.1	12.6
 MOV019:03	movie	グローベックス	My name is Grobex!	わしの名はグローベックス	12.7	14.7
 MOV019:04	movie	グローベックス	The greatest, most brilliant[n]scientist of the century!	今世紀最大にして最高の天才科学者じゃ	14.8	19.0
@@ -236,15 +236,15 @@ MOV019:07	movie	宮下	"Grobex"? What a weird name.	グローベックスだっ�
 MOV019:08	movie	矢代	He's not my type.	私のタイプじゃないわね	26.8	29.0
 MOV019:09	movie	グローベックス	Next time, I promise to show you[n]all some truly magnificent results!	この次は、諸君らに素晴らしい研究成果をお見せすると約束しよう	29.3	35.0
 MOV019:10	movie	水樹	What IS that?	あれはなんだ？	49.1	50.9
-MOV019:11	movie	瀬川	The bodies of Armored Troopers...[n]So they were developing a new model here.	機甲兵の素体…ここで新型の開発をしていたの	50.9	55.1
+MOV019:11	movie	瀬川	The bodies of Armored Troopers...[n]So they were developing a new model here.	機甲兵の素体…ここで新型の開発をしていたの	50.9	55.6
 MOV019:12	movie	須田	I knew nothing of it either, this[n]business of a new Armored Trooper.	私も知らんさ、新型の機甲兵の開発のことなんざ	64.8	69.6
-MOV019:13	movie	須田	I will ask the Defense Agency to disclose[n]everything, for what it is worth,	防衛庁に全ての情報公開を一応要請してはみるが	69.7	74.1
+MOV019:13	movie	須田	I will ask the Defense Agency to disclose[n]everything, for what it is worth,	防衛庁に全ての情報公開を一応要請してはみるが	69.6	74.1
 MOV019:14	movie	須田	but do not get your hopes up.	期待しない方がいいだろう	74.1	76.3
-MOV019:15	movie	須田	You would learn more[n]through your own channels.	君のルートで調べたほうが早いぞ	76.6	79.0
-MOV019:16	movie	瀬川	If you don't know, Superintendent[n]Suda, then that's fine.	須田警視が知らなければ、それで結構です	79.0	82.3
+MOV019:15	movie	須田	You would learn more[n]through your own channels.	君のルートで調べたほうが早いぞ	76.3	79.0
+MOV019:16	movie	瀬川	If you don't know, Superintendent[n]Suda, then that's fine.	須田警視が知らなければ、それで結構です	79.0	82.5
 MOV019:17	movie	瀬川	It's just a pity. Had you told[n]us, we could have taken steps.	教えていただけたら対策も講じられたのに、残念です	82.5	86.6
 MOV020:01	movie	苗場	I just can't do it the way Eri-san does.	やっぱりエリさんみたいにはいかないわ	13.9	17.4
-MOV020:02	movie	水樹	Naeba-san.	苗場さん	23.3	24.2
+MOV020:02	movie	水樹	Naeba-san.	苗場さん	23.1	24.2
 MOV020:03	movie	苗場	Oh, Shin-kun!	あら、慎君	24.2	26.2
 MOV021:01	movie	瀬川	First of all, as I think you all know,	まず、みんな知っていると思うけど	22.6	26.6
 MOV021:02	movie	瀬川	this is Nanami Naeba-san,[n]who joins our operations today.	今日から作戦に参加してもらう苗場菜々美さんです	26.7	30.1
@@ -254,9 +254,9 @@ MOV021:05	movie	苗場	I'll do my very best. It's[n]nice to be working with you!
 MOV021:06	movie	全員	Nice to meet you!	よろしく	40.4	42.0
 MOV021:07	movie	瀬川	Now, let me brief you on today's mission.	では、今回の出動内容を説明します	44.2	47.3
 MOV021:08	movie	瀬川	An automated train has been hijacked[n]inside the Tokyo Bay Tunnel.	東京湾横断トンネル内で無人電車がジャックされました	47.8	51.7
-MOV021:09	movie	瀬川	A special forces team went in to take a[n]look, but we've lost contact with them.	特殊部隊が様子を見に行ったんだけど、連絡が途絶えてしまった	51.8	55.7
+MOV021:09	movie	瀬川	A special forces team went in to look,[n]but we've lost contact with them.	特殊部隊が様子を見に行ったんだけど、連絡が途絶えてしまった	51.7	55.8
 MOV021:10	movie	瀬川	And that's where we come in.	そこで私たちの出番ってわけなんだけど	55.8	58.0
-MOV021:11	movie	瀬川	The air purification system is wrecked,[n]so there's not a moment to lose.	空気清浄システムが破壊されて、一刻の猶予もありません	58.1	62.0
+MOV021:11	movie	瀬川	The air purification system is wrecked,[n]so there's not a moment to lose.	空気清浄システムが破壊されて、一刻の猶予もありません	58.0	62.0
 MOV021:12	movie	瀬川	We won't know what's in there until[n]we go, so please be very careful.	何があるかは行ってみないことには分からないから、十分に注意してください	62.0	66.6
 MOV022:01	movie	水樹	Captain, can you hear me?	隊長、聞こえますか？	3.3	5.3
 MOV022:02	movie	瀬川	I hear you. Keep going,[n]and get closer, nice and slow.	聞こえるわ、そのままゆっくり近づいてみて	5.4	9.2
@@ -272,9 +272,9 @@ MOV022:11	movie	緑川	Why...?	なんで	68.4	70.0
 MOV022:12	movie	水樹	Looks like it's absorbed[n]some of the passengers.	何人か乗客が取り込まれちまったらしい	77.6	81.0
 MOV023:01	movie	小太郎	Raizetsu! Zelwied!	ライゼツ！ ゼルウィード！	6.8	9.4
 MOV023:02	movie	水樹	Kotaro... I'm...	小太郎、俺は…	10.3	12.6
-MOV023:03	movie	小太郎	You'd better get some rest for now.	今はゆっくり休んだ方がいいよ	12.7	14.6
+MOV023:03	movie	小太郎	You'd better get some rest for now.	今はゆっくり休んだ方がいいよ	12.6	14.6
 MOV023:04	movie	瀬川	He's right. It's only natural[n]you're confused. You need time.	そう、混乱するのも無理ないわ、時間が必要よ	14.6	18.5
-MOV023:05	movie	水樹	Captain, did you know what[n]I really was from the start?	隊長は俺の正体を最初から知っていたんですか？	18.8	21.9
+MOV023:05	movie	水樹	Captain, did you know what[n]I really was from the start?	隊長は俺の正体を最初から知っていたんですか？	18.6	22.1
 MOV023:06	movie	瀬川	I wasn't certain it was you.	あなたがという確信はなかったけど	22.1	24.2
 MOV023:07	movie	瀬川	But I knew that something[n]like that existed.	そういったものが存在することは知っていたわ	24.2	27.2
 MOV023:08	movie	水樹	I'm... Raizetsu...	俺は、ライゼツ…	27.4	30.4
@@ -284,18 +284,18 @@ MOV024:01	movie	宇宙船	DEFENSE SHIELD DEPLOYED.	ディフェンスシール�
 MOV024:02	movie	宇宙船	THIS SHIP WILL NOW BEGIN[n]ITS DESCENT TO EARTH.	本艦はこれより地球への降下を開始します	7.8	11.1
 MOV024:03	movie	ゼルウィード	It's almost time, Raizetsu.	いよいよね、ライゼツ	11.4	13.5
 MOV024:04	movie	ライゼツ	Yeah... We're finally here.	ああ、やっと着いたよ	13.6	16.2
-MOV024:05	movie	水樹	Those dreams I kept having weren't dreams.	今までの夢は、夢じゃない	17.9	20.2
-MOV024:06	movie	水樹	They're memories of a past life.	前世の記憶だ	20.3	22.1
+MOV024:05	movie	水樹	Those dreams I kept having weren't dreams.	今までの夢は、夢じゃない	17.6	20.3
+MOV024:06	movie	水樹	They're memories of a past life.	前世の記憶だ	20.3	22.2
 MOV024:07	movie	水樹	Can this stuff really happen?	こんなのって、ありなのか	22.2	23.8
 MOV024:08	movie	相田	It sure can.	大ありよね	23.8	25.8
 MOV024:09	movie	水樹	Waaagh! A-Aida-san!?	ああ、相田さん！？	29.8	31.8
 MOV024:10	movie	水樹	What are you doing in my bed!?	なんで俺のベッドに入ってるんですか	33.0	36.1
-MOV024:11	movie	相田	Oh, I had something to ask,[n]so I came to get you.	いや、ちょっと聞きたいことがあって呼びに来たんだけど	36.4	39.1
-MOV024:12	movie	相田	You were having a nightmare,[n]so I waited it out.	なんかうなされてたから、落ち着くのを待ってたのよ	39.1	41.9
+MOV024:11	movie	相田	Oh, I had something to ask,[n]so I came to get you.	いや、ちょっと聞きたいことがあって呼びに来たんだけど	36.1	39.1
+MOV024:12	movie	相田	You were having a nightmare,[n]so I waited it out.	なんかうなされてたから、落ち着くのを待ってたのよ	39.1	42.0
 MOV024:13	movie	水樹	Couldn't you wait like a normal person?	だったら普通にしててくださいよ	42.0	44.4
 MOV024:14	movie	水樹	You didn't have to lie down next to me!	添い寝なんてしなくてもいいじゃないですか	44.5	47.0
 MOV024:15	movie	相田	You love it. You're just shy.	嬉しいくせに、テレ屋さんね	47.1	49.4
-MOV024:16	movie	相田	You have a grown woman like me right[n]here in bed with you, don't you?	こんな大人の女性が一つのベッドに入ってるんじゃない	49.5	53.2
+MOV024:16	movie	相田	You have a grown woman like me right[n]here in bed with you, don't you?	こんな大人の女性が一つのベッドに入ってるんじゃない	49.4	53.6
 MOV024:17	movie	水樹	Well, yeah, I guess...	確かにそうですけど	53.6	54.9
 MOV024:18	movie	水樹	N-no way! I'm still in high school!	だ、だめですよ、俺はまだ高校生なんですから	54.9	58.4
 MOV024:19	movie	相田	This is where a TV hero drops[n]a smooth pickup line, you know.	テレビのヒーローはこんな時、かっこいい口説き文句を決めるものよ	58.6	63.6
@@ -304,7 +304,7 @@ MOV024:21	movie	相田	Oh, all right. Get dressed, then come[n]to the conference
 MOV024:22	movie	小太郎	You're pathetic, Shin.	だらしないね、慎	83.5	85.3
 MOV024:23	movie	水樹	Kotaro! You were listening[n]in, weren't you!?	小太郎！ お前、盗み聞きしてやがったな！	85.3	88.4
 MOV024:24	movie	水樹	Sheesh, every last one of 'em!	まったく、どいつもこいつもよ	89.0	92.0
-MOV025:01	movie	瀬川	Oh, for heaven's sake, why am I out[n]running alone in the middle of the night?	あーもう、なんでこんな夜中に一人で走らなきゃなんないのよ	5.5	9.6
+MOV025:01	movie	瀬川	Oh, for heaven's sake, why am I out[n]running alone in the middle of the night?	あーもう、なんでこんな夜中に一人で走らなきゃなんないのよ	5.5	10.4
 MOV025:02	movie	瀬川	Excuse me. I seem to be interrupting.	ごめんなさい、お邪魔みたいね	13.3	15.8
 MOV025:03	movie	ヤタ	What a nuisance you are!	手間をかけさせる！	26.0	28.2
 MOV025:04	movie	ヤタ	Stalling, trusting in[n]your friends to come?	仲間を信じて時間稼ぎか	28.9	31.5
@@ -338,7 +338,7 @@ MOV027:08	movie	モリマサ	You haven't changed a bit, Raizetsu.	相変わら�
 MOV027:09	movie	ライゼツ	Juri and Morimasa...	ジュリとモリマサか	57.4	58.8
 MOV027:10	movie	モリマサ	The very same.	いかにも	58.8	61.0
 MOV027:11	movie	モリマサ	"First Masamitsu and now even[n]Yata!" Nah, I won't say that.	マサミツに続きヤタまでも葬るとは、なんて言わないさ	61.0	64.6
-MOV027:12	movie	モリマサ	That's about all those[n]two ever had in 'em.	所詮あいつらの力なんてこんなもの	64.7	67.0
+MOV027:12	movie	モリマサ	That's about all those[n]two ever had in 'em.	所詮あいつらの力なんてこんなもの	64.6	67.0
 MOV027:13	movie	モリマサ	But me, I'm different.	だが俺は違う	67.0	68.8
 MOV027:14	movie	ジュリ	Take care the humans do not trip you up.[n]They are less to be trusted than ever.	人間に足をすくわれないことね、奴らは前よりも信用できないわ	68.8	73.8
 MOV027:15	movie	モリマサ	Take a look inside those humanoid machines[n]you use. You'll find something fun.	お前らの使っている人型の機械を調べてみるがいい、面白いことがわかるぞ	73.8	79.3
@@ -347,18 +347,18 @@ MOV027:17	movie	モリマサ	She's got serious power. Didn't[n]think there were 
 MOV027:18	movie	ジュリ	Well, until we meet again.	じゃ、またお会いしましょう	87.6	90.4
 MOV027:19	movie	緑川	Shin!	慎！	92.3	93.8
 MOV028:01	movie	相田	Captain, are you all right?	隊長、ご無事ですか？	6.4	8.8
-MOV028:02	movie	瀬川	Coming all the way out here...[n]You people are hopeless.	こんな所まで来て、しょうがない人たちね	9.0	11.9
+MOV028:02	movie	瀬川	Coming all the way out here...[n]You people are hopeless.	こんな所まで来て、しょうがない人たちね	8.8	12.0
 MOV028:03	movie	瀬川	Thank you, Hibiki.	ありがとう、ひびき	12.0	13.6
 MOV028:04	movie	宮下	You're so cold, Captain,[n]leaving us behind.	水臭いですよ、置いてくなんて	13.7	16.7
 MOV028:05	movie	草加	Yer such a klutz, ya only get in the way.	ドジだから足手まといになるんだよ、お前は	16.8	19.3
 MOV028:06	movie	宮下	Hey! And after I came all this way!	何よ、せっかく来たってのに	19.4	22.0
 MOV028:07	movie	宮下	Grr! I'll get you for that! Take this!	くそっ、こうしてやる！	22.1	24.5
 MOV028:08	movie	草加	Whoa! Cut it out, Eri!	うわあ、やめろ絵里！	24.6	27.4
-MOV028:09	movie	苗場	Um, everyone? The Ground Force people[n]are angry. Let's get out of here!	ちょっと皆さん、陸自さんたちが怒ってます、早く逃げましょう	28.7	32.7
-MOV028:10	movie	師団長	I wondered what rats had gotten in.[n]So it's the monster-hunting team.	どこのネズミかと思ったら、妖怪退治チームかい	33.0	36.6
+MOV028:09	movie	苗場	Um, everyone? The Ground Force people[n]are angry. Let's get out of here!	ちょっと皆さん、陸自さんたちが怒ってます、早く逃げましょう	28.5	33.0
+MOV028:10	movie	師団長	I wondered what rats had gotten in.[n]So it's the monster-hunting team.	どこのネズミかと思ったら、妖怪退治チームかい	33.0	36.8
 MOV028:11	movie	師団長	I can't very well let you leave like this.	このまま帰すわけにはいかんな	36.8	39.4
 MOV028:12	movie	師団長	Hand back the data you stole.	盗んだデータを返してもらおうか	42.9	44.7
-MOV028:13	movie	師団長	Disarm and surrender,[n]and we'll leave it there.	武装を解除して投降すればよし	44.7	47.0
+MOV028:13	movie	師団長	Lay down your arms[n]and surrender.	武装を解除して投降すればよし	44.7	47.0
 MOV028:14	movie	師団長	If not, we open fire.	さもなくば攻撃を開始する	47.0	49.2
 MOV028:15	movie	草加	Captain, let's just clobber 'em!	隊長、やっちゃいましょう	49.4	51.5
 MOV028:16	movie	矢代	This old guy is the type I can't stand.	このおじさん、私の嫌いなタイプ	51.6	54.4
@@ -373,7 +373,7 @@ MOV029:01	movie	師団長	I will never let you[n]walk away with that data!	あ�
 MOV029:02	movie	モリマサ	See, this is why you can't let[n]your guard down around humans.	これだから人間ってやつは気を許せねえんだ	13.3	16.9
 MOV029:03	movie	水樹	Morimasa!	モリマサ！	19.0	20.5
 MOV029:04	movie	瀬川	Why did you save us?	なんで私たちを助けたの	20.5	23.2
-MOV029:05	movie	モリマサ	I've taken a liking to[n]the lady over there.	そこにいるレディーが気に入ってね	23.4	25.8
+MOV029:05	movie	モリマサ	I've taken a liking to[n]the lady over there.	そこにいるレディーが気に入ってね	23.2	25.9
 MOV029:06	movie	モリマサ	I've come to request the[n]pleasure of her company.	ぜひとも一緒に来ていただきたく参上いたしました	25.9	29.6
 MOV029:07	movie	瀬川	Why me...?	なぜ私を…	30.9	33.6
 MOV029:08	movie	モリマサ	Ha ha ha ha! Oh,[n]my apologies, my apologies.	はっはっはっはっ、こりゃ失敬、失敬	42.7	46.2
@@ -382,16 +382,16 @@ MOV029:10	movie	緑川	What IS that thing!?	なんなのよ、あれ	54.5	56.8
 MOV029:11	movie	草加	Oh, hell! That jolt just now cut[n]the power, and the lock's come off!	やっべぇ！ 今のショックで電源が切断されてロックが外れたんだ！	57.6	62.8
 MOV029:12	movie	瀬川	That's...!	それは…	71.9	73.4
 MOV029:13	movie	水樹	Captain!	隊長！	74.6	76.0
-MOV029:14	movie	瀬川	Even your vocal cords have[n]changed, so you can't speak...	声帯も変化して、言葉が出せない…	76.3	79.2
+MOV029:14	movie	瀬川	Even your vocal cords have[n]changed, so you can't speak...	声帯も変化して、言葉が出せない…	76.0	79.2
 MOV029:15	movie	瀬川	I always felt you were alive...	生きているとは思っていたけど	79.2	81.4
 MOV029:16	movie	瀬川	But I was too scared[n]to go looking for you.	探すのが怖くて探せなかった	81.5	84.6
 MOV029:17	movie	瀬川	I'm sorry... You still have[n]your memories, don't you?	ごめんなさい、まだ記憶があるのね	87.5	91.6
 MOV029:18	movie	緑川	Aida-san, what's wrong with the captain?	相田さん、隊長どうしたんでしょうか	92.3	96.0
 MOV029:19	movie	相田	Yashiro, did the captain[n]ever say anything about this?	矢代、隊長このこと何か言ってなかった？	97.5	101.0
 MOV029:20	movie	矢代	I think they're the[n]Fujino Armored Corps...	確か、富士野の機甲兵団	102.8	105.4
-MOV029:21	movie	矢代	the ones who fled the country after[n]that failed coup four years ago.	4年前のクーデター未遂で国外へ逃げた	105.4	109.2
-MOV029:22	movie	相田	Right. I'd heard rumors,[n]but I never imagined this.	そう、噂には聞いていたけど、こんなことになってたなんて	111.8	114.7
-MOV029:23	movie	相田	And the captain of the Fujino[n]Armored Corps' 4th Squad	富士野の機甲兵団4番隊隊長は	114.7	117.3
+MOV029:21	movie	矢代	the ones who fled the country after[n]that failed coup four years ago.	4年前のクーデター未遂で国外へ逃げた	105.4	109.7
+MOV029:22	movie	相田	Right. I'd heard rumors,[n]but I never imagined this.	そう、噂には聞いていたけど、こんなことになってたなんて	111.5	114.7
+MOV029:23	movie	相田	And the Fujino Armored Corps'[n]4th Squad captain	富士野の機甲兵団4番隊隊長は	114.7	117.3
 MOV029:24	movie	相田	was named Eiji Segawa, wasn't he?	瀬川英二っていう名前だったわね	117.3	119.8
 MOV029:25	movie	水樹	You don't mean...	まさか	121.8	123.6
 MOV029:26	movie	矢代	Her husband, maybe.	旦那、かもね	124.1	126.0
@@ -410,8 +410,8 @@ MOV035:05	movie	瀬川	There's a whole story[n]behind it. Sorry, everyone.	い�
 MOV035:06	movie	須田	Bwa-ha-ha-ha! No need to worry!	ぶはははは、心配無用	20.6	23.3
 MOV035:07	movie	須田	A real go-getter is on her way[n]to take over from Segawa-kun!	瀬川君の後任として、やり手の彼女がやってくることになっておるのだ	23.3	28.9
 MOV035:08	movie	緑川	And then a third Guiner shows up,	次は第三のガイナーも現れるわ	29.4	31.5
-MOV035:09	movie	緑川	we go and wreck the city of Kyoto,	京都の街は壊しちゃうわ	31.5	33.2
-MOV035:10	movie	緑川	we've got to storm the[n]enemy's home base...	敵の本拠地を強襲しなきゃいけないわで	33.2	35.4
+MOV035:09	movie	緑川	we wreck the city of Kyoto,	京都の街は壊しちゃうわ	31.5	33.2
+MOV035:10	movie	緑川	and we have to storm[n]the enemy's HQ...	敵の本拠地を強襲しなきゃいけないわで	33.2	35.4
 MOV035:11	movie	緑川	We're going to be so busy! Honestly!	大忙しなんだから、まったくもう	35.4	38.4
 MOV035:12	movie	苗場	And I'll be in the thick[n]of it this time, too!	今度は私も活躍するぞ	39.5	42.9
 MOV035:13	movie	全員	Next time: Back Guiner, The[n]Heroes Reborn, Soaring Chapter!	次回、バックガイナー、よみがえる勇者たち、飛翔編	44.4	48.7

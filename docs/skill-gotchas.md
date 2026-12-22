@@ -35,3 +35,4 @@ One line each: the skill file it belongs in, then the fact.
 - references/translation.md: `batches.py` reads every `.tsv` in `script/` as script text; lists such as waivers need another extension (`script/glossary_ok.txt`).
 - references/translation.md, story pass: every `## ` heading of the synopsis becomes a chapter file, so "Who is who" and "Late reveals" must be `###`.
 - references/translation.md, voiced FMV: whisper on whole movies loses lines under music; cutting 15 s clips around each gap (`highpass=f=120,dynaudnorm`) and a second pass with VAD recovered most. An `--initial_prompt` of names is echoed back as text on short clips.
+- references/translation.md, voiced FMV: `ffmpeg -ss` on PS1 `.str` files lands up to 2 frames off, so measure frame ranges by index (`select=eq(n\,N)`, no `-ss`) and preview the frame before the first and after the last.

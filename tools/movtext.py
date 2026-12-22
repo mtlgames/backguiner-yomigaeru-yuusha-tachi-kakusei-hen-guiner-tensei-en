@@ -6,9 +6,14 @@ The movies are not re-encoded: the engine changes the decoded picture before it 
 card is a grey mask to draw over rows it has first cleared, and the credits are text in the game's own font. Run
 tools/movies.py and tools/credits.py first (the previews need the original frames).
 
-cards.tsv: `clear` = screen rows to clear, `place` = middle, right or scroll (x at the first frame, pixels a frame),
-`baseline` = row the letters of the first line stand on, 34 rows to the next. The caption of MOV014 lies over the sky:
-its rows are filled from the rows above and below instead of with black.
+cards.tsv, frames counted from 0 (15 a second), measured on fully decoded movies:
+  first, last  every frame with Japanese lettering on it, however faint
+  clear        screen rows to clear; `fill` = black, or blend (from the row above to the row below: sky, or the blur of
+               the English line above)
+  black        frames where the whole screen is cleared to black (larger lettering, cross-dissolves), or -
+  fade         frame:percent points for the strength of the English, straight lines between them
+  place        middle, right or scroll (x at the first frame, pixels a frame)
+  baseline     row the letters of the first line stand on, 34 rows to the next
 credits.tsv: `row` = middle row of the line in the strip of tools/credits.py; `pair` = role | name, in two columns.
 """
 import subprocess
@@ -56,28 +61,83 @@ def mask(row: dict[str, str]) -> tuple[Image.Image, int]:
     return small, int(numbers[0]) if numbers else 0
 
 
-def frame(movie: str, number: int) -> Image.Image:
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-ss", f"{number / 15:.3f}", "-i", str(MOV / f"{movie}.str"), "-frames:v",
-                          "1", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True,
+def frames(movie: str, numbers: list[int]) -> dict[int, Image.Image]:
+    """These frames, counted while decoding from the start: seeking (-ss) lands up to 2 frames off in these files."""
+    want = sorted(set(numbers))
+    pick = "+".join(f"eq(n,{n})" for n in want)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(MOV / f"{movie}.str"), "-vf", f"select='{pick}'", "-fps_mode",
+                          "passthrough", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True,
                          stdin=subprocess.DEVNULL).stdout
-    return Image.frombytes("RGB", (W, H), raw)
+    size = W * H * 3
+    if len(raw) != size * len(want):
+        raise ValueError(f"{movie}: {len(raw) // size} frames decoded, {len(want)} wanted")
+    return {n: Image.frombytes("RGB", (W, H), raw[k * size:(k + 1) * size]) for k, n in enumerate(want)}
 
 
-def on_frame(row: dict[str, str], ink: Image.Image, number: int) -> Image.Image:
-    im = frame(row["id"].split(":")[0], number)
+def cards() -> list[dict[str, str]]:
+    """cards.tsv, its frame numbers checked against each other."""
+    rows = table("cards.tsv")
+    for r in rows:
+        first, last = int(r["first"]), int(r["last"])
+        at = [n for n, _ in fade_points(r)]
+        if first > last or r["fill"] not in ("black", "blend") or at != sorted(set(at)) or not first - 1 <= at[0] <= at[-1] <= last + 1:
+            raise ValueError(f"{r['id']}: bad first, last, fill or fade")
+        if any(not first <= a <= b <= last for a, b in black_spans(r)):
+            raise ValueError(f"{r['id']}: black frames outside first-last")
+    return rows
+
+
+def fade_points(row: dict[str, str]) -> list[tuple[int, int]]:
+    return [tuple(map(int, p.split(":"))) for p in row["fade"].split()]
+
+
+def black_spans(row: dict[str, str]) -> list[tuple[int, int]]:
+    return [tuple(map(int, p.split("-"))) for p in row["black"].split()] if row["black"] != "-" else []
+
+
+def strength(row: dict[str, str], number: int) -> float:
+    """How strong the English is in this frame, 0 to 1."""
+    points = fade_points(row)
+    if number <= points[0][0]:
+        return points[0][1] / 100
+    for (a, p), (b, q) in zip(points, points[1:]):
+        if number <= b:
+            return (p + (q - p) * (number - a) / (b - a)) / 100
+    return points[-1][1] / 100
+
+
+def on_frame(row: dict[str, str], ink: Image.Image, im: Image.Image, number: int) -> Image.Image:
+    """The movie's frame `im` as the engine should show it; unchanged outside first-last."""
+    im = im.copy()
+    first = int(row["first"])
+    if not first <= number <= int(row["last"]):
+        return im
     top, bottom = map(int, row["clear"].split("-"))
     place, *numbers = row["place"].split()
-    if place != "scroll":
+    if any(a <= number <= b for a, b in black_spans(row)):
+        im.paste((0, 0, 0), (0, 0, W, H))
+    elif row["fill"] == "black":
         im.paste((0, 0, 0), (0, top, W, bottom + 1))
-        im.paste((248, 208, 32) if place == "right" else (240, 240, 240), (0, top), ink)
+    else:
+        above, below = im.crop((0, top - 1, W, top)), im.crop((0, bottom + 1, W, bottom + 2))
+        for y in range(top, bottom + 1):
+            im.paste(Image.blend(above, below, (y - top + 1) / (bottom - top + 2)), (0, y))
+    k = strength(row, number)
+    faded = lambda m: m.point(lambda v: round(v * k))  # noqa: E731
+    if place != "scroll":
+        im.paste((248, 208, 32) if place == "right" else (240, 240, 240), (0, top), faded(ink))
         return im
-    above, below = im.crop((0, top - 1, W, top)), im.crop((0, bottom + 1, W, bottom + 2))
-    for y in range(top, bottom + 1):
-        im.paste(Image.blend(above, below, (y - top + 1) / (bottom - top + 2)), (0, y))
-    x = round(int(numbers[0]) - float(numbers[1]) * (number - int(row["first"])))
-    im.paste((112, 48, 168), (x, top), ink.filter(ImageFilter.MaxFilter(3)))
-    im.paste((248, 240, 255), (x, top), ink)
+    x = round(int(numbers[0]) - float(numbers[1]) * (number - first))
+    im.paste((112, 48, 168), (x, top), faded(ink.filter(ImageFilter.MaxFilter(3))))
+    im.paste((248, 240, 255), (x, top), faded(ink))
     return im
+
+
+def edges(row: dict[str, str]) -> list[int]:
+    """The frames to look at: the first and last with one more on either side, the middle, the fade's own points."""
+    first, last = int(row["first"]), int(row["last"])
+    near = {n + d for n in (first, last) for d in (-1, 0, 1)}
+    return sorted(near | {(first + last) // 2} | {n for n, _ in fade_points(row) if first <= n <= last})
 
 
 def write(im: Image.Image, x: int, y: int, text: str, colour: tuple[int, int, int], glyphs: dict) -> None:
@@ -116,15 +176,17 @@ def credits(movie: str, rows: list[dict[str, str]], glyphs: dict) -> Image.Image
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     WORK.mkdir(parents=True, exist_ok=True)
-    shots = []
-    for row in table("cards.tsv"):
+    rows = cards()
+    decoded = {m: frames(m, [n for r in rows if r["id"].startswith(m) for n in edges(r)]) for m in {r["id"].split(":")[0] for r in rows}}
+    across, tall = max(len(edges(r)) for r in rows), H + 12
+    sheet = Image.new("RGB", ((W + 4) * across, tall * len(rows)), (0, 90, 0))  # a card a row, on its edge frames
+    for y, row in enumerate(rows):
         ink, _x = mask(row)
         ink.save(OUT / f"{row['id'].replace(':', '_')}.png")
-        first, last = int(row["first"]), int(row["last"])
-        shots += [on_frame(row, ink, n) for n in ([first + 4, (first + last) // 2, last - 25] if "scroll" in row["place"] else [(first + last) // 2])]
-    sheet = Image.new("RGB", (W * 3, H * ((len(shots) + 2) // 3)))
-    for n, im in enumerate(shots):
-        sheet.paste(im, (n % 3 * W, n // 3 * H))
+        for x, n in enumerate(edges(row)):
+            sheet.paste(on_frame(row, ink, decoded[row["id"].split(":")[0]][n], n), (x * (W + 4), y * tall + 12))
+            inside = int(row["first"]) <= n <= int(row["last"])
+            ImageDraw.Draw(sheet).text((x * (W + 4), y * tall), f"{row['id']} frame {n}{'' if inside else ' (original)'}", (255, 255, 0))
     sheet.save(WORK / "movie_cards.png")
     rows, glyphs = table("credits.tsv"), font.glyphs()
     for movie in ("MOV031", "MOV032"):

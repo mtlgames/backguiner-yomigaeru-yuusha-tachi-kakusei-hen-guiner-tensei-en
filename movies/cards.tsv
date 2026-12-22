@@ -1,8 +1,8 @@
-id	graphic	first	last	clear	face	size	place	baseline	en	jp
-MOV001:c1	G13	516	587	138-160	LiberationSans-Bold	12	middle	153	(Studio Hercules)	（スタジオへらくれす）
-MOV001:c2	G13	652	724	139-161	LiberationSans-Bold	12	middle	154	(Jizo Studio)	（地蔵スタジオ）
-MOV001:c3	G13	952	1023	139-161	LiberationSans-Bold	12	middle	154	(Audio Tanaka)	（AUDIO・タナカ）
-MOV014:c1	G14	75	193	196-224	LiberationSans-Bold	18	scroll 50 4.2	216	Mobile Unit Transport Galderant RE-99	特機隊専用輸送機 ガルデラント RE-99
-MOV035:c1	G20	46	68	90-145	LiberationSans-Bold	44	middle	134	Next Time	次回予告
-MOV035:c2	G16	731	789	58-162	LiberationSans-Bold	23	middle	94	Soaring Chapter[n]"Battlefield of Betrayal"	飛翔編[n]「うらぎりの戦場」
-MOV035:c3	G17	1365	1424	174-225	AbrilFatface-Regular	26	right	210	To Be Continued	つづく
+id	graphic	first	last	clear	fill	black	fade	face	size	place	baseline	en	jp
+MOV001:c1	G13	516	591	138-165	blend	-	577:100 581:45 591:0	LiberationSans-Bold	12	middle	153	(Studio Hercules)	（スタジオへらくれす）
+MOV001:c2	G13	652	726	139-168	blend	-	713:100 721:40 726:0	LiberationSans-Bold	12	middle	154	(Jizo Studio)	（地蔵スタジオ）
+MOV001:c3	G13	952	1026	138-165	blend	-	1013:100 1018:40 1026:0	LiberationSans-Bold	12	middle	154	(Audio Tanaka)	（AUDIO・タナカ）
+MOV014:c1	G14	81	200	196-224	blend	-	194:100 201:0	LiberationSans-Bold	18	scroll 36 3.0	216	Mobile Unit Transport Galderant RE-99	特機隊専用輸送機 ガルデラント RE-99
+MOV035:c1	G20	45	70	90-145	black	45-46 68-70	45:0 46:100 67:100 71:0	LiberationSans-Bold	44	middle	134	Next Time	次回予告
+MOV035:c2	G16	727	789	58-162	black	727-731	726:0 732:100	LiberationSans-Bold	23	middle	94	Soaring Chapter[n]"Battlefield of Betrayal"	飛翔編[n]「うらぎりの戦場」
+MOV035:c3	G17	1357	1396	170-225	black	-	1393:100 1397:0	AbrilFatface-Regular	26	right	210	To Be Continued	つづく
