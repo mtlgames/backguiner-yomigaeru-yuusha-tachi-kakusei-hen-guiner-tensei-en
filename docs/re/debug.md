@@ -18,6 +18,8 @@
 | `tools/debug/stress.py` | saves with extreme values (every pilot and unit name, full levels and HP, low HP, a full card) and their menus, both builds |
 | `tools/debug/qasheets.py` | review sheets, English beside the original, from the shots of the tour |
 | `tools/debug/cover.py` | which translated strings no scene or viewer page drew; `docs/text_unshown.tsv` waives with a reason |
+| `tools/debug/cheat.lua` | agent playtests (`docs/playtester-brief.md`): the player's units don't lose HP, enemies have 1 HP |
+| `tools/debug/swap.lua` | changes the disc at the "insert Disc 2" prompt: lid open, other image, lid closed |
 | `tools/phase8.py` | the phase-8 check: all of these are newer than the build, verdicts, coverage, centring, story, smoke |
 
 ### QA tour
@@ -110,8 +112,14 @@ One 8 KB block per save, `BISLPS-01217BG00` up; 0x200 header and icons, then:
 | 1580 | checksum of 200-157F |
 
 Checksum (8002DB74): sum of each byte times (the byte before it + 1, low 8 bits), low 16 bits. A wrong one keeps the save
-from loading. A save made at "stage cleared" (turn 1000) goes on with the next stage's story, so `stage=N turn=1000`
-starts any chapter.
+from loading. A save made at "stage cleared" (turn 1000) goes on with the story after that stage. `stage=N turn=-1`
+("Opening" in the list) starts chapter N at its first scene: what the playtests start from. After stage 5's story the game
+asks for disc 2; stage 5 cleared needs disc 1, stage 6 disc 2.
+
+Disc change (80023D94, 80023B7C): the game stops the motor, waits until the drive reports the lid open and then closed
+(80023688), and reads `DATA/AMOV.BIN` to tell the discs apart. PCSX-Redux never starts the motor again after the lid, so there
+even the original ends at "no disc"; `swap.lua` answers that one call (CdDiskReady, 80052F78) and the rest is the game's own
+check. Seen so on the English discs: disc 2 goes on with chapter 6, disc 1 again gives "This is the wrong disc".
 
 ## Leftovers
 Holding L1+L2+R1+R2+select at boot (80021AE0) sets bit 7 of 8007F045: then select+L2 opens `TALK` 121 in battle, and

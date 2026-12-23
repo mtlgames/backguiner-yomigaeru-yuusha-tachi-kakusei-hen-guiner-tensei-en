@@ -92,7 +92,7 @@ id	box	speaker	en	jp
 030:28a3	talk	水樹 慎	Wh-what? You can say it like that all you[n]want, it's not gonna work on me.[wait]	な、何ですか。そんな言い方したって、[n]ダメですからね。[wait]
 030:2908	talk	宮下 絵里	You're the one who wrecked our Medical Room,[n]remember? By rights your family should be[n]getting a bill for hundreds of millions of yen.[wait][clear][pause]Now, why do you suppose we haven't sent one?[wait]	あなた、ここのメディカルルーム壊したでしょ？[n]本来なら何億ってお金があんたの家に請求されるはず[n]なのに、[pause]何も請求していないのはなーんでだ？[wait]
 030:29c2	talk	緑川 なつみ	So that's why your mom and dad [pause]were[n]so over the moon, Shin.[wait]	どうりで慎のお父さんとお母さんが、[pause]ものすごく[n]喜んでたわけね。[wait]
-030:2a2e	talk	瀬川 巴	When I explained the matter, [pause]your parents[n]were happy to give their consent.[wait][clear][pause]Look, [pause]right here: [pause]their signatures, [pause]agreeing that[n]you may work as our hands and feet.[wait]	この事を話したら、[pause]ご両親は快く承諾してくださった[n]わ。[pause]ほら[pause]ここに、[pause]あなたは[pause]我々の手や足となり働いて[n]もいいというご両親の署名があります。[wait]
+030:2a2e	talk	瀬川 巴	When I explained the matter, [pause]your parents[n]were happy to give their consent.[wait][clear][pause]Look, [pause]right here: [pause]their signatures, [pause]agreeing that[n]you may come and do our legwork.[wait]	この事を話したら、[pause]ご両親は快く承諾してくださった[n]わ。[pause]ほら[pause]ここに、[pause]あなたは[pause]我々の手や足となり働いて[n]もいいというご両親の署名があります。[wait]
 030:2ae6	talk	水樹 慎	[pause][pause][pause]Those traitors...[wait]	[pause][pause][pause]あいつらー[wait]
 030:2b21	talk	瀬川 巴	So that settles that. [pause]We'll be in the office.[n][pause]Shizuku, [pause]show these two around headquarters.[wait]	じゃ、そういうことね。[pause]私たちは執務室にいるから。[pause][n]雫、[pause]この子たちに本部の中を案内してあげて。[wait]
 030:2bfb	win6		Underground Base of the Rigolz	リゴルズの地底基地
@@ -104,7 +104,7 @@ id	box	speaker	en	jp
 030:2e89	talk	ヤタ	For one who talks so large, you cut a[n]sorry figure, [pause]Masamitsu-dono.[wait]	大口叩くわりには、情けない姿だな。[pause]マサミツ殿。[wait]
 030:2ee6	talk	マサミツ	[pause]Yata... [pause]Raizetsu or no, [pause]had I not let down my guard[n]I would never have been shamed like this.[wait]	[pause]ヤタか…。[pause]いかにあのライゼツが相手だと言っても[pause][n]油断しなければ、このような醜態はさらす事は[n]なかったわ。[wait]
 030:2f7a	talk	ヤタ	[pause]Heh, [pause]excuses. [pause]A loss is a loss. [pause]You will never be able[n]to defeat Raizetsu. [pause]You went to such trouble to[n]regain a body. [pause]Grow greedy, and you will lose it.[wait]	[pause]フッ、[pause]負け惜しみを。[pause]負けは負け、[pause]あなたには[n]ライゼツを倒す事など不可能。[pause]せっかく実体を持って[n]復活したのに[pause]欲張るとやられますよ。[wait]
-030:302d	talk	マサミツ	Yata! [pause]You wretch! You dare say that to me!?[wait]	ヤタッ！[pause]きさまこの私に向かって、今何を言った！[wait]
+030:302d	talk	マサミツ	Yata! [pause]You wretch! What did you just say to me!?[wait]	ヤタッ！[pause]きさまこの私に向かって、今何を言った！[wait]
 030:3087	talk	ヤタ	[pause]Nothing at all. [pause]Only that Giju-sama says so too:[n][pause]no one but Lucita-sama can defeat Raizetsu.[wait]	[pause]何も。[pause]ただ、ギジュウ様も言っておられた。[pause]ライゼツ[n]は、ルシータ様でないと倒せないと。[wait]
 030:3108	talk	ヤタ	Were you not told [pause]to gather the strength[n]we need for Lucita-sama's revival?[wait][clear][pause][pause]To find bodies, and quickly, for our brethren[n]who still wander without form...?[wait]	貴殿は、[pause]ルシータ様復活の際に必要な戦力を集める事[pause][pause][n]実体もなくさまよっている、我が同士たちの体を早く[n]集めよと言われたのでは…[wait]
 030:31b4	talk	マサミツ	Bah! I need no reminding from the likes of you![wait]	きさまに言われんでも分かっておるわい。[wait]

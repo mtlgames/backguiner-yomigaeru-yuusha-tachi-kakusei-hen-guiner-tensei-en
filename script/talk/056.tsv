@@ -99,7 +99,7 @@ id	box	speaker	en	jp
 056:2d41	talk	水樹 慎	Hahh, that was brutal.[wait]	はぁ、ひどい目にあった。[wait]
 056:2e3c	talk	宮下 絵里	Whoa! Shin-kun, you're in here!?[wait]	わっ！慎君いたの！[wait]
 056:2e6e	talk	水樹 慎	E-Eri-san![wait]	え、絵里さん！[wait]
-056:2eb6	talk	宮下 絵里		…………[wait]
+056:2eb6	talk	宮下 絵里	...[wait]	…………[wait]
 056:2ede	talk	水樹 慎	Um... could you please get out? Like, now?[wait]	あの……、早く出てって下さい。[wait]
 056:2f1f	talk	宮下 絵里	Oh! R-right, sorry.[wait]	あ、ああ、ごめんなさい。[wait]
 056:3032	talk	草加 雫	Yo, Shin! Didn't get enough swimmin' in?[n]Sure thing, I'll join ya.[wait]	よお、慎。まだ、泳ぎ足りないのか？[n]いいぜ、つきあうぜ。[wait]
@@ -108,7 +108,7 @@ id	box	speaker	en	jp
 056:3184	talk	宮下 絵里	Oh, Shin-kun! Here to do some shooting?[n]  	あら、慎君、銃を撃ちに来たの？　
 056:31ab	choice	宮下 絵里	Talk[n]Never mind	話しをする[n]やめておく
 056:31f2	talk	宮下 絵里	C'mon, c'mon, Shin-kun.[n]Today's the day you shoot some guns.[wait]	ねぇねぇ、慎君。[n]今日こそ銃を撃っていきなさいよ。[wait]
-056:3243	talk	水樹 慎	N-no, Shizuku-san's strength training was[n]all I can take for one day...[wait]	い、いや、今日は雫さんの筋トレで精一杯ですから…[wait]
+056:3243	talk	水樹 慎	N-no, Shizuku-san's strength training is[n]all I can take for one day...[wait]	い、いや、今日は雫さんの筋トレで精一杯ですから…[wait]
 056:3296	talk	宮下 絵里	Awww, you're no fun. No fun, no fun, no fuuun![wait]	そぉ、つまんないなぁ。[n]つまんない、つまんない、つまんなーい！[wait]
 056:32f3	talk	水樹 慎	Eri-san... you're not a little kid, y'know...[wait]	絵里さん…、子供じゃないんスから…[wait]
 056:335f	talk	水樹 慎	Oh, right. Hibiki-san went to the[n]Special Police hospital.[wait]	そうだ、ひびきさんは特警病院へ行ったんだ。[wait]

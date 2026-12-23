@@ -151,7 +151,7 @@ class BuildTest(unittest.TestCase):
                 self.assertEqual(now, insert.encode(text, "") if text else was, name)
         self.assertEqual(lines, sum(name[:3].isdigit() for name in self.rows))
         self.assertEqual(named, {k: insert.encode(speakers[name], "") for k, name in extract.MISSED_NAMES.items()})
-        self.assertEqual(windows, {0x1A: 19, 0x1B: 34, 0x52: 34}, "a name window is erased as often as it opens")
+        self.assertEqual(windows, {0x1A: 20, 0x1B: 34, 0x52: 34}, "a name window is erased as often as it opens")
 
     def test_pictures(self):
         for name, numbers in {**pictures.CARDS, "WALL3": (0,)}.items():

@@ -288,7 +288,7 @@ exe:012838	card		:[n]There is no save data on the Memory Card	のメモリーカ
 exe:012864	card		:[n]There is a problem with the Memory Card	のメモリーカードが[n]異常です
 exe:012880	card		There is no free block, so you can't save[n]Use another Memory Card, or delete data you don't[n]need on the Memory Card screen	空きブロックがないのでセーブできません[n]別のメモリーカードと交換するか、メモリーカード[n]管理画面で不要なデータを消してください
 exe:012900	card		The Memory Card in Memory Card Slot 1[n]is not formatted	メモリーカード差込口１にささっている[n]メモリーカードは初期化されていません
-exe:01294C	card		[clear]Overwrite it?	[clear]上書きしてもいいですか？　
+exe:01294C	card		[clear]Overwrite it?  	[clear]上書きしてもいいですか？　
 exe:01296C	card		Yes[n]No	はい[n]いいえ
 exe:012978	card		[clear]There is no free block, so you can't save[n]Use another Memory Card, or delete data you don't[n]need on the Memory Card screen[wait]	[clear]空きブロックがないのでセーブできません[n]別のメモリーカードと交換するか、メモリーカード[n]管理画面で不要なデータを消してください[wait]
 exe:0129F8	card		[clear]%s in progress[n]Please do not insert or remove Memory Cards	[clear]データを%s中です[n]メモリーカードの抜き差しをしないでください
@@ -370,7 +370,7 @@ exe:013188	stage_end		Save your cleared game?[n]  	ゲームクリアを記録�
 exe:0131A8	stage_end		Save[n]Don't save	記録する[n]記録しない
 exe:0131BC	turn_over		[x:38]TURN OVER[wait]	　ＴＵＲＮ　ＯＶＥＲ[wait]
 exe:0131D4	unit_menu		[c:%c]Move[c:F][n][c:%c]Act[c:F][n]Status[n]Wait	[c:%c]移動[c:F][n][c:%c]行動[c:F][n]性能[n]待機
-exe:0131F4	system_help		Quit the game and return to the title screen[n]   	ゲームを中断してタイトル画面に戻ります[n]  
+exe:0131F4	system_help		Quit the game and return to the title screen?[n]   	ゲームを中断してタイトル画面に戻ります[n]  
 exe:013220	system_help		Turn the grid display on or off[n]   	グリッド表示のＯＮ／ＯＦＦを切り換えます[n]  
 exe:01324C	system_help		Turn voices on or off (when hit, etc.)[n]   	被弾時などの音声のＯＮ／ＯＦＦを切り換えます[n]  
 exe:01327C	system_help		Switch the sound between stereo and mono[n]   	サウンドのステレオとモノラルを切り換えます[n]  
@@ -417,7 +417,7 @@ exe:0136A0	unit_help		Synchro Level is down[x:212]BP Cost[x:262][mono][half]  0	
 exe:0136D0	unit_cost		BP Cost  [mono][half]%2d	必要BP  %2d
 exe:0136DC	unit_help		Guiner awakening: [c:D]%s[c:F]	ガイナー：[c:D]%s[c:F]の覚醒
 exe:0136F4	unit_help		Awaken as a Guiner (Synchro Level %d or higher)[n]%s[x:212]BP Cost[x:262][mono][half]%3d	ガイナーとして覚醒する（ｼﾝｸﾛﾚﾍﾞﾙ%d以上）[n]%-40s[half]必要BP %3d
-exe:013730	unit_help		Unleash your full spirit for a temporary boost[n]Move +3, attack +50%%, damage halved[x:212]BP Cost[x:262][mono][half]%3d	[half]気力を全開して、一時的に能力アップする[n]移動力+3 攻撃50[&]%%UP ダメージ半減　必要BP %3d
+exe:013730	unit_help		Go all out for a while: Move +3, attack +50%%,[n]and half damage taken[x:212]BP Cost[x:262][mono][half]%3d	[half]気力を全開して、一時的に能力アップする[n]移動力+3 攻撃50[&]%%UP ダメージ半減　必要BP %3d
 exe:013788	unit_help		End this unit's action where it stands	[half]現在位置で行動終了する
 exe:0137B8	action_menu		%s[c:%c]Synchro[c:F][n][c:%c]%s[c:F][n]End Action	%s[c:%c]ｼﾝｸﾛ[c:F][n][c:%c]%s[c:F][n]行動終了
 exe:0137D8	action_menu		Guiner Change	ｶﾞｲﾅｰﾁｪﾝｼﾞ

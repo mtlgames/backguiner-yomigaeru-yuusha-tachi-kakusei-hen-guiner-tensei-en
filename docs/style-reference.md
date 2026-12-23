@@ -39,7 +39,7 @@ the English sentence, drop it where the English has no joint.
 | じ・つ・りょ・く。 | S-k-i-l-l. |
 | じゅーじゅー言うな。焼肉が喰いたくなっちまったじゃねえか。 (on じゅじゅじゅ、銃ですか？) | "G-g-g-guns?" / "Quit it with the g-g-g. You sound like meat on a grill. Now I want barbecue!" |
 | 隊長は回収って言ったでしょう。 | The captain said "recovered," didn't she? |
-| 心臓に毛がはえている | nerves of steel → Shizuku then snaps "Who's got nerves of what?" |
+| 心臓に毛がはえている | ice water in their veins → Shizuku snaps back on the same words (`056:291a`, `056:29ab`, at the cold pool) |
 | じゃ、またね。ヤ・タ。 | Well, see you. Ya-ta. |
 | ヘ・イ・キ！ | Not. One. Bit! |
 | 妖魔さん | Mr. Demon |

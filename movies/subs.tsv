@@ -19,7 +19,7 @@ MOV002:03	movie	ルシータ	But I shall not go alone.	だが、我一人では�
 MOV002:04	movie	ルシータ	You are coming with me!	お主も道連れだ	20.5	22.9
 MOV002:05	movie	水樹	That dream again...	また同じ夢	45.1	46.8
 MOV002:06	movie	水樹	But I can still feel it in my hands.	でも感触が手に残ってるのは	49.0	51.4
-MOV002:07	movie	水樹	Maybe it's all the weird[n]stuff going on lately.	最近変わった事件が増えたせいかな	53.8	56.8
+MOV002:07	movie	水樹	Maybe it's because of all[n]the weird stuff lately.	最近変わった事件が増えたせいかな	53.8	56.8
 MOV002:08	movie	慎の母	Oh, Shin! What about breakfast?	ああ、慎、食事は？	71.4	73.4
 MOV002:09	movie	水樹	I'm gonna be late for school,[n]so I'll skip it. See you later!	学校に遅れそうだからいいよ、行ってきます	73.4	77.3
 MOV002:10	movie	水樹	Natsumi!	なつみ	84.8	86.0
@@ -40,7 +40,7 @@ MOV003:03	movie	警官	What? Are you sure?	何？ 本当か？	16.2	17.8
 MOV003:04	movie	警官	Understood.	了解した	18.6	19.9
 MOV003:05	movie	警官	It's coming out! Everyone,[n]fall back 400 meters!	出てくるぞ！ 全員400m後退しろ！	20.9	23.9
 MOV003:06	movie	警官	Get back, please! It's dangerous[n]here! Please hurry and get back!	下がってください！ ここは危険です！ 早く下がってください！	24.3	28.3
-MOV003:07	movie	草加	It's not syncin' with the machine one bit!	機体とさっぱり同調してないよ	44.8	47.5
+MOV003:07	movie	草加	He ain't syncin' with[n]the machine one bit!	機体とさっぱり同調してないよ	44.8	47.5
 MOV003:08	movie	宮下	It still won't move, Shizuku.	まだ動かないのよ、雫	47.5	49.5
 MOV003:09	movie	矢代	Next Libral coming from the right!	右から次のリブラルが来るわ	49.6	51.7
 MOV003:10	movie	草加	Roger!	了解	51.7	52.8
@@ -78,7 +78,7 @@ MOV003:41	movie	リブラル	ALL CIRCUITS STARTING UP.	全回路起動中	188.2	
 MOV003:42	movie	水樹	It started moving the second I got in.	中に入った途端に動き出した	191.2	193.6
 MOV003:43	movie	リブラル	SYNCHRO RATE WITH THIS UNIT RISING.	本機とのシンクロ率上昇	194.8	197.3
 MOV003:44	movie	リブラル	CURRENT LEVEL: 7.	現在、レベル7	197.5	200.0
-MOV005:01	movie	矢代	Captain Segawa, who do[n]you suppose that is?	瀬川隊長、あいつ何者でしょうか	7.1	10.3
+MOV005:01	movie	矢代	Captain Segawa, just who[n]do you suppose he is?	瀬川隊長、あいつ何者でしょうか	7.1	10.3
 MOV005:02	movie	矢代	To do all that in a mass-produced[n]Libral... That's some synchro rate.	量産タイプのリブラルであそこまでやれるなんて、すごいシンクロ率です	10.4	15.4
 MOV005:03	movie	瀬川	Hmm... Interesting material,[n]I'll give you that.	うーん、面白い素材ではあるわね	15.6	18.6
 MOV005:04	movie	瀬川	It's a shame we never[n]got our turn, though.	私たちの出番がなかったのは残念だけど	18.9	21.8
@@ -153,7 +153,7 @@ MOV009:05	movie	相田	Are you... a Rigolz child?	あなた、リゴルズの子
 MOV009:06	movie	小太郎	Hey, that's rude! I'm a grown-up!	失礼だな、オイラは大人だよ	62.1	65.0
 MOV009:07	movie	小太郎	C'mon, let's get out of here while we can.	さあ、今のうちに逃げよう	67.8	70.6
 MOV009:08	movie	小太郎	Hang on to my back!	オイラの背中に掴まって	70.9	73.4
-MOV009:09	movie	小太郎	Move it! Stay back!	どけ！ 近づくんじゃない！	78.0	80.4
+MOV009:09	movie	小太郎	Out of the way! Keep back!	どけ！ 近づくんじゃない！	78.0	80.4
 MOV009:10	movie	小太郎	Aw, man. This is bad.	まいったね、こりゃ	91.9	94.4
 MOV009:11	movie	マサミツ	Raizetsu, you wretch![n]All of you, destroy him!	ライゼツめ、全員、奴を破壊しろ！	98.2	102.2
 MOV010:01	movie	瀬川	How do you feel? Can you sit up?	どう？ 起きられる？	13.3	15.4
@@ -189,7 +189,7 @@ MOV013:01	movie	ヤタ	Ah, Masamitsu-dono.	マサミツ殿か	3.1	4.9
 MOV013:02	movie	ヤタ	What a pity.	残念でしたね	5.2	7.2
 MOV013:03	movie	ヤタ	That is what comes of[n]overstepping yourself.	出過ぎた真似をするからですよ	8.4	11.7
 MOV013:04	movie	ヤタ	As punishment, I shall purify you,[n]so you may never be reborn.	罰として、二度と転生できないよう浄化しましょう	12.0	16.0
-MOV013:05	movie	ヤタ	But if they mean to stand in[n]our way, I cannot very well ignore them.	しかし、我らの邪魔をするのであればほっとけませんね	23.5	27.8
+MOV013:05	movie	ヤタ	But if those Guiners stand in[n]our way, I cannot very well ignore them.	しかし、我らの邪魔をするのであればほっとけませんね	23.5	27.8
 MOV015:01	movie	リブラル隊員	We've found one of the missing women.	行方不明の女性を発見	5.4	7.4
 MOV015:02	movie	リブラル隊員	But the enemy's holding her[n]hostage. We can't get close.	しかし敵は女性を人質に取り、うかつに近寄れません	7.4	11.2
 MOV016:01	movie	水樹	H-hello? Hello...? No good, huh?	え、え…ダメか	13.4	17.0
@@ -240,7 +240,7 @@ MOV019:11	movie	瀬川	The bodies of Armored Troopers...[n]So they were developi
 MOV019:12	movie	須田	I knew nothing of it either, this[n]business of a new Armored Trooper.	私も知らんさ、新型の機甲兵の開発のことなんざ	64.8	69.6
 MOV019:13	movie	須田	I will ask the Defense Agency to disclose[n]everything, for what it is worth,	防衛庁に全ての情報公開を一応要請してはみるが	69.6	74.1
 MOV019:14	movie	須田	but do not get your hopes up.	期待しない方がいいだろう	74.1	76.3
-MOV019:15	movie	須田	You would learn more[n]through your own channels.	君のルートで調べたほうが早いぞ	76.3	79.0
+MOV019:15	movie	須田	You'd find out faster[n]through your own channels.	君のルートで調べたほうが早いぞ	76.3	79.0
 MOV019:16	movie	瀬川	If you don't know, Superintendent[n]Suda, then that's fine.	須田警視が知らなければ、それで結構です	79.0	82.5
 MOV019:17	movie	瀬川	It's just a pity. Had you told[n]us, we could have taken steps.	教えていただけたら対策も講じられたのに、残念です	82.5	86.6
 MOV020:01	movie	苗場	I just can't do it the way Eri-san does.	やっぱりエリさんみたいにはいかないわ	13.9	17.4
@@ -311,11 +311,11 @@ MOV025:04	movie	ヤタ	Stalling, trusting in[n]your friends to come?	仲間を�
 MOV025:05	movie	相田	Shin, the captain's in[n]Nakabashi Park, in Yoshizaki.	慎、隊長は吉崎町の中橋公園にいるわ	33.8	37.8
 MOV025:06	movie	相田	Get there right away!	すぐ行って	37.8	39.4
 MOV025:07	movie	水樹	Roger!	了解	39.5	40.6
-MOV025:08	movie	水樹	All aboard the Tortoise!	行くぞ、トータス号	40.7	42.2
+MOV025:08	movie	水樹	Let's roll, Tortoise!	行くぞ、トータス号	40.7	42.2
 MOV025:09	movie	緑川	Okay, boss!	オッケー、ボス	42.2	43.9
 MOV025:10	movie	ヤタ	Your body is a precious thing, to be[n]offered to our leader, Lucita-sama.	そなたの体は、我が指導者ルシータ様に捧げる大事な体	45.1	50.2
 MOV025:11	movie	ヤタ	Pray do not struggle so.	あまり抵抗いたすな	50.3	52.4
-MOV025:12	movie	瀬川	You really are underestimating me.	舐められたものね	52.7	55.0
+MOV025:12	movie	瀬川	You don't think much of me, do you?	舐められたものね	52.7	55.0
 MOV025:13	movie	水樹	Captain! Captain Segawa!	隊長！ 瀬川隊長！	65.2	68.3
 MOV025:14	movie	ライゼツ	You'll pay for this.	許さない	69.1	71.2
 MOV025:15	movie	ライゼツ	You're the Rigolz Death Dragon, Yata!	貴様、リゴルズの死鬼龍ヤタか	76.8	79.9

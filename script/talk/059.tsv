@@ -79,7 +79,7 @@ id	box	speaker	en	jp
 059:20a6	win6		Ground Force, Iwata Garrison	陸上自衛隊 岩田駐屯地
 059:20ef	win6		Mobile Unit Patrol Car, Hidden Nearby	付近に隠された特機のパトカー
 059:2201	win6		Ground Force Research Facility, Security Room	陸上自衛隊 研究施設 警備室
-059:2247	talk	草加 雫	[pause]Man, [pause]oh, man. [pause]Kaname sure is pushy...[wait]	[pause]まっ[pause]たく、[pause]強引なんだから要って…[wait]
+059:2247	talk	草加 雫	[pause]Man, [pause]oh, man. [pause]Kaname sure doesn't mess around...[wait]	[pause]まっ[pause]たく、[pause]強引なんだから要って…[wait]
 059:22da	win6		Ground Force Research Facility, 1F	陸上自衛隊 研究施設 １Ｆ
 059:2416	win6		Research Facility, Computer Room	研究施設 コンピュータールーム
 059:2480	talk	瀬川 巴	[pause]This is...!! [pause][pause][pause]I expected as much, [pause]but I never[n]thought they'd gone this far...[wait]	[pause]これは！！[n][pause][pause][pause]予想していたけど、[pause]ここまでやっているなんて…[wait]
@@ -113,7 +113,7 @@ id	box	speaker	en	jp
 059:3293	talk	矢代 要	The Fujino pilots? [pause]You mean the ones who[n]tried to stage that coup four years ago,[n]failed, [pause]and fled the country?[wait]	富士野のパイロットって、[pause]あの４年前にクーデターを[n]起こして失敗し、[pause]国外へ逃げたっていう部隊の事？[wait]
 059:3322	talk	瀬川 巴	Yes. [pause]The unit that supposedly fled the country[n][pause]is right here, and they aren't human anymore![wait]	そう、[pause]逃げたはずの部隊が[pause]人間の姿ではなくなって、[n]ここにいるのよ！！[wait]
 059:3395	talk	草加 雫	So they put out a phony story [pause]and hid 'em away[n]down here? [pause][pause]How do ya know all this, Captain?[wait]	デタラメな情報を流して、[pause]隠したってわけか。[n][pause][pause]隊長はなんで、そんな事知ってるんだ。[wait]
-059:3415	talk	瀬川 巴	Yashiro knows already. [pause][pause]The Research Office of the[n]Special Strategy Bureau, at the Defense Agency.[n][pause][pause][pause][pause]That's where I worked before the Special Police...[wait][clear][pause][pause]Military intelligence from all over the world[n]comes together there.[wait]	矢代は知っているわね。[pause][pause]防衛庁特殊戦略局調査室、[pause][pause][pause][pause][n]私が特警の前に働いていたところよ…。[pause][pause]世界中の[n]軍事関連の情報が集まるところだわ。[wait]
+059:3415	talk	瀬川 巴	Yashiro knows already. [pause][pause]The Research Office of the[n]Special Strategy Bureau, at the Defense Agency.[n][pause][pause][pause][pause]That's where I worked before the Special Police...[wait][clear][pause][pause]Military intelligence from all over the world[n]ends up there.[wait]	矢代は知っているわね。[pause][pause]防衛庁特殊戦略局調査室、[pause][pause][pause][pause][n]私が特警の前に働いていたところよ…。[pause][pause]世界中の[n]軍事関連の情報が集まるところだわ。[wait]
 059:34c9	talk	草加 雫	Huh. [pause][pause][pause]So you're one of them elite[n]bureaucrats, Captain.[wait]	へー、[pause][pause][pause]隊長ってエリート官僚なんだ。[wait]
 059:351c	talk	矢代 要	Of course she is, dummy. [pause]She was the first[n]woman ever to pass the top-grade civil service[n]exam. It was all over the news.[wait]	馬鹿ね、[pause]特上級試験の女性合格者１号って、話題に[n]なった人なんだから。[wait]
 059:358e	talk	瀬川 巴	[pause]That's ancient history. [pause][pause]Ancient... [pause][pause][pause][pause][pause]I've dragged you[n]two into this, haven't I? [pause][pause][pause]It's all recorded [pause]in this[n]data. If we get home safely, take a look at it.[wait]	[pause]昔の話よ、[pause][pause]昔の…。[pause][pause][pause][pause][pause]あなたたちを巻き込んじゃった[n]わね。[pause][pause][pause]無事帰れたら、[pause]このデータに全てが記録[n]されてるから、見てみるといいわ。[wait]

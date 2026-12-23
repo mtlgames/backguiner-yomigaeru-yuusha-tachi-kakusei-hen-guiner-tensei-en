@@ -5,7 +5,7 @@ id	box	speaker	en	jp
 009:0445	talk	瀬川 巴	Good. We've disabled most of the Ground Force's[n]machines, and we've secured an escape route![wait]	よし、陸自の機体はほとんど無力化できたし、[n]脱出ルートも確保できたわ！[wait]
 009:0bd9	talk	瀬川 巴	Galderant, can you hear me? The drop point for[n]our Shells is the wide, flat ground up ahead.[wait]	ガルデラント、聞こえる？[n]私たちのシェルの投下ポイントは、前方の広い平地よ。[wait]
 009:0c6f	talk	瀬川 巴	The Ground Force people seem to be thoroughly[n]worked up, so please hurry.[wait]	陸自の人たち、相当カリカリきてるみたいだから[n]急いでね。[wait]
-009:0ceb	talk	陸自隊員	What!? An airdrop, right before our eyes!? They[n]dare mock us! All units, anti-aircraft fire, now![wait]	なにぃ、我々の目の前で降下作戦だと！[n]なめおって！[n]よし、全機、対空砲火急げ！[wait]
+009:0ceb	talk	陸自隊員	What!? An airdrop, right in front of us!? They[n]think we're a joke! All units, anti-aircraft fire, now![wait]	なにぃ、我々の目の前で降下作戦だと！[n]なめおって！[n]よし、全機、対空砲火急げ！[wait]
 009:0d96	talk	輸送機 乗員	This is the transport Galderant. The anti-aircraft[n]fire is too heavy. We can't get near the drop point.[wait]	こちら、輸送機ガルデラント。[n]対空砲火が激しく、降下ポイントに近づけません。[wait]
 009:0e0d	talk	瀬川 巴	Our friends out there seem to mean business.[wait]	どうやら、あちらさん本気のようね。[wait]
 009:0e50	talk	瀬川 巴	All right. I don't care if everything gets[n]scattered. Drop the Shells and the Supply[n]Kit from a safe altitude.[wait]	わかりました。バラバラになってもかまいません。[n]安全な高々度から、シェルと補給キットを投下して[n]ください。[wait]

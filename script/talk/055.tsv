@@ -125,7 +125,7 @@ id	box	speaker	en	jp
 055:2efa	win6		Eri Miyashita's Shell: Cygnus	宮下 絵里 専用機　シグナス
 055:2f4c	talk	宮下 絵里	My Cygnus is a support type that can attack from[n]a long way off. Its rifle has the longest range of all.[wait]	私の乗るシグナスは、長距離攻撃可能な支援型ね。[n]シグナスのライフルの射程は一番長いのよ。[wait]
 055:2fab	talk	宮下 絵里	[clear]It's not really cut out for close combat, but it has a[n]ten-millimeter autocannon and a flamethrower built[n]into the arms, so I can handle anyone who gets near.[wait]	[clear]どちらかと言うと、接近戦には不向きなんだけれど[n]腕に１０ミリ機関砲と火炎放射器が仕込んであるから[n]近づいた敵にも対応できるわ。[wait]
-055:303c	talk	宮下 絵里	[clear]Still, if one gets right up close to me, I'm in trouble.[n]When that happens, will you protect me, Shin-kun?[wait]	[clear]でも、やっぱりふところに飛び込まれると弱いわ。[n]そしたら慎君、あたしを守ってくれる？[wait]
+055:303c	talk	宮下 絵里	[clear]Still, if they get right up close, I'm in trouble.[n]When that happens, will you protect me, Shin-kun?[wait]	[clear]でも、やっぱりふところに飛び込まれると弱いわ。[n]そしたら慎君、あたしを守ってくれる？[wait]
 055:30b1	talk	水樹 慎	Uh, y-yeah. W-well, of course.[wait]	え、ええ。そ、そりゃあ、もちろん。[wait]
 055:30f6	talk	宮下 絵里	Swap the Cygnus's weapons?[n]  	シグナスの武装を交換する？[n]　
 055:311a	choice	宮下 絵里	Swap[n]Don't swap	交換する[n]交換しない

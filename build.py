@@ -62,7 +62,9 @@ def main() -> int:
     if name == "en":  # one file that changes with either disc: what the review gate watches
         sums = dict(line.split()[::-1] for line in SUMS.read_text(encoding="ascii").splitlines()) if SUMS.is_file() else {}
         sums |= {Path(line.split()[0]).name: line.split()[2] for line in lines}
-        SUMS.write_text("".join(f"{sums[k]}  {k}\n" for k in sorted(sums)), encoding="ascii", newline="\n")
+        text = "".join(f"{sums[k]}  {k}\n" for k in sorted(sums))
+        if not SUMS.is_file() or SUMS.read_text(encoding="ascii") != text:  # its date says since when the discs are these
+            SUMS.write_text(text, encoding="ascii", newline="\n")
     print("\n".join(lines))
     return 0
 

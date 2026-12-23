@@ -76,7 +76,7 @@ id	box	speaker	en	jp
 058:1e40	talk	水樹 慎	There's nobody here.[wait]	ここには、誰もいないな。[wait]
 058:1ed9	talk	宮下 絵里	Oh, Shin-kun! Here to do some shooting?[n]  	あら、慎君、銃を撃ちに来たの？　
 058:1f00	choice	宮下 絵里	Talk[n]Never mind	話しをする[n]やめておく
-058:1f4e	talk	宮下 絵里	Perfect timing, Shin-kun! Nanami-chan's doing her[n]firing practice again today. You join in, too.[wait]	ちょうどよかったわ、慎君。[n]今日も菜々美ちゃんが射撃訓練をするの。[n]あなたも参加しなさいよ。[wait]
+058:1f4e	talk	宮下 絵里	Perfect timing, Shin-kun! Nanami-chan's doing her[n]firing practice again today. Come and join in.[wait]	ちょうどよかったわ、慎君。[n]今日も菜々美ちゃんが射撃訓練をするの。[n]あなたも参加しなさいよ。[wait]
 058:2236	talk	宮下 絵里	Oh, dear. You're both terrible. For starters, what's[n]the point of firing off every round at once?[n]And don't you go copying her again, Shin-kun.[wait]	あーあ、二人ともひどいものねぇ。[n]だいたい、一気に全弾撃ちつくしてどうするのよ。[n]また、慎君も真似しなくていいの。[wait]
 058:22b9	talk	宮下 絵里	[clear]You're in rear support, Nanami-chan, so your[n]shooting really matters. You need more practice.[wait]	[clear]特に菜々美ちゃんは後方支援担当なんだから、[n]射撃は大事よ。もっと、訓練が必要ね。[wait]
 058:232f	talk	苗場 菜々美	Okaaay. I'll do my best.[wait]	はーい、がんばります。[wait]

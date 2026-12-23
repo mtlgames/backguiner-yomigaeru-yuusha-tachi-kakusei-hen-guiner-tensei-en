@@ -16,4 +16,4 @@ id	box	speaker	en	jp
 001:0b33	talk	草加 雫	[pause]That boy?[wait]	[pause]あの少年？[wait]
 001:0b66	win6		Stage	[half]ステージ [wide]
 001:0b80	win6		  Turn	[/wide]  ターン[wide]
-001:0ba0	win3		Objective: Wipe out the demon Rigolz![n]Victory: All monsters destroyed[n]Defeat: The Libral piloted by Shin Mizuki is destroyed	作戦目的：妖魔「リゴルズ」を撃滅せよ！[n]勝利条件：怪物の全滅[n]敗北条件：「水樹 慎」搭乗のリブラルの撃破
+001:0ba0	win3		Objective: Wipe out the Rigolz demons![n]Victory: All monsters destroyed[n]Defeat: The Libral piloted by Shin Mizuki is destroyed	作戦目的：妖魔「リゴルズ」を撃滅せよ！[n]勝利条件：怪物の全滅[n]敗北条件：「水樹 慎」搭乗のリブラルの撃破

@@ -78,7 +78,7 @@ each side. "Natsumi Midorikawa" is 101 px wide.
 | save list, chapter title (8002EB4C) | starts at 56 of 152, after 第1話 | at 14, after `1.` |
 | weapon, shots left (8003AEF0) | x 208 | x 212: "Ammo" is 30 px |
 | pilot's profile (8003B1EC) | y 152, h 48: 3 lines of 16 | same window, 4 lines of 12 |
-| place and time on the maps (`TALK` 101-109) | preset 6: w 192 | preset 2, unused in the original: 288, a building and a room share it (`insert.wider()`); also eight long places in 030, 031, 059 and two short ones drawn over a long one (`insert.LONG_PLACES`; `fit.py` names any other). A narrower window over a wider one leaves its end on screen unless op 52 stands between them |
+| place and time on the maps (`TALK` 101-109) | preset 6: w 192 | preset 2, unused in the original: 288, a building and a room share it (`insert.wider()`); also eight long places in 030, 031, 059 and three short ones drawn over a long one (`insert.LONG_PLACES`; `fit.py` names any other). A narrower window over a wider one leaves its end on screen unless op 52 stands between them |
 | status: LV and EXP, their bar (8003B45C, 8003A784) | x 128, 184 | 140, 196: "Natsumi Midorikawa" in bold is 119 px |
 | battle messages and quotes (80040748-80040778) | y 184, h 32: 2 lines of 16 | y 183, h 36: 3 lines of 12 |
 | name under a portrait (op 1B in `TALK` 54-59, `insert.wider()`) | x 220, w 84 | x 192, w 112 |

@@ -16,8 +16,9 @@ TITLE_BOX = "card_title"
 NAME_WINDOW, NAME_WINDOW_EN = (220, 100, 84, 12), (192, 100, 112, 12)  # x, y, w, h
 MAPS = range(101, 110)  # scripts of the floors the player walks through
 # Elsewhere, windows with a place name over 192 pixels: script -> op 1A. None has a portrait at the top right, which the wide one
-# covers. 370B and 38DB have short names, but nothing erases the wide window of 367D before them: a narrow one would leave its end.
-LONG_PLACES = {30: (0x1140, 0x17C1), 31: (0x254,), 59: (0x20E8, 0x21FA, 0x24E7, 0x2E17, 0x367D, 0x370B, 0x38DB)}
+# covers. 240F, 370B and 38DB have short names, but nothing erases the wide window before them (240F: the one of the map the player
+# just walked, 108): a narrow one would leave its end. No other script opens a place without op 52 after a wide one.
+LONG_PLACES = {30: (0x1140, 0x17C1), 31: (0x254,), 59: (0x20E8, 0x21FA, 0x240F, 0x24E7, 0x2E17, 0x367D, 0x370B, 0x38DB)}
 NAME_BYTES = extract.NAME - 1
 WEAPONS, WEAPON_BYTES = 2, 8  # the unit menu (8003CAE0) puts four names with their colours into one %s of 0x50 bytes
 
