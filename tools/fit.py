@@ -28,6 +28,7 @@ TEXT = ROOT / "work/boxes/text.tsv"
 WINDOW = 288  # inside of the message window and of the one with place and time
 PRESETS = {6: 192}  # windows op 1A opens (engine.asm): 6 is narrower, 2 as wide as WINDOW
 BOLD = {"sta0:": 116, "sta1:": 119}  # units and pilots in bold on the status screen, one pixel more a letter: to the frame, to LV
+# (119 also ends before "Kills" on the pilot page: exe:013594 starts at 235 + 17, the name at 128)
 DIGITS = 3  # of a %d without a width: levels, damage and percentages
 SHORT = {"exe:0126BC": 1, "exe:012730": 1, "exe:012B58": 1, "exe:013650": 1,  # chapters 1-9, pages of a list
          "exe:0134C0": 2, "exe:06A364": 2, "exe:06A36C": 2}  # ranges

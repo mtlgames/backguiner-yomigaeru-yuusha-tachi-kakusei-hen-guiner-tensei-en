@@ -16,7 +16,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Some:     `python -X utf8 tools/debug/probe.py 1 unit_menu goal3` (disc, scenes: one summary line each and a sheet of their last frames)
 - Strings:  `python -X utf8 tools/debug/view.py 054:02fe` (any string id in the game's own window) · Saves: `python -X utf8 tools/debug/save.py show|edit`
 - QA:       `python -X utf8 tools/phase8.py` (is the tour newer than the build, reviewed and complete); how to redo the tour after a change: `docs/re/debug.md` §QA tour; `tools/story_review.py` re-reads changed chapters
-- Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify, phase 9; never publish without the user)
+- Playtest: dispatch `playtester` agents with `docs/playtester-brief.md` (one per chapter, on a copy of the discs outside `build/`); reports: `docs/bugs.md`
+- Release:  `python -X utf8 tools/release.py --version X.Y [--force]` (builds, runs every gate, writes `release/*.zip`; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

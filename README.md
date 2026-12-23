@@ -22,7 +22,8 @@ or memory card helps most.
 | Songs | Not subtitled |
 | Voices | Japanese |
 
-Tested in PCSX-Redux with a Japanese BIOS, from the start of disc 1 to the end of disc 2. Not tested on a real console.
+Tested in PCSX-Redux with a Japanese BIOS: all nine chapters and the ending were played, one by one, by AI playtesters with a
+cheat that shortens the battles. Not tested on a real console.
 
 Known issues: the readings of five staff names in the credits and a few movie lines understood by ear are best guesses. In
 PCSX-Redux the disc change after chapter 5 doesn't work, with the Japanese discs either: save when the game offers it, start

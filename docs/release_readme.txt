@@ -36,8 +36,8 @@ Playing
     PCSX-Redux does this with the Japanese discs too), save when the game offers it just before, start disc 2
     and load that save.
 
-Tested in PCSX-Redux with a Japanese BIOS (SCPH-5500), both discs from start to end.
-Not tested on a real console.
+Tested in PCSX-Redux with a Japanese BIOS (SCPH-5500): all nine chapters and the ending were played, one by
+one, by AI playtesters with a cheat that shortens the battles. Not tested on a real console.
 
 Translation status
   Story, adventure mode, battles .. translated

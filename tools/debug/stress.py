@@ -80,7 +80,8 @@ def walk(slots, pages=1):
         steps += [f"list_at{slot}", (6, "circle"), (150, "-"), (6, "circle"), (90, "-"), f"menu{slot}",
                   (6, "down"), (40, "-"), (6, "circle"), (90, "-"), f"weapons{slot}", (6, "cross"), (90, "-"),
                   (6, "down"), (40, "-"), (6, "circle"), (150, "-"), f"status{slot}",
-                  (6, "right"), (100, "-"), f"status_weapons{slot}", (6, "right"), (100, "-"), f"status_pilot{slot}",
+                  (6, "right"), (100, "-"), f"status_weapons{slot}",
+                  (6, "left"), (100, "-"), (6, "left"), (100, "-"), f"status_pilot{slot}",  # left of the unit's page, no wrap
                   (6, "cross"), (120, "-"), (6, "cross"), (90, "-"), (6, "cross"), (90, "-")]
     return steps
 

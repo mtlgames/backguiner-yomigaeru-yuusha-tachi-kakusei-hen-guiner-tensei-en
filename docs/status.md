@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release is next (phase 8, QA in the emulator, passed 2026-12-23: `tools/phase8.py`). `build.py` makes
+- **Phase:** 9, the last one, passed 2026-12-23: `tools/release.py --version 1.0 --force`. `build.py` makes
   both discs with everything in English: text, pictures, and the subtitles, cards and credits of the movies.
 - **Done:** phase 0 setup; phase 1 recon, in `docs/re/` (start at its `README.md`); phase 2 debug tool (`docs/re/debug.md`);
   phase 3 identity build; phase 4 extraction (`docs/script-format.md`); phase 5 engine (`docs/re/engine.md`) and width gate.
@@ -32,17 +32,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `EXP`, menu alignment, wording. How to redo the tour after any change to the build (about 10 minutes): `docs/re/debug.md` §QA tour.
   - Owner's review note (2026-12-23), three lines: `032:178b` (one person with two sets of memories) and `030:2203` reworded;
     `054:14c3` is the original's own slip, Shizuku's words under Shin's name plate, fixed in the build (D28).
-- **Next (phase 9):**
-  1. `tools/release.py` does not exist yet: copy the skill's `assets/release.py` and fit it to two discs (xdelta3 patches).
-  2. Agent playtest of every chapter on the release candidate; reports go to `docs/bugs.md` (not there yet).
-  3. README: base disc hashes, placeholders. Never publish: the run ends at a built and verified zip.
+  - Phase 9, playtest: nine agents played chapters 1 to 9 and the ending on the release candidate, each from the chapter's first
+    scene, with `tools/debug/cheat.lua` (short battles). No freeze and no dead end. Every report is fixed or ruled on in
+    `docs/bugs.md`; the fixes were looked at on the final build. Also tried: a Japanese memory card save, the change to disc 2
+    (`tools/debug/swap.lua`; D32), the "Game Cleared" save.
+  - Phase 9, tour: done again on the final build; the changed sheets were reviewed twice each.
+  - Phase 9, release: `tools/release.py` builds, runs every gate and writes `release/BackGuiner_EN_v1.0.zip` (gitignored): two
+    xdelta patches, applied again and compared with the build, and the README.
+- **Next:** the owner tries the zip and decides about publishing it. Nothing is published. After any change to the text or the
+  build: `docs/re/debug.md` §QA tour, then `tools/release.py` again.
+- **Not played:** the lose events of the stages; two of the rubble piles in chapter 7; "Ask her to
+  wait" and Kaname and Shizuku boarding their Shells in chapter 9. Their text is in the string viewer. No battle was played
+  without the cheat, and no one went through all chapters in one run.
 - **Not tried on a console:** the text in movies costs up to 384,000 instructions a frame (the caption of `MOV014`), subtitles
   about 85,000; a frame has 2.26 million cycles. The emulator shows no slowdown, but it may be more generous than a PlayStation.
-- **Not reached by a scene:** the win and lose events of single stages (their text is in the string viewer).
-- **Unsure by ear:** the first seconds of `MOV015` (radio talk under music, no subtitle), `MOV006:03` and `MOV010:09`.
+- **Unsure by ear:** the first seconds of `MOV015` (radio talk under music, no subtitle), `MOV003` at 133 to 151 s (an officer's
+  mouth moves under battle noise, no subtitle), `MOV006:03` and `MOV010:09`.
 - **Open bugs:** none.
 - **Waiting on the user (not blocking):**
   - The emulator window's keyboard input was not tried by hand. To check: open `tools/pcsx/pcsx-redux.exe`, load a disc,
     press the keys mapped to start and circle.
-  - Someone who understands spoken Japanese could check the three lines above and the five guessed name readings in the
+  - Someone who understands spoken Japanese could check the four places above and the five guessed name readings in the
     credits (D18).

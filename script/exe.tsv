@@ -399,7 +399,7 @@ exe:013524	pilot_stats		Melee[x:48][mono][half]%3d[vwf][x:84]Synchro Limit[x:160
 exe:013540	pilot_stats		[n]Close[x:48][mono][half]%3d[vwf][x:84]Willpower[x:152][mono][half]%3d	[n]近接戦 %3d  精神耐久値 %3d
 exe:01355C	pilot_stats		[n]Shooting[x:48][mono][half]%3d[vwf][x:84]Focus[x:152][mono][half]%3d	[n]射撃戦 %3d  精神集中値 %3d
 exe:013578	pilot_stats		[n][x:84]Passion[x:152][mono][half]%3d	[n]　　　      熱血値　　 %3d
-exe:013594	pilot_record		Kills[x:36][mono][half]%4d[n]	[half]撃破数%4d[n]
+exe:013594	pilot_record		[x:17]Kills[x:36][mono][half]%4d[n]	[half]撃破数%4d[n]
 exe:0135A0	pilot_record		Losses[x:44][mono][half]%3d	退却数%4d
 exe:0135AC	level			LV  %2d[n]EXP%3d
 exe:0135BC	gauge_hp			HP %4d/%4d
