@@ -61,20 +61,25 @@ pool chunk 0. `insert.talk()` stops the build if a script is larger, packed or n
 Hooks at the start of a function are `j new; nop`, so `warp.lua` can still move those two instructions into its log stub.
 
 ## Wider windows
+Windows are drawn into a layer (8007D860) that stays until something erases it: 800248B4 fills a rectangle (layer, x, y, w, h,
+colour; 0 = see-through), 80024384 the whole layer. So a window that got wider also needs a wider eraser: `plate_clear` before a
+speaker's name, op 52 after a name under a portrait. Presets (op 1A): 12 bytes each from 80065EDC: x, y, w, h, 1, 1.
+
 Sizes are constants in the code. Changed so that full words and names fit (`docs/decisions.md` D4); the frame is 8 px larger on
 each side. "Natsumi Midorikawa" is 101 px wide.
 
 | Window | Original | English |
 |---|---|---|
-| speaker's name (8002BB44) | w 96 | 128 |
+| speaker's name (8002BB44, `plate_width`) | w 96 | 96, or the name's width rounded up to 4 if that is more (at most 116) |
 | unit menu (80035008, 80035024) | x 32 or 264, w 24 | x 32 or 240, w 48 |
 | system menu (800353B0) | w 60 | 72 |
 | page number of the save list (8002E980, 8002E988) | x 88, w 48 | x 80, w 56 |
 | unit list, pilot column (8003C014, 8003C134) | x 112 | x 96: units have 80 px, pilots 104 |
 | save list, chapter title (8002EB4C) | starts at 56 of 152, after 第1話 | at 14, after `1.` |
 | weapon, shots left (8003AEF0) | x 208 | x 212: "Ammo" is 30 px |
-| pilot's profile (8003B1BC-8003B1F0) | y 152, h 48: 3 lines of 16 | y 146, h 60: 5 lines of 12 |
-| place and time, preset 6 (80065F28) | w 192 | 288: a building and a room share it |
+| pilot's profile (8003B1EC) | y 152, h 48: 3 lines of 16 | same window, 4 lines of 12 |
+| place and time on the maps (`TALK` 101-109) | preset 6: w 192 | preset 2, unused in the original: 288, a building and a room share it (`insert.wider()`); also eight long places in 030, 031, 059 and two short ones drawn over a long one (`insert.LONG_PLACES`; `fit.py` names any other). A narrower window over a wider one leaves its end on screen unless op 52 stands between them |
+| status: LV and EXP, their bar (8003B45C, 8003A784) | x 128, 184 | 140, 196: "Natsumi Midorikawa" in bold is 119 px |
 | battle messages and quotes (80040748-80040778) | y 184, h 32: 2 lines of 16 | y 183, h 36: 3 lines of 12 |
 | name under a portrait (op 1B in `TALK` 54-59, `insert.wider()`) | x 220, w 84 | x 192, w 112 |
 

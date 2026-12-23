@@ -17,3 +17,9 @@ all were applied except these.
 - [x] `MOV005:06`: "the superintendent", the superior the player knows, for 課長.
 - [x] `MOV010:09` "Captain, ..." for a possibly misheard 結構: three passes heard 結構, kept.
 - [x] Rows of only dots: left empty, the game draws its own (seen in the string viewer).
+- [x] `exe:0103C8` "Armored Troopers": the full title is 171 px, the save list has 138; the chapter card and the replay list have it in full.
+- [x] `MOV031` "K-PRODUCTION": the original has a middle dot, which the 12 px font lacks.
+- [x] `032:053c`, `058:0d68`, `059:2cc7`, `MOV029:22` (phase 8 story pass, wording only): kept, each reads naturally and says what the Japanese says.
+- [x] `031:0f26` Segawa answers her own order: kept, the original has the same speaker label.
+- [x] `sta0:040` to `sta0:042`: given names only, D19.
+- [x] `sta0:097`, `sta0:098` "Deltosβ", "Carambonβ": the β is the game's own letter, one pixel off the name in the highlight bar of the unit list; "Beta" is 1 px too wide there.

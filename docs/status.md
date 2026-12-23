@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator is next (phase 7, insert and check, passed 2026-12-23: `tools/check.py`). `build.py` makes
+- **Phase:** 9. Release is next (phase 8, QA in the emulator, passed 2026-12-23: `tools/phase8.py`). `build.py` makes
   both discs with everything in English: text, pictures, and the subtitles, cards and credits of the movies.
 - **Done:** phase 0 setup; phase 1 recon, in `docs/re/` (start at its `README.md`); phase 2 debug tool (`docs/re/debug.md`);
   phase 3 identity build; phase 4 extraction (`docs/script-format.md`); phase 5 engine (`docs/re/engine.md`) and width gate.
@@ -27,10 +27,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     translated string is in the build, that archives change only in the listed entries, and that every other file on both discs
     is the original's, sector by sector. It also needs `docs/polish.md` ticked.
   - `tools/asm/` was hidden by `.gitignore` until phase 7: commits before it can't build the English discs.
-- **Next (phase 8):**
-  1. Tour both English discs: `tools/debug/regen.py --build en` (scenes, edited saves, every string), then sheets, the
-     manifest and `qa_gate.py` verdicts by the review agent (`vqa.py`). Movie sheets: `work/qa/movies/`, redo with `movtour.py`.
-  2. Zoomed cold-boot shots of every row of the graphics survey (G1-G17, G20), stress saves, `inkbox.py`, `textcover.py`.
+  - Phase 8: every scene, edited save, string, movie line and stress save seen on both discs beside the original, on about 500
+    sheets judged by the review agent. Fixed on the way: name plates and place windows cut off or too narrow, names touching
+    `EXP`, menu alignment, wording. How to redo the tour after any change to the build (about 10 minutes): `docs/re/debug.md` §QA tour.
+  - Owner's review note (2026-12-23), three lines: `032:178b` (one person with two sets of memories) and `030:2203` reworded;
+    `054:14c3` is the original's own slip, Shizuku's words under Shin's name plate, fixed in the build (D28).
+- **Next (phase 9):**
+  1. `tools/release.py` does not exist yet: copy the skill's `assets/release.py` and fit it to two discs (xdelta3 patches).
+  2. Agent playtest of every chapter on the release candidate; reports go to `docs/bugs.md` (not there yet).
+  3. README: base disc hashes, placeholders. Never publish: the run ends at a built and verified zip.
 - **Not tried on a console:** the text in movies costs up to 384,000 instructions a frame (the caption of `MOV014`), subtitles
   about 85,000; a frame has 2.26 million cycles. The emulator shows no slowdown, but it may be more generous than a PlayStation.
 - **Not reached by a scene:** the win and lose events of single stages (their text is in the string viewer).

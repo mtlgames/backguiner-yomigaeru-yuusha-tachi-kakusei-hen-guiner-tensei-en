@@ -108,9 +108,10 @@ def logo(chapter: bool) -> Image.Image:
     im.paste((74, 49, 33), mask=ImageChops.offset(t, 1, 1))
     im.paste(gradient([(96, (255, 198, 33)), (107, (222, 132, 0))]), mask=t)
     if chapter:
-        t = small(mask('Awakening Chapter: "Guiner Reincarnation"', font("LiberationSans-Bold.ttf", 14), W / 2, 133, slant=0.12))
-        im.paste((66, 8, 16), mask=ImageChops.offset(t, 1, 1))
-        im.paste(gradient([(121, (231, 41, 49)), (127, (239, 107, 115)), (134, (198, 0, 24))]), mask=t)
+        # Brighter than the original's red and outlined: the letters are smaller, on red sky and on black
+        big = mask('Awakening Chapter: "Guiner Reincarnation"', font("LiberationSans-Bold.ttf", 14), W / 2, 133, slant=0.12)
+        im.paste((41, 0, 8), mask=small(grow(big, 1.5)))
+        im.paste(gradient([(121, (255, 99, 99)), (127, (255, 189, 189)), (134, (255, 74, 82))]), mask=small(big))
     return im
 
 

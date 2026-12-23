@@ -34,8 +34,10 @@ store_image equ 0x8004BBC0
     addiu s0, s0, SCRIPT_BUFFER
 
 ; ---- windows that are too narrow for full English words (docs/re/engine.md lists the old sizes)
-.org 0x8002BB44
-    li    v0, 128               ; speaker's name
+.org 0x8002BB0C                 ; before the windows of a speaker's message
+    jal   plate_clear
+.org 0x8002BB44                 ; speaker's name (w 96): as wide as the name. Its delay slot loads half of a0
+    jal   plate_width
 .org 0x80035008
     li    a0, 240               ; unit menu: x of its place on the right,
 .org 0x80035024
@@ -54,11 +56,11 @@ store_image equ 0x8004BBC0
     li    a1, 14
 .org 0x8003AEF0                 ; weapon: x of the shots left, after "Uses" or "Ammo"
     li    a1, 212
-.org 0x8003B1BC                 ; pilot's profile: five lines of 12 px instead of three of 16
-    li    a3, 146               ; y
-.org 0x8003B1D0
-    li    v0, 60                ; height
-.org 0x8003B1EC
+.org 0x8003B45C                 ; status: x of LV and EXP (was 128), after the pilot's name in bold,
+    li    a0, 140
+.org 0x8003A784                 ; and of the bar behind them (was 184)
+    li    a2, 196
+.org 0x8003B1EC                 ; pilot's profile: four lines of 12 px instead of three of 16
     sw    s7, 0x28(sp)          ; line height = the cell, 12
     sw    s7, 0x2C(sp)          ; baseline
 .org 0x80040748                 ; battle messages and quotes: three lines of 12 px instead of two of 16
@@ -112,8 +114,8 @@ strip_back  equ 0x8002FAF0
     jal   movie_end
 
 ; ---- window presets (80065EDC, 12 bytes each: x, y, w, h, 1, 1)
-.org 0x80065F28                 ; 6, place and time: w (192), a building and a room share it
-    .halfword 288
+.org 0x80065EFA                 ; 2, which nothing uses: h (48). Like 6, place and time, but 288 wide instead of 192. The maps
+    .halfword 12                ; use it (insert.wider): there a building and a room share the line
 
 ; ---- numbers that scripts print (op 34), "[%%%dd]" in the original: in the proportional font, like the words around them
 .org 0x8006A254
@@ -276,6 +278,67 @@ putchar_even:
     andi  v0, v0, 0xFFFE
     j     putchar
     sh    v0, 0x0C(a0)
+
+; ---- erases what a wider name plate left on the window layer, right of the original's (its frame ends at x 216, the widest
+; at 236) and above the message window, which is drawn anew
+plate_clear:
+    addiu sp, sp, -0x20
+    sw    ra, 0x18(sp)
+    jal   0x80025750            ; the call that stood here: clears the layer the first time
+    nop
+    lui   a0, 0x8008
+    addiu a0, a0, -0x27A0       ; the layer
+    li    a1, 216
+    li    a2, 144
+    li    a3, 20
+    li    v0, 16
+    sw    v0, 0x10(sp)
+    jal   0x800248B4            ; fill(layer, x, y, w, h, colour 0)
+    sw    zero, 0x14(sp)
+    lw    ra, 0x18(sp)
+    nop
+    jr    ra
+    addiu sp, sp, 0x20
+
+; ---- v0 = width of a speaker's name plate: that of the original or, if it is wider, of the name. Keeps a0-a3
+plate_width:
+    lui   t0, 0x8008
+    lw    t0, -0x4C30(t0)       ; the name
+    li    v0, 0
+@@loop:
+    lbu   t1, 0(t0)
+    addiu t0, t0, 1
+    beqz  t1, @@end
+    addiu t2, t1, -0x20
+    sltiu t3, t2, 0x5F
+    beqz  t3, @@loop            ; a font code, or Japanese (which fits the original's plate)
+    li    t3, 0x26              ; "&": the next character as it is
+    bne   t1, t3, @@add
+    nop
+    lbu   t1, 0(t0)
+    addiu t0, t0, 1
+    addiu t2, t1, -0x20
+@@add:
+    sll   t3, t2, 4             ; t2 * 26 (record size)
+    sll   t4, t2, 3
+    addu  t3, t3, t4
+    sll   t4, t2, 1
+    addu  t3, t3, t4
+    lui   t4, hi(FONT)
+    addu  t4, t4, t3
+    lbu   t3, lo(FONT)(t4)
+    b     @@loop
+    addu  v0, v0, t3
+@@end:
+    addiu v0, v0, 3
+    andi  v0, v0, 0xFFFC
+    sltiu t1, v0, 96
+    beqz  t1, @@done
+    nop
+    li    v0, 96
+@@done:
+    jr    ra
+    nop
 
 ; ---- printf(format, ...) into the current window: the game's, with 0x400 bytes for the result instead of 0x100
 printf_entry:

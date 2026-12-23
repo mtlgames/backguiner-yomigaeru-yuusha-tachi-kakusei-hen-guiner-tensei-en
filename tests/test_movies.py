@@ -143,16 +143,12 @@ class MovieTest(unittest.TestCase):
                         self.assertEqual(apart(self.player.frame(self.back, n)[0], want), 0)
 
     def test_hooks_replace_whole_instructions(self):
-        """The words the hooks overwrite are the ones the notes name, and no branch lands behind a jump that replaces two."""
+        """The words the hooks overwrite are the ones the notes name (test_build.py: nothing jumps into a hook)."""
         old = extract.exe_bytes()
         word = lambda exe, a: struct.unpack_from("<I", exe, a - engine.FILE_BASE)[0]  # noqa: E731
         for name, a in movshow.CALLS.items():
             self.assertEqual(word(self.exe, a) >> 26, 2 if name == "strip" else 3, name)
         self.assertEqual([word(old, a) for a in (0x8002FAE8, 0x8002FAEC)], [0x2446CDA0, 0x88C2002F])
-        for a in range(0x8002F700, 0x80030700, 4):
-            w = word(old, a)
-            if w >> 26 in (1, 4, 5, 6, 7):
-                self.assertNotEqual(a + 4 + 4 * ((w & 0xFFFF ^ 0x8000) - 0x8000), 0x8002FAEC)
 
 
 if __name__ == "__main__":

@@ -15,6 +15,7 @@ from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+SUMS = ROOT / "build/backguiner_en.sha1"
 sys.path.append(str(ROOT / "tools"))
 
 import check_rom  # noqa: E402
@@ -57,8 +58,12 @@ def main() -> int:
         (kept / path).parent.mkdir(parents=True, exist_ok=True)
         (kept / path).write_bytes(data)
     with ThreadPoolExecutor(2) as pool:
-        for line in pool.map(lambda n: build(n, name, changed), args.discs):
-            print(line)
+        lines = list(pool.map(lambda n: build(n, name, changed), args.discs))
+    if name == "en":  # one file that changes with either disc: what the review gate watches
+        sums = dict(line.split()[::-1] for line in SUMS.read_text(encoding="ascii").splitlines()) if SUMS.is_file() else {}
+        sums |= {Path(line.split()[0]).name: line.split()[2] for line in lines}
+        SUMS.write_text("".join(f"{sums[k]}  {k}\n" for k in sorted(sums)), encoding="ascii", newline="\n")
+    print("\n".join(lines))
     return 0
 
 

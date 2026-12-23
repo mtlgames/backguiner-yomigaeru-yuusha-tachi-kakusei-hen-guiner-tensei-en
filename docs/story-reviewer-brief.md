@@ -10,6 +10,9 @@ Read-only: no edits, no git, no subagents. Return the report as your final messa
 - `docs/synopsis.md` (plot, who is who, late reveals), `docs/style-reference.md` (voice per character),
   `glossary.md` (rulings at the top).
 
+Not a finding: an empty EN under a JP line of only dots (the game draws its own dots there, seen in the emulator), the short
+save titles `exe:0122DC` and `exe:012304` (the console's title field is full), and what `docs/polish.md` already declined.
+
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; who knows what
   stays coherent; nothing gives a later reveal away early.

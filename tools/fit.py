@@ -25,6 +25,9 @@ import insert  # noqa: E402
 
 BOXES = ROOT / "docs/boxes.tsv"
 TEXT = ROOT / "work/boxes/text.tsv"
+WINDOW = 288  # inside of the message window and of the one with place and time
+PRESETS = {6: 192}  # windows op 1A opens (engine.asm): 6 is narrower, 2 as wide as WINDOW
+BOLD = {"sta0:": 116, "sta1:": 119}  # units and pilots in bold on the status screen, one pixel more a letter: to the frame, to LV
 DIGITS = 3  # of a %d without a width: levels, damage and percentages
 SHORT = {"exe:0126BC": 1, "exe:012730": 1, "exe:012B58": 1, "exe:013650": 1,  # chapters 1-9, pages of a list
          "exe:0134C0": 2, "exe:06A364": 2, "exe:06A36C": 2}  # ranges
@@ -140,6 +143,8 @@ def problems(name: str, text: str, box: dict) -> list[str]:
         out += [f"line {n + 1} is {w} px wide, the box {box['width']}" for n, w in enumerate(page) if w > box["width"]]
         if len(page) > box["lines"] and page[box["lines"]:] != [0] * (len(page) - box["lines"]):
             out.append(f"{len(page)} lines, the box holds {box['lines']}")
+    if name[:5] in BOLD and (bold := pages[0][0] + len(gametext.plain(full))) > BOLD[name[:5]]:
+        out.append(f"{bold} px wide in bold on the status screen, where {BOLD[name[:5]]} fit")
     if box["mono"] and any("[mono]" not in line for line in text.split("[n]")[:1]):
         out.append("this box has 8 px lines: start with [mono]")
     return out
@@ -148,6 +153,47 @@ def problems(name: str, text: str, box: dict) -> list[str]:
 def kept() -> set[str]:
     lines = (extract.SCRIPT / "keep_jp.txt").read_text(encoding="utf-8").splitlines()
     return {line.split(None, 1)[0] for line in lines if line and not line.startswith("#")}
+
+
+def joined() -> list[str]:
+    """Strings that go on behind the text of the one before them, in the same window: do both fit one line and three lines?
+    `problems` sees each alone. A window, a name or an entry point starts afresh; a caption follows its building only.
+    Also: does a place fit the preset the build opens for it (insert.wider)? Too long a line pushes its own start out."""
+    import bpe
+    import disc
+    import insert
+    import tak
+    script, out = rows(), []
+    data = (disc.tree(1) / "DATA/TALK.BPE").read_bytes()
+    for number, (at, size) in enumerate(bpe.entries(data), 1):
+        raw = data[at:at + size]
+        if not raw:
+            continue
+        _count, slots, code = tak.parse(insert.wider(bpe.decompress(raw) if bpe.is_block(raw) else raw, number))
+        before, room = None, WINDOW
+        for ins in code:
+            if ins.op == 0x1A:
+                room = PRESETS.get(ins.args[0][1], WINDOW)
+            elif ins.op in (0x1B, 0x59):
+                room = WINDOW
+            if ins.off in slots or ins.op in (0x00, 0x01, 0x02, 0x1A, 0x1B, 0x52, 0x59):  # end, exit, jump, windows, name
+                before = None
+            if ins.op not in (0x1C, 0x58):  # print, message
+                continue
+            name = f"{number:03d}:{ins.off:04x}"
+            row = script.get(name)
+            if not row or not row["en"]:
+                before = None
+                continue
+            if ins.op == 0x1C and room < WINDOW and (wide := max(map(max, layout(filled(name, row["en"]))))) > room:
+                out.append(f"{name}: {wide} px in a window of {room}: add its op 1A to insert.LONG_PLACES")
+            follows =before and (row["box"] == before[1]["box"] or (before[1]["box"], row["box"]) == ("place", "caption"))
+            if follows and not row["en"].startswith("[clear]"):
+                old, new = layout(filled(before[0], before[1]["en"]))[-1], layout(filled(name, row["en"]))[0]
+                if old[-1] + new[0] > WINDOW or len(old) + len(new) - 1 > 3:
+                    out.append(f"{name}: goes on behind {before[0]}: {old[-1]} + {new[0]} px, {len(old)} + {len(new)} lines")
+            before = name, row
+    return out
 
 
 def main() -> int:
@@ -178,6 +224,10 @@ def main() -> int:
     TEXT.parent.mkdir(parents=True, exist_ok=True)
     TEXT.write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     done = sum(1 for n, r in rows().items() if r["en"] and n not in skip)
+    if not text_only:  # reads the event scripts from the disc
+        both = joined()
+        bad += len(both)
+        print("\n".join(both), end="\n" if both else "")
     print(f"{done} English strings laid out, {bad} problems")
     if text_only:
         return bool(bad)

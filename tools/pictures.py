@@ -7,7 +7,7 @@ the palette that is there.
 import struct
 from functools import lru_cache
 
-from PIL import Image
+from PIL import Image, ImageChops
 
 import bpe
 import disc
@@ -16,6 +16,7 @@ import redraw
 
 HEAD, CLUT, PIXELS, SIZE = 20, 0x200, 20 + 0x200 + 12, 77344  # TIM: header and CLUT block head, colours, image block head
 CARDS = {"WALL1": (89, 94), "WALL2": tuple(range(9))}
+FAINT = 20  # the shadows are 40 to 48 at their brightest channel
 
 
 def colour(rgb: tuple[int, int, int]) -> int:
@@ -30,9 +31,11 @@ def check(tim: bytes) -> None:
 
 
 def lettering(tim: bytes, im: Image.Image) -> bytes:
-    """The TIM with `im` for its picture: at most 255 colours, and exactly black = see-through."""
+    """The TIM with `im` for its picture: at most 255 colours, and black = see-through. So is anything darker than half a
+    shadow: the faint outer edge of the letters would be solid black dots on the picture behind them."""
     check(tim)
     im = im.convert("RGB")
+    im.paste((0, 0, 0), mask=ImageChops.lighter(ImageChops.lighter(*im.split()[:2]), im.split()[2]).point(lambda v: 255 * (v < FAINT)))
     flat = im.quantize(255, Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE)
     table = flat.getpalette()
     used = max(flat.getextrema()) + 1

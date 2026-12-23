@@ -20,6 +20,7 @@ tab of an empty last column. Ids: `054:02fe` = script and offset of the instruct
 what else is in the box ("mono" = 8 px lines: start the English with `[mono]`). `python -X utf8 tools/fit.py` checks every
 English string against it with the engine's own widths and with each `%d` and `%s` at its widest; `tools/fit.py ID "TEXT"`
 measures a draft. The sizes come from the marker discs: `tools/debug/boxlog.py`. `speaker` of EXE lines comes from the game's own tables (`docs/re/text.md` §Who says a line).
+Where the original forgot to change the name plate, `extract.MISSED_NAMES` has the right speaker and the build adds the name (D28).
 
 ## Codes in the text
 Everything in `[...]` is a code; all other characters are what the player sees. Commas, `#`, `$`, `&` and the like are

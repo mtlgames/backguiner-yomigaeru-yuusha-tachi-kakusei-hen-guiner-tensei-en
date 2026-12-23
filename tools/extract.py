@@ -95,6 +95,11 @@ def archive(name: str) -> list[bytes]:
 
 
 # ---- TALK.BPE ----
+# Lines whose name plate the original forgot to change: the portrait and the words are this speaker's, the plate still has
+# the one before (docs/decisions.md D28). insert.talk() adds the missing op 59.
+MISSED_NAMES = {(54, 0x14C3): "草加 雫"}
+
+
 def talk_rows(number: int, data: bytes) -> tuple[list[Row], list[str]]:
     """Rows of one script (the game's number: file index + 1) and the speakers it names, in order."""
     rows, speakers = [], []
@@ -110,6 +115,7 @@ def talk_rows(number: int, data: bytes) -> tuple[list[Row], list[str]]:
             speaker = gametext.decode(ins.args[-1][1][:-1])
             speakers.append(speaker)
         elif ins.op in tak.TEXT_OPS:
+            speaker = MISSED_NAMES.get((number, ins.off), speaker)
             if ins.op == 0x1F:
                 box = "unit_choice" if before == 0x1B else "choice"
             elif before == 0x05:  # calls an entry that opens the window and prints the building ("place")

@@ -4,7 +4,8 @@
     python -X utf8 tools/debug/save.py edit BASE.mcd OUT.mcd stage=7 turn=1000 var:10f=54 flag:30d=1 unit:1.exp=99 ...
 
 stage 1-10; turn 1 up, 1000 = stage cleared (loading it goes on to the next stage). var: and flag: numbers are hex.
-unit:SLOT.FIELD (player side; enemy:SLOT.FIELD for theirs): level hp sync (100 per level) burning exp x y.
+unit:SLOT.FIELD (player side; enemy:SLOT.FIELD for theirs): level hp sync (100 per level) burning exp x y,
+unit pilot (record numbers of script/status.tsv, sta0 and sta1).
 Both checksums are recomputed. Only the first save of the card is touched.
 """
 import argparse
@@ -20,7 +21,8 @@ GENERAL, TURN, STAGE, FLAGS, VARS = 0x200, 0x210, 0x220, 0x280, 0x380
 SUM_HEAD, HEAD = 0x27E, (0x200, 0x27E)
 SUM_ALL, ALL = 0x1580, (0x200, 0x1580)
 UNITS, SIDE, RECORD = 0xB00, 0x540, 28
-FIELDS = {"x": ("B", 0), "y": ("B", 1), "level": ("B", 5), "hp": ("<H", 0x12), "sync": ("<H", 0x14),
+FIELDS = {"x": ("B", 0), "y": ("B", 1), "unit": ("B", 2), "pilot": ("B", 3), "level": ("B", 5),
+          "hp": ("<H", 0x12), "sync": ("<H", 0x14),
           "burning": ("<H", 0x16), "exp": ("<H", 0x18)}
 V_TURN, V_STAGE = 0x83, 0x85
 TITLE_STAGE = re.compile("第[０-９]+話")
@@ -101,9 +103,12 @@ class Save:
         else:
             raise ValueError(f"unknown field {key}")
 
-    def write(self, path):
+    def seal(self):
         self.put("<H", SUM_HEAD, checksum(self.block(*HEAD)))
         self.put("<H", SUM_ALL, checksum(self.block(*ALL)))
+
+    def write(self, path):
+        self.seal()
         Path(path).write_bytes(self.card)
 
     def show(self):

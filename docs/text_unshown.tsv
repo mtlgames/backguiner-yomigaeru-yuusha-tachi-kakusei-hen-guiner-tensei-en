@@ -1,0 +1,2 @@
+# Strings the draw logs cannot name: id, reason (tools/debug/cover.py)
+exe:06A2A4	"Load", an argument of the heading exe:012684 ("%s Data"): on screen in scene load, "Load Data"

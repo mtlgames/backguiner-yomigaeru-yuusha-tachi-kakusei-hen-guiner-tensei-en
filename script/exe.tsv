@@ -15,7 +15,7 @@ exe:010388	weapon_note		Lays mines	地雷の敷設を行う
 exe:01039C	chapter		Secret of the P-Weapons	Ｐ兵器の秘密
 exe:0103AC	chapter		Yata's Challenge	ヤタの挑戦
 exe:0103B8	chapter		Hidden Power	秘められた力
-exe:0103C8	chapter		Ground Force Troopers	陸自の機甲兵
+exe:0103C8	chapter		Armored Troopers	陸自の機甲兵
 exe:0103D8	chapter		Juri's Revival	ジュリ復活
 exe:0103E4	chapter		Mobile Unit, Move Out!	特機隊出動
 exe:0103F0	chapter		The Guiner Awakens	ガイナー覚醒
@@ -34,7 +34,7 @@ exe:010548	quote	soldier: more damage	Ugh, not good!	ぐっ、まずい！
 exe:010558	quote	soldier: light damage	I'm all right! I can still fight!	大丈夫です[n]まだいけます！
 exe:010574	quote	ルシータ: special attack	I shall show you what[n]true power is!	本当の力ってものを見せてあげるよ！
 exe:010598	quote	ルシータ: withdraws	Curse youuuu...[n]you wretched humaaans!	おのれぇぇぇぇ[n]人間どもぉぉぉ！
-exe:0105B8	quote	ルシータ: can't move	You brought ME to a halt?[n]Not bad at all.	この私を止めるとは[n]やるねぇ
+exe:0105B8	quote	ルシータ: can't move	You brought even me to a halt?[n]Not bad at all.	この私を止めるとは[n]やるねぇ
 exe:0105D4	quote	ルシータ: heavy damage	Now you have done it. Do not[n]think I will let this pass!	やってくれたね[n]このまますませないよ！
 exe:0105FC	quote	ルシータ: more damage	Oh? You are better than[n]I thought.	ほう[n]思ったよりやるじゃないか
 exe:01061C	quote	ルシータ: light damage	What a pity.[n]It does nothing to me.	残念だが、効かないね
@@ -66,7 +66,7 @@ exe:01099C	quote	ヤタ: special attack	You would do well not to[n]underestimate
 exe:0109C4	quote	ヤタ: withdraws	Tch! It would be wise to[n]withdraw for now.	クッ！ここはひとまず[n]引きさがるべきですね
 exe:0109F0	quote	ヤタ: can't move	And what will stopping me[n]from moving accomplish?	動きを止めたところで[n]どうなるものですか
 exe:010A18	quote	ヤタ: heavy damage	Tch! Have I made a mistake?	クッ！私はミスを犯したのか？
-exe:010A38	quote	ヤタ: more damage	Tch. How unlike me...	チッ、この私としたことが…
+exe:010A38	quote	ヤタ: more damage	Tch. That I, of all people...	チッ、この私としたことが…
 exe:010A54	quote	ヤタ: light damage	Heh heh. How adorable.	フフ、かわいいものですね
 exe:010A70	quote	マサミツ: special attack	Witness the power granted[n]to us Death Dragons!	我ら死鬼龍に授かりし力、見せてくれる！
 exe:010A98	quote	マサミツ: withdraws	Curse youuuu... Defeated[n]again, in this life too...	おのれぇぇぇ…[n]現世で再び敗れるとは…
@@ -87,7 +87,7 @@ exe:010C40	quote	勝屋 綾: heavy damage	Oh, no...[n]I can't take any moooore!	
 exe:010C5C	quote	勝屋 綾: more damage	Ow! ...Please don't...	イタッ！…ダメ…
 exe:010C70	quote	勝屋 綾: light damage	No...! Stay away from me...	いやっ…こないで…
 exe:010C84	quote	柏原 涼: special attack	Watch me, Tokimaru-sama![n]I'll show you something amazing!	朱鷺丸様、見てて下さい、すっごいの見せちゃいますから
-exe:010CBC	quote	柏原 涼: withdraws	Man, oh, man. I can't let[n]anyone see me like this.	まいったね[n]こんな姿見せられないよ
+exe:010CBC	quote	柏原 涼: withdraws	Man, oh man. I can't let[n]anyone see me like this.	まいったね[n]こんな姿見せられないよ
 exe:010CE0	quote	柏原 涼: can't move	Oh, no. Stuck and can't[n]move? How uncooool!	やだなぁ[n]動けないなんてカッコわるぅ～
 exe:010D08	quote	柏原 涼: heavy damage	No! Hey, cut it out!	ヤダ！ちょっと、やめてよ！
 exe:010D24	quote	柏原 涼: more damage	I'm okay, I can still fight... I think?	大丈夫、まだやれる……かな？
@@ -136,7 +136,7 @@ exe:0112C4	quote	相田 ひびき: more damage	Damage to the machine.[n]Able to 
 exe:0112E4	quote	相田 ひびき: light damage	Minor damage.[n]All systems normal.	損傷軽微、各部異常なし
 exe:0112FC	quote	瀬川 巴: special attack	Good! Now's our chance!	よし！今ならいけるっ！
 exe:011314	quote	瀬川 巴: withdraws	Everyone, the rest is up to you.	みんな、後はお願い
-exe:011328	quote	瀬川 巴: can't move	Damn! I can't move!	しまった！動きがとれない！
+exe:011328	quote	瀬川 巴: can't move	Oh, no! I can't move!	しまった！動きがとれない！
 exe:011344	quote	瀬川 巴: heavy damage	Aah! It won't hold!	あぁっ、もたないっ！
 exe:01135C	quote	瀬川 巴: more damage	Ugh... I'm all right. I can do this!	うっ……大丈夫、いけるわ！
 exe:011378	quote	瀬川 巴: light damage	This much is nothing to[n]worry about.	この程度なら[n]どうって事はないわ
@@ -271,7 +271,7 @@ exe:012608	card		[clear]The data is corrupted[n]and can't be loaded	[clear]デ�
 exe:012668	save_prompt		Select a file	データを選択してください
 exe:012684	save_head		%s Data[n]Memory Card Slot 1	[half]データ%s[n]ﾒﾓﾘｰｶｰﾄﾞ 差込口１
 exe:0126A0	save_free		Free Blocks  	[half]未使用ﾌﾞﾛｯｸ 
-exe:0126BC	save_page		Page %d/5	[half]%d/5ﾍﾟｰｼﾞ
+exe:0126BC	save_page		[x:4]Page %d/5	[half]%d/5ﾍﾟｰｼﾞ
 exe:0126C8	save_slot		Back Guiner  %s[n]  Game Cleared	[half]バックガイナー　%s[n]　ゲームクリア
 exe:0126EC	save_slot		Stage Cleared	ステージクリア
 exe:0126FC	save_slot		Opening	オープニング
@@ -297,8 +297,8 @@ exe:012A8C	card		Please have a Memory Card ready[n]when you want to save	セー�
 exe:012AF8	title_head		Options	オプション
 exe:012B04	title_menu		Replay Events[n]Play Music	イベント再生[n]ＢＧＭ再生
 exe:012B1C	title_menu		New Game[n]Load Data[n]Options	はじめから[n]データロード[n]オプション
-exe:012B40	push_start		[f1000]PUSH START	[f1000]ＰＵＳＨ　ＳＴＡＲＴ
-exe:012B58	replay_page		Page %d/%d	[half] %d/%d[/half]ﾍﾟｰｼﾞ
+exe:012B40	push_start		[f1000][x:20]PUSH START	[f1000]ＰＵＳＨ　ＳＴＡＲＴ
+exe:012B58	replay_page		[x:8]Page %d/%d	[half] %d/%d[/half]ﾍﾟｰｼﾞ
 exe:012B68	replay_head		Which track would you like to play?	どの曲を再生しますか？
 exe:012B80	replay_head		Which event would you like to see?	どのイベントを見ますか？
 exe:012B9C	replay_list		Guiner Change[x:90]Natsumi Midorikawa > Zelwied	ｶﾞｲﾅｰ変身    緑川 なつみ → ゼルウィード
@@ -333,7 +333,7 @@ exe:012EEC	replay_list		Stage 4-1[x:90]"Masamitsu and Yata"	STAGE  4-1 「マサ
 exe:012F0C	replay_list		Stage 3-2[x:90]"When the Transformation Ends..."	STAGE  3-2 「変身が解けて…」
 exe:012F2C	replay_list		Stage 3-1[x:90]"The Guiner Awakens"	STAGE  3-1 「ガイナー覚醒」
 exe:012F48	replay_list		Stage 2-3[x:90]"Kotaro"	STAGE  2-3 「小太郎」
-exe:012F60	replay_list		Stage 2-2[x:90]"The Galvan to the Rescue"	STAGE  2-2 「ガルバン増援」
+exe:012F60	replay_list		Stage 2-2[x:90]"Galvan to the Rescue"	STAGE  2-2 「ガルバン増援」
 exe:012F7C	replay_list		Stage 2-1[x:90]"Death Dragon Masamitsu"	STAGE  2-1 「死鬼龍 マサミツ」
 exe:012F9C	replay_list		Stage 1-2[x:90]"The Mobile Unit"	STAGE  1-2 「特機隊」
 exe:012FB4	replay_list		Stage 1-1[x:90]"The Rigolz Demons"	STAGE  1-1 「妖魔リゴルズ」
@@ -363,80 +363,80 @@ exe:0130E8	replay_list		BGM 04	ＢＧＭ ０４
 exe:0130F4	replay_list		BGM 03	ＢＧＭ ０３
 exe:013100	replay_list		BGM 02	ＢＧＭ ０２
 exe:01310C	replay_list		BGM 01	ＢＧＭ ０１
-exe:013118	stage_end		Restart from the beginning?[n]  	ステージの始めからやり直しますか？[n]  
+exe:013118	stage_end		Start this stage over?[n]   	ステージの始めからやり直しますか？[n]  
 exe:013140	stage_end		Yes[n]No (return to the title screen)	はい[n]いいえ（タイトル画面に戻る）
 exe:013164	stage_end		Save your progress so far?[n]  	ここまでのゲームを記録しますか？[n]  
 exe:013188	stage_end		Save your cleared game?[n]  	ゲームクリアを記録しますか？[n]  
 exe:0131A8	stage_end		Save[n]Don't save	記録する[n]記録しない
 exe:0131BC	turn_over		[x:38]TURN OVER[wait]	　ＴＵＲＮ　ＯＶＥＲ[wait]
 exe:0131D4	unit_menu		[c:%c]Move[c:F][n][c:%c]Act[c:F][n]Status[n]Wait	[c:%c]移動[c:F][n][c:%c]行動[c:F][n]性能[n]待機
-exe:0131F4	system_help		Quit the game and return to the title screen[n]	ゲームを中断してタイトル画面に戻ります[n]  
-exe:013220	system_help		Turn the grid display on or off[n]	グリッド表示のＯＮ／ＯＦＦを切り換えます[n]  
-exe:01324C	system_help		Turn voices on or off, such as when hit[n]	被弾時などの音声のＯＮ／ＯＦＦを切り換えます[n]  
-exe:01327C	system_help		Switch the sound between stereo and mono[n]	サウンドのステレオとモノラルを切り換えます[n]  
+exe:0131F4	system_help		Quit the game and return to the title screen[n]   	ゲームを中断してタイトル画面に戻ります[n]  
+exe:013220	system_help		Turn the grid display on or off[n]   	グリッド表示のＯＮ／ＯＦＦを切り換えます[n]  
+exe:01324C	system_help		Turn voices on or off (when hit, etc.)[n]   	被弾時などの音声のＯＮ／ＯＦＦを切り換えます[n]  
+exe:01327C	system_help		Switch the sound between stereo and mono[n]   	サウンドのステレオとモノラルを切り換えます[n]  
 exe:0132AC	system_help		Yes (return to the title screen)[n]No (keep playing)	はい（タイトル画面に戻る）[n]いいえ（ゲームを続行する）
 exe:0132E4	system_help		Grid on[n]Grid off	グリッド表示ＯＮ[n]グリッド表示ＯＦＦ
 exe:013308	system_help		Voices on[n]Voices off	音声あり[n]音声なし
 exe:01331C	system_help		Stereo[n]Mono	ステレオ[n]モノラル
-exe:013330	config_menu		Sound[n]Voices[n]Grid[n]Quit Game	サウンド設定[n] ボイス設定 [n]グリッド設定[n] ゲーム中断 
-exe:013364	system_menu		Unit List[n]Objective[n]Save[n]Settings[n]Full Attack[n]End Turn	 部隊一覧 [n] 作戦目的 [n]  セーブ  [n] 環境設定 [n] 全機突撃 [n]ターン終了
+exe:013330	config_menu		[x:20]Sound[x:72][n][x:19]Voices[x:72][n][x:25]Grid[x:72][n][x:9]Quit Game[x:72]	サウンド設定[n] ボイス設定 [n]グリッド設定[n] ゲーム中断 
+exe:013364	system_menu		[x:13]Unit List[x:72][n][x:11]Objective[x:72][n][x:23]Save[x:72][n][x:13]Settings[x:72][n][x:6]Full Attack[x:72][n][x:12]End Turn[x:72]	 部隊一覧 [n] 作戦目的 [n]  セーブ  [n] 環境設定 [n] 全機突撃 [n]ターン終了
 exe:0133A8	ai_prompt		The AI will do the attacking[n]  	ＡＩによって攻撃を行います[n]  
 exe:0133C8	ai_prompt		Order AI attack[n]No AI attack	ＡＩ攻撃を指示[n]ＡＩ攻撃しない
 exe:0133E8	turn_prompt		All units have acted[n]  	全ユニットが行動終了しました[n]  
 exe:013408	turn_prompt		End the turn[n]Continue this turn	ターン終了する[n]このターンを続ける
-exe:013490	weapon_power		Heal[x:42]%4d	回復力%4d
-exe:01349C	weapon_effect		Lowers Synchro Level by %3d%%	ｼﾝｸﾛﾚﾍﾞﾙ低下率 %3d[&]%%
-exe:0134B4	weapon_power		Power[x:42]%4d	攻撃力%4d
+exe:013490	weapon_power		Heal[x:36][mono][half]%4d	回復力%4d
+exe:01349C	weapon_effect		Lowers Synchro Level by %d%%	ｼﾝｸﾛﾚﾍﾞﾙ低下率 %3d[&]%%
+exe:0134B4	weapon_power		Power[x:36][mono][half]%4d	攻撃力%4d
 exe:0134C0	weapon_range		Range %d-%d	射程 %d~%d
 exe:0134CC	weapon_kind		Mind Attack	精神攻撃
-exe:0134D8	weapon_kind		Accuracy %3d%%	命中率%3d[&]%%
+exe:0134D8	weapon_kind		Hit %d%%	命中率%3d[&]%%
 exe:0134E8	weapon_kind		For Melee	格闘戦用
 exe:0134F4	weapon_kind		For Close Combat	近接戦用
 exe:013500	weapon_kind		For Shooting	射撃戦用
 exe:01350C	weapon_kind		Heals Allies	味方の回復
 exe:013518	weapon_kind		Special Weapon	特殊兵器
-exe:013524	pilot_stats		Melee[x:47]%3d[x:76]Synchro Limit[x:158]%2d	[half]格闘戦 %3d  ｼﾝｸﾛ限界　 %2d
-exe:013540	pilot_stats		[n]Close[x:47]%3d[x:76]Willpower[x:151]%3d	[n]近接戦 %3d  精神耐久値 %3d
-exe:01355C	pilot_stats		[n]Shooting[x:47]%3d[x:76]Focus[x:151]%3d	[n]射撃戦 %3d  精神集中値 %3d
-exe:013578	pilot_stats		[n][x:76]Passion[x:151]%3d	[n]　　　      熱血値　　 %3d
-exe:013594	pilot_record		Kills[x:40]%4d[n]	[half]撃破数%4d[n]
-exe:0135A0	pilot_record		Losses[x:40]%4d	退却数%4d
+exe:013524	pilot_stats		Melee[x:48][mono][half]%3d[vwf][x:84]Synchro Limit[x:160][mono][half]%2d	[half]格闘戦 %3d  ｼﾝｸﾛ限界　 %2d
+exe:013540	pilot_stats		[n]Close[x:48][mono][half]%3d[vwf][x:84]Willpower[x:152][mono][half]%3d	[n]近接戦 %3d  精神耐久値 %3d
+exe:01355C	pilot_stats		[n]Shooting[x:48][mono][half]%3d[vwf][x:84]Focus[x:152][mono][half]%3d	[n]射撃戦 %3d  精神集中値 %3d
+exe:013578	pilot_stats		[n][x:84]Passion[x:152][mono][half]%3d	[n]　　　      熱血値　　 %3d
+exe:013594	pilot_record		Kills[x:36][mono][half]%4d[n]	[half]撃破数%4d[n]
+exe:0135A0	pilot_record		Losses[x:44][mono][half]%3d	退却数%4d
 exe:0135AC	level			LV  %2d[n]EXP%3d
 exe:0135BC	gauge_hp			HP %4d/%4d
-exe:0135C8	gauge		[n]Synchro Level[x:75]%3d	[n]ｼﾝｸﾛﾚﾍﾞﾙ  %3d
-exe:0135D8	gauge		[n]Burning[x:75]%3d	[n]BURNING  %3d
+exe:0135C8	gauge		[mono][half][n]SYNCHRO  %3d	[n]ｼﾝｸﾛﾚﾍﾞﾙ  %3d
+exe:0135D8	gauge		[mono][half][n]BURNING  %3d	[n]BURNING  %3d
 exe:0135E8	status_head			[half][1D] PILOT     WEAPON [1C]
-exe:013600	unit_stats		Armor[x:43]%3d	[half]装甲　%3d
-exe:01360C	unit_stats		[n]Mobility[x:50]%2d	[n]運動性 %2d
-exe:013618	unit_stats		[n]Move[x:50]%2d	[n]移動力 %2d
+exe:013600	unit_stats		Armor[x:36][mono][half]%3d	[half]装甲　%3d
+exe:01360C	unit_stats		[n]Mobility[x:44][mono][half]%2d	[n]運動性 %2d
+exe:013618	unit_stats		[n]Move[x:44][mono][half]%2d	[n]移動力 %2d
 exe:013634	unit_name			[half]UNIT %s
 exe:013640	level_line			[half]LV%3d EXP%3d
 exe:013650	list_page			PAGE[n] %d/%d
 exe:013674	unit_help		Focus the mind to raise the Synchro Level[n]	[half]精神集中して、シンクロレベルをアップする[n]
-exe:0136A0	unit_help		Synchro Level is down[x:216]BP Cost   0	シンクロレベル低下中　　　　　　　　必要BP   0
-exe:0136D0	unit_cost		BP Cost  %2d	必要BP  %2d
+exe:0136A0	unit_help		Synchro Level is down[x:212]BP Cost[x:262][mono][half]  0	シンクロレベル低下中　　　　　　　　必要BP   0
+exe:0136D0	unit_cost		BP Cost  [mono][half]%2d	必要BP  %2d
 exe:0136DC	unit_help		Guiner awakening: [c:D]%s[c:F]	ガイナー：[c:D]%s[c:F]の覚醒
-exe:0136F4	unit_help		Awaken as a Guiner (Synchro Level %d or higher)[n]%s[x:216]BP Cost %3d	ガイナーとして覚醒する（ｼﾝｸﾛﾚﾍﾞﾙ%d以上）[n]%-40s[half]必要BP %3d
-exe:013730	unit_help		Unleash your full spirit for a temporary boost[n]Move +3, attack +50%%, damage halved[x:216]BP Cost %3d	[half]気力を全開して、一時的に能力アップする[n]移動力+3 攻撃50[&]%%UP ダメージ半減　必要BP %3d
+exe:0136F4	unit_help		Awaken as a Guiner (Synchro Level %d or higher)[n]%s[x:212]BP Cost[x:262][mono][half]%3d	ガイナーとして覚醒する（ｼﾝｸﾛﾚﾍﾞﾙ%d以上）[n]%-40s[half]必要BP %3d
+exe:013730	unit_help		Unleash your full spirit for a temporary boost[n]Move +3, attack +50%%, damage halved[x:212]BP Cost[x:262][mono][half]%3d	[half]気力を全開して、一時的に能力アップする[n]移動力+3 攻撃50[&]%%UP ダメージ半減　必要BP %3d
 exe:013788	unit_help		End this unit's action where it stands	[half]現在位置で行動終了する
 exe:0137B8	action_menu		%s[c:%c]Synchro[c:F][n][c:%c]%s[c:F][n]End Action	%s[c:%c]ｼﾝｸﾛ[c:F][n][c:%c]%s[c:F][n]行動終了
 exe:0137D8	action_menu		Guiner Change	ｶﾞｲﾅｰﾁｪﾝｼﾞ
 exe:0137E4	equip_head		Fixed: 	固定装備:
 exe:0137F0	equip_head		Swappable: 	交換可能:
-exe:0137FC	equip_note		This gear is fixed	固定装備は交換できません
+exe:0137FC	equip_note		Can't swap fixed gear	固定装備は交換できません
 exe:013828	equip_prompt		Is this gear OK?  	この装備でいいですか？　
 exe:013844	equip_choice		OK[n]Redo	ＯＫ[n]やり直す
 exe:013854	equip_prompt		Restore defaults?  	通常装備に戻しますか？　
 exe:013870	equip_choice		Restore[n]Redo	戻す[n]やり直す
 exe:013880	exp_gain			[half]EXP +%d
-exe:01388C	exp_gain		[clear]Level Up!	[clear]ﾚﾍﾞﾙｱｯﾌﾟ
+exe:01388C	exp_gain		[mono][half][clear]LEVEL UP	[clear]ﾚﾍﾞﾙｱｯﾌﾟ
 exe:013898	battle_pop		Synchro Down	ｼﾝｸﾛﾚﾍﾞﾙ低下
 exe:0138A8	battle_pop			[half]HP  -%d
 exe:0138B4	battle_pop		Self-Repair	[half]自己修復
 exe:0138C0	battle_pop			[clear][half]HP  +%d
 exe:0138CC	battle_gauge			[half]HP %4d/%4d
-exe:0138D8	battle_gauge		[n]Synchro Level[x:75]%3d	[n]ｼﾝｸﾛﾚﾍﾞﾙ  %3d
-exe:0138E8	battle_gauge		[n]Burning[x:75]%3d	[n]BURNING  %3d
+exe:0138D8	battle_gauge		[mono][half][n]SYNCHRO  %3d	[n]ｼﾝｸﾛﾚﾍﾞﾙ  %3d
+exe:0138E8	battle_gauge		[mono][half][n]BURNING  %3d	[n]BURNING  %3d
 exe:013928	battle_text		%s[n]  [c:D]can't act for 1 turn[c:F][n]	%sは[n]  [c:D]１ターン行動停止[c:F][n]
 exe:013948	battle_text		[c:D]Synchro Level down %d%%[n][c:F]	[c:D]シンクロレベル  [wide]%d[/wide]％低下[n][c:F]
 exe:013968	battle_text		[c:A]%d points of damage[c:F]	[c:A]ダメージ  [wide]%d[/wide]ポイント[c:F]
@@ -465,7 +465,7 @@ exe:06A1D0	shout	ルシータ: attack	Heh.	フッ
 exe:06A1D8	shout	ジュリ: attack	Yeah!	いぇい
 exe:06A1E0	shout	ギジュウ: attack	Prepare yourself!	覚悟
 exe:06A1E8	shout	マサミツ: attack	Daaah!	ダァー
-exe:06A1F0	shout	勝屋 綾: attack	Hiyah...	とう
+exe:06A1F0	shout	勝屋 綾: attack	Hyah!	とう
 exe:06A1F8	shout	湊 響子: attack	Hah!	はっ
 exe:06A200	shout	矢代 要: attack	Hiyah!	とぉっ
 exe:06A208	shout	瀬川 巴: attack / 草加 雫: attack	Hah!	ハッ

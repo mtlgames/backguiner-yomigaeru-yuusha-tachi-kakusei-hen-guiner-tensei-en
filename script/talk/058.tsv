@@ -6,8 +6,8 @@ id	box	speaker	en	jp
 058:0480	talk	宮下 絵里	It was quite a shock, though.[n]All of a sudden, Shin-kun and Natsumi-chan go[n]and transform into those Guiner things.[wait]	それにしても、驚きですよね。[n]慎君となつみちゃんが、突然ガイナーとかいうのに[n]変身しちゃうんだから。[wait]
 058:0506	talk	緑川 なつみ	I know. I still can't quite believe it myself...[wait]	ええ、自分でもまだちょっと信じられないところが[n]あるんですから…[wait]
 058:056a	talk	相田 ひびき	I imagine not. Until now, I was the only one[n]who had seen Shin-kun transform.[wait]	そうでしょうね。[n]以前の慎君の変身を見ているのは、私だけだから。[wait]
-058:05ca	talk	草加 雫	So who's that Kotaro who showed up?[n]You seem to know him, Hibiki-san.[wait]	ところで、あの時出てきた小太郎って何者なんだ？[n]ひびきさんは知り合いみたいだけど。[wait]
-058:0640	talk	相田 ひびき	He helped me the last time Shin-kun transformed.[n]He looks like a child, but he can walk through[n]walls, among other things.[wait][clear]He can't be human. A demon, I'd say.[wait]	前に慎君が変身したとき、私を助けてくれたのよ。[n]見た目は子供みたいだけど、壁抜けとかしてたし、[n]人間以外の者「妖魔」でしょうね。[wait]
+058:05ca	talk	草加 雫	So who the heck's that Kotaro kid who showed up?[n]Looks like ya know him, Hibiki-san.[wait]	ところで、あの時出てきた小太郎って何者なんだ？[n]ひびきさんは知り合いみたいだけど。[wait]
+058:0640	talk	相田 ひびき	He saved me the first time Shin-kun transformed.[n]He looks like a child, but he can walk through[n]walls, among other things.[wait][clear]He can't be human. A demon, I'd say.[wait]	前に慎君が変身したとき、私を助けてくれたのよ。[n]見た目は子供みたいだけど、壁抜けとかしてたし、[n]人間以外の者「妖魔」でしょうね。[wait]
 058:06d1	talk	相田 ひびき	[clear]But I'm quite sure I reported all of this[n]at an earlier meeting...[wait]	[clear]でも、このことは以前の会議で報告したはずだけど…[wait]
 058:0724	talk	草加 雫	Urk...[wait]	うっ……[wait]
 058:074f	talk	宮下 絵里	Oh, I know what happened. Little Shizuku-chan was[n]too busy that day satisfying her need for sleep.[wait]	それは、あれですね。[n]雫ちゃんは、睡眠欲を満足させるのに[n]忙しかったんでしょう。[wait]
@@ -77,7 +77,7 @@ id	box	speaker	en	jp
 058:1ed9	talk	宮下 絵里	Oh, Shin-kun! Here to do some shooting?[n]  	あら、慎君、銃を撃ちに来たの？　
 058:1f00	choice	宮下 絵里	Talk[n]Never mind	話しをする[n]やめておく
 058:1f4e	talk	宮下 絵里	Perfect timing, Shin-kun! Nanami-chan's doing her[n]firing practice again today. You join in, too.[wait]	ちょうどよかったわ、慎君。[n]今日も菜々美ちゃんが射撃訓練をするの。[n]あなたも参加しなさいよ。[wait]
-058:2236	talk	宮下 絵里	Oh, dear. You're both terrible. For starters, what's[n]the point of firing off every round at once?[n]And you didn't have to copy her, Shin-kun.[wait]	あーあ、二人ともひどいものねぇ。[n]だいたい、一気に全弾撃ちつくしてどうするのよ。[n]また、慎君も真似しなくていいの。[wait]
+058:2236	talk	宮下 絵里	Oh, dear. You're both terrible. For starters, what's[n]the point of firing off every round at once?[n]And don't you go copying her again, Shin-kun.[wait]	あーあ、二人ともひどいものねぇ。[n]だいたい、一気に全弾撃ちつくしてどうするのよ。[n]また、慎君も真似しなくていいの。[wait]
 058:22b9	talk	宮下 絵里	[clear]You're in rear support, Nanami-chan, so your[n]shooting really matters. You need more practice.[wait]	[clear]特に菜々美ちゃんは後方支援担当なんだから、[n]射撃は大事よ。もっと、訓練が必要ね。[wait]
 058:232f	talk	苗場 菜々美	Okaaay. I'll do my best.[wait]	はーい、がんばります。[wait]
 058:23b7	talk	相田 ひびき	Oh, Shin-kun. Do you need something?[n]  	あら、慎君、何か用？　
@@ -94,14 +94,14 @@ id	box	speaker	en	jp
 058:2722	talk	水樹 慎	Aw, come on, Hibiki-saaan![wait]	そんなぁ～、ひびきさーん。[wait]
 058:27a3	talk	矢代 要	Welcome, Shin-kun! Need something?[n]  	ウェルカム、慎君。何か用？　
 058:27c6	choice	矢代 要	Talk[n]Never mind	話しをする[n]やめておく
-058:2807	talk	矢代 要	You were quite the hero the other day.[n]But how long have you known about Mr.[n]Demon and Natsumi-chan's powers?[wait]	この前は、大活躍だったわね。[n]でも、あの妖魔さんとか、なつみちゃんの力のこと[n]いつから知ってたの？[wait]
+058:2807	talk	矢代 要	You were quite the hero the other day.[n]But how long have you known about Mr. Demon[n]and Natsumi-chan's powers?[wait]	この前は、大活躍だったわね。[n]でも、あの妖魔さんとか、なつみちゃんの力のこと[n]いつから知ってたの？[wait]
 058:2887	talk	水樹 慎	Demon? Natsumi's powers?[wait]	妖魔？なつみの力？[wait]
 058:28ba	talk	矢代 要	You don't remember?[n]When you turned into a Guiner?[n]But you seemed perfectly aware of everything.[wait]	おぼえてないの？[n]ガイナーになったときのこと。[n]だって、意識ははっきりしてたじゃない？[wait]
 058:292e	talk	水樹 慎	Yeah, I think it was all clear at the time.[n]But now I can't really remember what I knew[n]or what happened when I was a Guiner.[wait]	はあ、その時ははっきりしてたと思うんですけど[n]今はガイナーの時、わかっていたことや[n]記憶がはっきりしないんですよ。[wait]
 058:29bf	talk	矢代 要	Hmm... What a strange thing.[n]I wonder if it's the same for Natsumi-chan.[wait]	そう…、不思議なこともあるものね。[n]なつみちゃんもそうなのかなぁ？[wait]
 058:2a20	talk	水樹 慎	Probably... This was my second time, so I[n]still remember some of it, but Natsumi's[n]forgotten almost everything.[wait]	たぶん……[n]俺は２回目だから、まだ憶えているけれど[n]なつみはほとんど忘れているみたいです。[wait]
 058:2a99	talk	矢代 要	I see...[wait]	そうなの…[wait]
-058:2ac4	talk	矢代 要	[clear]But that's exactly why you've got to[n]be strong now, Shin-kun.[wait]	[clear]でも、こんな時だからこそ、慎君がしっかりしなきゃダメよ。[wait]
+058:2ac4	talk	矢代 要	[clear]But it's at times like this that you've[n]got to be strong, Shin-kun.[wait]	[clear]でも、こんな時だからこそ、慎君がしっかりしなきゃダメよ。[wait]
 058:2b11	talk	矢代 要	[clear]When it comes down to it, a girl wants someone[n]who'll protect her and be there for her.[wait]	[clear]やっぱり女の子は、自分を守って支えてくれる人を[n]求めているんだから。[wait]
 058:2b76	talk	水樹 慎	You're right... I've gotta pull myself together.[wait]	そうですね…、俺がしっかりしなきゃな。[wait]
 058:2bbd	talk	矢代 要	That's the spirit![wait]	そうそう。[wait]

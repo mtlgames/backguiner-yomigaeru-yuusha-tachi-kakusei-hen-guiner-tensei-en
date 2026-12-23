@@ -4,7 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/backguiner_en_disc1.cue, build/backguiner_en_disc2.cue (checks the dumps against `rom.sha1` first; changed files go in its `edits()`)
-- Check:    `python -X utf8 tools/check.py`  (disc hashes + tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (disc hashes + tests + lint; the pre-commit hook runs this; needs `pip install unicorn numpy pillow capstone`)
 - Fit:      `python -X utf8 tools/fit.py` (width gate: every English string in its measured box, `docs/boxes.tsv`); `tools/fit.py ID "TEXT"` measures a draft
 - Text:     `python -X utf8 tools/phase6.py` (script lint, story verdicts, redraws); `tools/batches.py fix FILE --since none` applies id<TAB>English rows
 - Drawn:    `python -X utf8 tools/redraw.py` (cards, logos), `tools/movtext.py` (text in the movies; needs `tools/movies.py` and `tools/credits.py` run once)
@@ -15,6 +15,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Scenes:   `python -X utf8 tools/debug/regen.py` (every scene, edited saves, every string; run it in the background: the 10 emulator slots are shared with other projects)
 - Some:     `python -X utf8 tools/debug/probe.py 1 unit_menu goal3` (disc, scenes: one summary line each and a sheet of their last frames)
 - Strings:  `python -X utf8 tools/debug/view.py 054:02fe` (any string id in the game's own window) · Saves: `python -X utf8 tools/debug/save.py show|edit`
+- QA:       `python -X utf8 tools/phase8.py` (is the tour newer than the build, reviewed and complete); how to redo the tour after a change: `docs/re/debug.md` §QA tour; `tools/story_review.py` re-reads changed chapters
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify, phase 9; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

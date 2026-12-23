@@ -167,7 +167,7 @@ MOV010:08	movie	矢代	That's quite the sexy look[n]you've got there, sweetie.	�
 MOV010:09	movie	宮下	With the state things are in out there,[n]cleaning up's going to be rough.	結構、外のあの状態だと後片付けが大変ですね	39.9	44.5
 MOV010:10	movie	水樹	What ARE you people!?	お前ら、一体何者だ！	44.8	47.8
 MOV011:01	movie	相田	Synchro rate is good. Holding at Level 20.	シンクロ率良好、レベル20を維持	0.3	4.2
-MOV011:02	movie	瀬川	We could barely manage 10, and[n]they double it just like that.	せいぜい10が限度だったのに、一気に2倍とはね	4.6	8.8
+MOV011:02	movie	瀬川	Ten was the best we could do,[n]and they doubled it just like that.	せいぜい10が限度だったのに、一気に2倍とはね	4.6	8.8
 MOV011:03	movie	相田	I'd heard the stories, but[n]I never expected this much.	話には聞いていましたが、これほどとは	10.0	13.7
 MOV011:04	movie	瀬川	Something about them is[n]fundamentally different from us.	我々とは根本的に何か違うわね	16.2	19.5
 MOV011:05	movie	放送	Emergency message. Code Zero in progress.	緊急入電、現在コード0が進行中	19.5	22.1
@@ -181,7 +181,7 @@ MOV011:12	movie	矢代	These suits are made to block them.	それを遮断する
 MOV011:13	movie	矢代	Go in without one, and your[n]cells will go all funny.	それを着ないと細胞がおかしくなっちゃうんだからね	52.0	55.2
 MOV011:14	movie	水樹	You want us to ride in[n]something that dangerous!?	そんな危ないものに乗れって言うんですか	55.5	58.6
 MOV011:15	movie	矢代	My, Natsumi-chan! That looks great on you.	あら、なつみちゃん、お似合いよ	59.4	62.0
-MOV011:16	movie	緑川	Ugh, it shows my figure.[n]It's kind of embarrassing...	いや、体の線が出ちゃうから、ちょっと恥ずかしいかな	64.9	69.0
+MOV011:16	movie	緑川	Oh, no, it shows my figure.[n]It's kind of embarrassing...	いや、体の線が出ちゃうから、ちょっと恥ずかしいかな	64.9	69.0
 MOV011:17	movie	水樹	Y'know, this suit isn't half bad.	このスーツ、結構いいかも	72.7	75.4
 MOV012:01	movie	マサミツ	I cannot fight well in this form.	この形態では戦いづらい	0.0	2.4
 MOV012:02	movie	マサミツ	Feast your eyes upon my true self!	真の我が姿、とくと見るがよい	2.4	6.2
@@ -189,8 +189,8 @@ MOV013:01	movie	ヤタ	Ah, Masamitsu-dono.	マサミツ殿か	3.1	4.9
 MOV013:02	movie	ヤタ	What a pity.	残念でしたね	5.2	7.2
 MOV013:03	movie	ヤタ	That is what comes of[n]overstepping yourself.	出過ぎた真似をするからですよ	8.4	11.7
 MOV013:04	movie	ヤタ	As punishment, I shall purify you,[n]so you may never be reborn.	罰として、二度と転生できないよう浄化しましょう	12.0	16.0
-MOV013:05	movie	ヤタ	But if they mean to stand in our way,[n]I cannot very well ignore them.	しかし、我らの邪魔をするのであればほっとけませんね	23.5	27.8
-MOV015:01	movie	リブラル隊員	We've found the missing woman.	行方不明の女性を発見	5.4	7.4
+MOV013:05	movie	ヤタ	But if they mean to stand in[n]our way, I cannot very well ignore them.	しかし、我らの邪魔をするのであればほっとけませんね	23.5	27.8
+MOV015:01	movie	リブラル隊員	We've found one of the missing women.	行方不明の女性を発見	5.4	7.4
 MOV015:02	movie	リブラル隊員	But the enemy's holding her[n]hostage. We can't get close.	しかし敵は女性を人質に取り、うかつに近寄れません	7.4	11.2
 MOV016:01	movie	水樹	H-hello? Hello...? No good, huh?	え、え…ダメか	13.4	17.0
 MOV016:02	movie	水樹	What's that?	なんだ？	18.1	19.2
@@ -213,7 +213,7 @@ MOV017:08	movie	ジュリ	How do you do, everyone?	皆さん、はじめまし�
 MOV017:09	movie	ジュリ	Oh, do not make such scary faces.	そんな怖い顔しないで	58.3	61.0
 MOV017:10	movie	ジュリ	Oh, well. To celebrate my revival,[n]I shall let you go without a fight.	まあいいわ、復活記念に戦わずに見逃してあげましょう	61.6	66.0
 MOV017:11	movie	ジュリ	Well, until we meet again!	じゃ、また会いましょう	66.3	68.4
-MOV017:12	movie	水樹	Uh, wasn't that maybe the[n]person who went missing?	今のって、もしかして行方不明の人じゃないですか？	71.4	75.3
+MOV017:12	movie	水樹	Wait, could that have been[n]the other missing person?	今のって、もしかして行方不明の人じゃないですか？	71.4	75.3
 MOV017:13	movie	瀬川	So it would seem.	そうらしいわ	75.6	77.3
 MOV017:14	movie	緑川	She sure seemed to be enjoying herself.	なんか楽しそうな人ですね	77.4	80.0
 MOV018:01	movie	グローベックス	Hee-hee-hee! The fools![n]They came strolling right in!	ひひひひひ、馬鹿なヤツらめ、ノコノコやってきよったワイ	19.4	24.2
@@ -251,7 +251,7 @@ MOV021:02	movie	瀬川	this is Nanami Naeba-san,[n]who joins our operations toda
 MOV021:03	movie	瀬川	She'll handle information[n]from other agencies,	彼女には、他の機関からの情報や	30.2	33.4
 MOV021:04	movie	瀬川	analysis over satellite links,[n]and other rear support.	衛星回線を使った分析等の後方支援をやってもらいます	33.4	36.6
 MOV021:05	movie	苗場	I'll do my very best. It's[n]nice to be working with you!	一生懸命頑張りますので、よろしくお願いします	36.7	40.2
-MOV021:06	movie	全員	Nice to meet you!	よろしく	40.4	42.0
+MOV021:06	movie	全員	Welcome aboard!	よろしく	40.4	42.0
 MOV021:07	movie	瀬川	Now, let me brief you on today's mission.	では、今回の出動内容を説明します	44.2	47.3
 MOV021:08	movie	瀬川	An automated train has been hijacked[n]inside the Tokyo Bay Tunnel.	東京湾横断トンネル内で無人電車がジャックされました	47.8	51.7
 MOV021:09	movie	瀬川	A special forces team went in to look,[n]but we've lost contact with them.	特殊部隊が様子を見に行ったんだけど、連絡が途絶えてしまった	51.7	55.8
@@ -311,7 +311,7 @@ MOV025:04	movie	ヤタ	Stalling, trusting in[n]your friends to come?	仲間を�
 MOV025:05	movie	相田	Shin, the captain's in[n]Nakabashi Park, in Yoshizaki.	慎、隊長は吉崎町の中橋公園にいるわ	33.8	37.8
 MOV025:06	movie	相田	Get there right away!	すぐ行って	37.8	39.4
 MOV025:07	movie	水樹	Roger!	了解	39.5	40.6
-MOV025:08	movie	水樹	Let's go, Tortoise!	行くぞ、トータス号	40.7	42.2
+MOV025:08	movie	水樹	All aboard the Tortoise!	行くぞ、トータス号	40.7	42.2
 MOV025:09	movie	緑川	Okay, boss!	オッケー、ボス	42.2	43.9
 MOV025:10	movie	ヤタ	Your body is a precious thing, to be[n]offered to our leader, Lucita-sama.	そなたの体は、我が指導者ルシータ様に捧げる大事な体	45.1	50.2
 MOV025:11	movie	ヤタ	Pray do not struggle so.	あまり抵抗いたすな	50.3	52.4
@@ -329,7 +329,7 @@ MOV025:22	movie	ヤタ	Raizetsu, I shall now[n]settle our old score.	ライゼ�
 MOV026:01	movie	小太郎	I'll show you what I can REALLY do!	オイラの本当の力、見せてやるよ！	0.0	3.0
 MOV027:01	movie	ヤタ	It appears this body[n]has reached its limit.	この体はもう限界らしい	9.1	11.9
 MOV027:02	movie	ヤタ	If I do not leave it quickly,[n]my very soul will perish.	早く離れないと、我が魂までも死滅してしまう	12.0	17.0
-MOV027:03	movie	ライゼツ	In our battles in that past life,[n]I showed you all too much mercy.	前世での戦いにおいて、私はお前たちに情けをかけ過ぎた	17.4	22.5
+MOV027:03	movie	ライゼツ	In our battles in that past life,[n]I was too merciful to your kind.	前世での戦いにおいて、私はお前たちに情けをかけ過ぎた	17.4	22.5
 MOV027:04	movie	ライゼツ	This time I'll destroy you so[n]completely you can never be revived.	しかし今度は、二度と再生できないまでに破壊する	22.6	26.7
 MOV027:05	movie	ライゼツ	Be reborn as something decent! Yata!	真っ当な転生をするのだ！ ヤタ！	27.0	30.4
 MOV027:06	movie	ジュリ	It has been a while.	お久しぶりね	50.8	52.1
@@ -361,7 +361,7 @@ MOV028:12	movie	師団長	Hand back the data you stole.	盗んだデータを返
 MOV028:13	movie	師団長	Lay down your arms[n]and surrender.	武装を解除して投降すればよし	44.7	47.0
 MOV028:14	movie	師団長	If not, we open fire.	さもなくば攻撃を開始する	47.0	49.2
 MOV028:15	movie	草加	Captain, let's just clobber 'em!	隊長、やっちゃいましょう	49.4	51.5
-MOV028:16	movie	矢代	This old guy is the type I can't stand.	このおじさん、私の嫌いなタイプ	51.6	54.4
+MOV028:16	movie	矢代	This old guy is so not my type.	このおじさん、私の嫌いなタイプ	51.6	54.4
 MOV028:17	movie	草加	Captain!	隊長！	54.5	55.8
 MOV028:18	movie	瀬川	Oh, very well.	しょうがないわね	56.0	57.6
 MOV028:19	movie	瀬川	Hibiki, what about our Shells?	ひびき、私たちのシェルは？	57.8	59.8
@@ -376,8 +376,8 @@ MOV029:04	movie	瀬川	Why did you save us?	なんで私たちを助けたの	20
 MOV029:05	movie	モリマサ	I've taken a liking to[n]the lady over there.	そこにいるレディーが気に入ってね	23.2	25.9
 MOV029:06	movie	モリマサ	I've come to request the[n]pleasure of her company.	ぜひとも一緒に来ていただきたく参上いたしました	25.9	29.6
 MOV029:07	movie	瀬川	Why me...?	なぜ私を…	30.9	33.6
-MOV029:08	movie	モリマサ	Ha ha ha ha! Oh,[n]my apologies, my apologies.	はっはっはっはっ、こりゃ失敬、失敬	42.7	46.2
-MOV029:09	movie	モリマサ	How awful if I'd put a scratch[n]on Segawa-sama's precious body.	瀬川様の大事なお体に傷などつけたら大変であった	46.4	51.2
+MOV029:08	movie	モリマサ	Ha ha ha ha! Whoops, pardon me, pardon me!	はっはっはっはっ、こりゃ失敬、失敬	42.7	46.2
+MOV029:09	movie	モリマサ	Would've been a disaster if I'd put a[n]scratch on Segawa-sama's precious body!	瀬川様の大事なお体に傷などつけたら大変であった	46.4	51.2
 MOV029:10	movie	緑川	What IS that thing!?	なんなのよ、あれ	54.5	56.8
 MOV029:11	movie	草加	Oh, hell! That jolt just now cut[n]the power, and the lock's come off!	やっべぇ！ 今のショックで電源が切断されてロックが外れたんだ！	57.6	62.8
 MOV029:12	movie	瀬川	That's...!	それは…	71.9	73.4

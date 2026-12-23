@@ -1,7 +1,7 @@
 id	box	speaker	en	jp
 054:02b7	caption		Conference Room	会議室
 054:02fe	talk	草加 雫	Okaaay, let me give ya the rundown on this place.[wait]	よーし、じゃあここについて説明してやるよ。[wait]
-054:034d	talk	草加 雫	Special Police HQ has all kinds of departments in[n]it, and even though they're in the same building,[n]they're completely walled off from each other.[wait]	この特警本部内には、様々な部署があって[n]それぞれの部署は同じ建物内でも完全に[n]分けられているんだ。[wait]
+054:034d	talk	草加 雫	Special Police HQ's got all kinds of departments,[n]and even though they're all in one buildin',[n]they're completely walled off from each other.[wait]	この特警本部内には、様々な部署があって[n]それぞれの部署は同じ建物内でも完全に[n]分けられているんだ。[wait]
 054:03b5	talk	草加 雫	[clear]The part that belongs to us, the Mobile Unit, is[n]three floors above ground and three below.[wait]	[clear]で、俺達「特機隊」に割り当てられているのは[n]このビルの地上部３フロアと地下３フロアなんだ。[wait]
 054:0418	talk	草加 雫	[clear]First up, we're on the second floor.[n]This here's the Conference Room.[wait]	[clear]まず、ここ２階にあるのがこの会議室。[wait]
 054:0482	talk	草加 雫	In the back there's the Director's Office.[n]That's where old man Suda hangs out.[wait]	奥の局長室には、須田のおっさんがいる。[wait]
@@ -47,9 +47,9 @@ id	box	speaker	en	jp
 054:1322	caption	草加 雫	1F	１Ｆ
 054:13ac	caption	草加 雫	B1F	Ｂ１Ｆ
 054:13db	talk	草加 雫	B1's got the Cafeteria and the Indoor Pool.[wait]	地下１階には食堂と室内プールがある。[wait]
-054:1420	talk	草加 雫	[clear]We do our endurance training in the pool. I'm gonna[n]work ya to the bone, so you'd better be ready.[wait]	[clear]プールでは、基礎体力をつけるための[n]訓練があるからな。[n]俺がビシビシしごいてやるから覚悟しとけよ。[wait]
+054:1420	talk	草加 雫	[clear]We do our endurance trainin' in the pool. I'm gonna[n]work ya to the bone, so you'd better be ready.[wait]	[clear]プールでは、基礎体力をつけるための[n]訓練があるからな。[n]俺がビシビシしごいてやるから覚悟しとけよ。[wait]
 054:14a2	talk	水樹 慎	Eeeek...[wait]	いぃぃぃ。[wait]
-054:14c3	talk	水樹 慎	[clear]The Locker Room's next to the pool.[n]No peeking, Shin.[wait]	[clear]プールの隣には更衣室がある。[n]のぞくなよ、慎。[wait]
+054:14c3	talk	草加 雫	[clear]The Locker Room's next to the pool.[n]No peekin', Shin.[wait]	[clear]プールの隣には更衣室がある。[n]のぞくなよ、慎。[wait]
 054:1512	talk	水樹 慎	I'm not gonna peek.[n]Like I'd want to look at you, Shizuku-san...[wait]	のぞきませんよ。雫さんなんか…[wait]
 054:1551	talk	草加 雫	Huh? You say somethin'?[wait]	ん、なんか言ったか？[wait]
 054:1585	talk	水樹 慎	N-no, nothing at all...[wait]	い、いいえ、何も…[wait]
@@ -81,7 +81,7 @@ id	box	speaker	en	jp
 054:1e2c	caption	草加 雫	Shell Hangar	シェル格納庫
 054:1e58	talk	草加 雫	This is the Shell Hangar. There's nothin' but[n]Librals out right now, but our own machines[n]are in here too, behind the shutters.[wait]	ここは、シェル格納庫。[n]今はリブラルしか出てないけれどシャッターの[n]奥には、俺達の機体も格納してある。[wait]
 054:1eeb	talk	草加 雫	And so are the ones you two are gonna pilot.[wait]	そして、二人が乗ることになる機体も[n]格納されているぜ。[wait]
-054:1f5e	talk	草加 雫	This is Shin's own machine, the Kinglead.[n]They say it's built with hand-to-hand fighting[n]in mind. Its Laser Knife packs a punch.[wait]	これは慎専用機「キングリード」だ。[n]格闘戦能力を重視した機体なんだそうだ。[n]レーザーナイフが強力だな。[wait]
+054:1f5e	talk	草加 雫	This is Shin's own machine, the Kinglead.[n]They say it's made for gettin' in close[n]and brawlin'. Its Laser Knife packs a punch.[wait]	これは慎専用機「キングリード」だ。[n]格闘戦能力を重視した機体なんだそうだ。[n]レーザーナイフが強力だな。[wait]
 054:2000	talk	草加 雫	[clear]And this is Natsumi's own machine, the Tsugumi.[n]This one's more of an all-rounder.[n]The missiles on its arms are pretty mean.[wait]	[clear]そして、これはなつみ専用機「ツグミ」だ。[n]こちらは比較的バランスのとれた機体だ。[n]腕に装備されたミサイルが強力だな。[wait]
 054:209f	talk	草加 雫	They'll swap out the weapons here any[n]way the pilot wants.[wait]	ここでは、パイロットの要望に応じて[n]機体の武装を交換してくれるんだ。[wait]
 054:2111	talk	草加 雫	While we're here, wanna swap some weapons?[n]  	せっかくだから、武装の交換をしておくか？[n]　

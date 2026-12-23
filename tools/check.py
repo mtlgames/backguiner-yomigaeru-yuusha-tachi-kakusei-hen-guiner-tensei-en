@@ -5,9 +5,10 @@
 Runs every tests/test_*.py in its own process, several at once, beside the lints: `fit.py --text` (widths) and `batches.py lint`.
 A full run also needs every line of docs/polish.md ticked. Each job's output is printed only when it fails.
 Exit 1 on any failure, or when no test ran.
-Tests that need the original discs skip themselves when rom/ is missing.
+Tests that need the original discs skip themselves when rom/ is missing; with the discs there, a skipped test is a failure.
 """
 import os
+import re
 import subprocess
 import sys
 import time
@@ -15,6 +16,9 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import disc  # noqa: E402
+
 WORKERS = max(2, min(6, (os.cpu_count() or 4) // 2))
 LINTS = (["tools/batches.py", "lint"], ["tools/fit.py", "--text"])
 
@@ -40,7 +44,10 @@ def main():
     ok = True
     with ThreadPoolExecutor(WORKERS) as pool:
         for name, code, secs, out in pool.map(run, jobs):
-            print(f"{'ok  ' if code == 0 else 'FAIL'} {name} ({secs:.1f}s)")
+            skipped = re.search(r"skipped=(\d+)", out)
+            if skipped and disc.cue(1) and disc.cue(2):  # with the dumps there, only a missing package skips a test
+                code, out = 1, out + "a test was skipped: pip install unicorn numpy pillow capstone"
+            print(f"{'ok  ' if code == 0 else 'FAIL'} {name} ({secs:.1f}s{f', {skipped[1]} skipped' if skipped else ''})")
             if code:
                 ok = False
                 print(out)

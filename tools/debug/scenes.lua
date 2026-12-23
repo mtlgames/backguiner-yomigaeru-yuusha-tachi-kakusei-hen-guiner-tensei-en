@@ -230,6 +230,13 @@ local function adventure(chapter, entry)
   return op(0x07, { 0x30D }), op(0x0E, V10F, 50 + chapter), op(0x04, V10F, entry)
 end
 for n = 4, 9 do S["adv" .. n] = { stage = n, hold = 300, code = code(adventure(n, 1)), expect = { 50 + n, 1 } } end
+-- Chapter 4 played on to 054:14c3, whose name plate the original forgot to change (extract.MISSED_NAMES). The script then waits
+-- in front of the next face (31: slot 0, x 224, y 80, picture 114), which is there once.
+S.adv4_pool = { stage = 4, hold = 8, code = S.adv4.code, keys = ("20 circle;"):rep(260), ok = function(G)
+  local slot, no, pc = G.position()
+  local at = G.u32(0x8006A630 + slot * 4) + pc
+  return no == 54 and G.u32(at) == 0x000A0431 and G.u32(at + 4) == 0xE000F000 and G.u16(at + 8) == 0x7250
+end }
 S.adv9_f0 = { stage = 9, hold = 200, code = code(adventure(9, 0xF0)), expect = { 59, 0xF0 } }
 -- The rooms, from the developers' room menu (TALK 120, entry point 6E): TALK 111 loads the graphics, 101-109 the room.
 for i, r in ipairs({ { 0xC8, 0xC9 }, { 0xC8, 0xC9 }, { 0xC8, 0xC9 }, { 0xC8, 0xC9 }, { 0xC8, 0xC9 }, { 0xC8, 0xCA },

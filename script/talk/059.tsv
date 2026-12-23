@@ -43,11 +43,11 @@ id	box	speaker	en	jp
 059:136d	talk	宮下 絵里	Good question. The captain, Kaname-san and[n]Shizuku. What an odd combination.[wait]	そうねぇ、隊長、要さん、雫、奇妙な取り合わせよね。[wait]
 059:13b2	talk	宮下 絵里	[clear]Oh, that reminds me! Speaking of Captain Segawa,[n]have you heard the rumor about her?[wait]	[clear]あっ、そうだ。[n]瀬川隊長と言えば、こんな噂があるのを知ってる？[wait]
 059:1411	talk	水樹 慎	What rumor?[wait]	なんですか、いったい？[wait]
-059:144a	talk	宮下 絵里	Well, they say Captain Segawa's actually married.[wait]	じつはね、瀬川隊長って結婚してたんだって。[wait]
+059:144a	talk	宮下 絵里	Well, they say Captain Segawa was married.[wait]	じつはね、瀬川隊長って結婚してたんだって。[wait]
 059:1494	talk	水樹 慎	Whaaat!? Seriously? But the captain lives[n]here with everybody else.[wait]	えぇっ！ホントですか？[n]だって、隊長はみんなと一緒に、ここに[n]住んでいるじゃないですか。[wait]
 059:150d	talk	宮下 絵里	I don't know the details, but...[n]apparently it's complicated.[wait]	さあ、詳しいことはわからないんだけど…[n]いろいろ複雑らしいのよ。[wait]
 059:156c	talk	水樹 慎	Huh? Sounds like one of those grown-up[n]things I'm better off not digging into.[wait]	はあ？[n]なんか、大人の話ってあんまり深く追求しない方が[n]いいみたいですね。[wait]
-059:15d7	talk	宮下 絵里	Oho! Thou art wise, young man.[n]There are worlds yet beyond thy ken, Shin-kun.[wait]	おっ、わかっとるな、少年。[n]まだ、慎くんには、理解できない世界があるのだよ。[wait]
+059:15d7	talk	宮下 絵里	Oho! You catch on quick, young man.[n]But some worlds are still closed to you, Shin-kun.[wait]	おっ、わかっとるな、少年。[n]まだ、慎くんには、理解できない世界があるのだよ。[wait]
 059:166b	free		Kaname Yashiro	[half]矢代 要
 059:1692	talk	水樹 慎	Looks like Kaname-san isn't in.[wait]	要さんは、いないみたいだな。[wait]
 059:16f6	free		Hibiki Aida	[half]相田 ひびき
@@ -115,7 +115,7 @@ id	box	speaker	en	jp
 059:3395	talk	草加 雫	So they put out a phony story [pause]and hid 'em away[n]down here? [pause][pause]How do ya know all this, Captain?[wait]	デタラメな情報を流して、[pause]隠したってわけか。[n][pause][pause]隊長はなんで、そんな事知ってるんだ。[wait]
 059:3415	talk	瀬川 巴	Yashiro knows already. [pause][pause]The Research Office of the[n]Special Strategy Bureau, at the Defense Agency.[n][pause][pause][pause][pause]That's where I worked before the Special Police...[wait][clear][pause][pause]Military intelligence from all over the world[n]comes together there.[wait]	矢代は知っているわね。[pause][pause]防衛庁特殊戦略局調査室、[pause][pause][pause][pause][n]私が特警の前に働いていたところよ…。[pause][pause]世界中の[n]軍事関連の情報が集まるところだわ。[wait]
 059:34c9	talk	草加 雫	Huh. [pause][pause][pause]So you're one of them elite[n]bureaucrats, Captain.[wait]	へー、[pause][pause][pause]隊長ってエリート官僚なんだ。[wait]
-059:351c	talk	矢代 要	Don't be silly. [pause]She was the first woman ever to[n]pass the top-grade civil service exam.[n]It was all over the news.[wait]	馬鹿ね、[pause]特上級試験の女性合格者１号って、話題に[n]なった人なんだから。[wait]
+059:351c	talk	矢代 要	Of course she is, dummy. [pause]She was the first[n]woman ever to pass the top-grade civil service[n]exam. It was all over the news.[wait]	馬鹿ね、[pause]特上級試験の女性合格者１号って、話題に[n]なった人なんだから。[wait]
 059:358e	talk	瀬川 巴	[pause]That's ancient history. [pause][pause]Ancient... [pause][pause][pause][pause][pause]I've dragged you[n]two into this, haven't I? [pause][pause][pause]It's all recorded [pause]in this[n]data. If we get home safely, take a look at it.[wait]	[pause]昔の話よ、[pause][pause]昔の…。[pause][pause][pause][pause][pause]あなたたちを巻き込んじゃった[n]わね。[pause][pause][pause]無事帰れたら、[pause]このデータに全てが記録[n]されてるから、見てみるといいわ。[wait]
 059:3642	talk	瀬川 巴	Then you'll see how this whole string of[n]incidents fits together![wait]	この一連の事件がつながるわよ！[wait]
 059:3684	win6		Ground Force Research Facility, Basement	陸上自衛隊 研究施設 地下

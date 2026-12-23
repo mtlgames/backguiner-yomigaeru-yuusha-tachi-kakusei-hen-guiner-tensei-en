@@ -15,6 +15,22 @@
 | `build.py --marker` | discs whose every string is its own id with filler (`tools/marker.py`): `54:02fe`, `x13640` (EXE), `u12` `p12` `w12` (names), `s03` (speakers). `--qa ID=TEXT` puts a draft on a disc |
 | `tools/debug/boxlog.py`, `idcheck.py` | read a marker tour: every window a group of strings is drawn in, Japanese still drawn; every string's id found in its shot |
 | `tools/exedis.py` | annotated listing of a function, or of the whole EXE (`--all`) |
+| `tools/debug/stress.py` | saves with extreme values (every pilot and unit name, full levels and HP, low HP, a full card) and their menus, both builds |
+| `tools/debug/qasheets.py` | review sheets, English beside the original, from the shots of the tour |
+| `tools/debug/cover.py` | which translated strings no scene or viewer page drew; `docs/text_unshown.tsv` waives with a reason |
+| `tools/phase8.py` | the phase-8 check: all of these are newer than the build, verdicts, coverage, centring, story, smoke |
+
+### QA tour
+After any change to the build, in this order. At most 6 emulators of ours at once when memory is short (270 MB each); emulators run
+below normal priority, so beside programs that use every core they stand still and look hung.
+1. `python -X utf8 build.py`, then `tools/check.py`; `tools/story_review.py` if `tools/phase6.py` names changed chapters.
+2. `tools/debug/regen.py --build en --only scenes`; `tools/debug/view.py --build en --out work/qa/view_en`;
+   `tools/debug/movtour.py`; `tools/debug/stress.py --build en` (after the scenes: it uses the save they write); the publisher card of each disc:
+   `emu.py build/backguiner_en_disc1.cue --out work/qa/boot/en1 --frames 850 --shots 840` (and disc 2 to `en2`).
+3. `tools/debug/qasheets.py text`, `scenes`, `movies`, `stress` (four processes side by side).
+4. `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*.png" --build build/backguiner_en.sha1`, `todo --out-dir`, `vqa.py`
+   with `docs/visual-qa-brief.md`. Sheets with the same pixels keep their verdict.
+5. `tools/phase8.py`.
 
 ## How the warp works
 No breakpoints: `scene_states.py` starts PS1 runs without `--debugger`. Once the EXE is in RAM, `warp.lua` patches it:

@@ -14,6 +14,10 @@ import tak
 TITLE_BYTES = 64  # the BIOS memory card screen shows 32 full-width characters
 TITLE_BOX = "card_title"
 NAME_WINDOW, NAME_WINDOW_EN = (220, 100, 84, 12), (192, 100, 112, 12)  # x, y, w, h
+MAPS = range(101, 110)  # scripts of the floors the player walks through
+# Elsewhere, windows with a place name over 192 pixels: script -> op 1A. None has a portrait at the top right, which the wide one
+# covers. 370B and 38DB have short names, but nothing erases the wide window of 367D before them: a narrow one would leave its end.
+LONG_PLACES = {30: (0x1140, 0x17C1), 31: (0x254,), 59: (0x20E8, 0x21FA, 0x24E7, 0x2E17, 0x367D, 0x370B, 0x38DB)}
 NAME_BYTES = extract.NAME - 1
 WEAPONS, WEAPON_BYTES = 2, 8  # the unit menu (8003CAE0) puts four names with their colours into one %s of 0x50 bytes
 
@@ -40,14 +44,35 @@ def encode(text: str, box: str) -> bytes:
     return raw
 
 
-def wider(script: bytes) -> bytes:
-    """The windows for a name under a portrait (op 1B) from 84 to 112 pixels, to the left: "Superintendent Suda"."""
+def wider(script: bytes, number: int) -> bytes:
+    """Windows of the script (game's number) that English needs wider: (op, its first bytes, new ones).
+
+    Op 1B opens the name under a portrait, from 84 to 112 pixels to the left: "Superintendent Suda". Op 52 erases it, frame
+    included. Op 1A opens a preset: on the maps the building and the room share a line, in preset 2 (engine.asm); so do long places."""
+    swaps = [(0x1B, NAME_WINDOW, NAME_WINDOW_EN), (0x52, framed(NAME_WINDOW), framed(NAME_WINDOW_EN)), (0x1A, (6,), (2,))]
     out = bytearray(script)
     for ins in tak.parse(script)[2]:
-        if ins.op == 0x1B and [value for _kind, value in ins.args[:4]] == list(NAME_WINDOW):
-            at = script.index(bytes(NAME_WINDOW), ins.off, ins.off + ins.length)
-            out[at:at + 4] = bytes(NAME_WINDOW_EN)
+        if ins.op == 0x1A and number not in MAPS and ins.off not in LONG_PLACES.get(number, ()):
+            continue
+        for op, old, new in swaps:
+            if ins.op == op and tuple(value for _kind, value in ins.args[:len(old)]) == old:
+                at = script.index(bytes(old), ins.off + 1, ins.off + ins.length)
+                out[at:at + len(old)] = bytes(new)
     return bytes(out)
+
+
+def framed(window: tuple[int, int, int, int]) -> tuple[int, int, int, int]:
+    x, y, w, h = window
+    return x - 8, y - 8, w + 16, h + 16
+
+
+def paired(number: int, script: bytes, original: bytes) -> list[tuple[tak.Ins, tak.Ins | None]]:
+    """The instructions of a script of either build beside the original's; None beside a name that talk() added."""
+    new, old = tak.parse(script)[2], tak.parse(original)[2]
+    if len(new) != len(old):
+        for off in sorted((o for n, o in extract.MISSED_NAMES if n == number), reverse=True):
+            old.insert(next(k for k, ins in enumerate(old) if ins.off == off), None)
+    return list(zip(new, old, strict=True))
 
 
 def talk(texts: dict[str, str]) -> bytes | None:
@@ -67,7 +92,9 @@ def talk(texts: dict[str, str]) -> bytes | None:
             if ins.op in tak.TEXT_OPS and text is not None:
                 new[ins.off] = encode(text, "")
         if new:
-            script = tak.build(wider(script), new)
+            missed = {off: tak.speaker(encode(speakers.get(name, name), ""))
+                      for (number, off), name in extract.MISSED_NAMES.items() if number == index + 1}
+            script = tak.build(wider(script, index + 1), new, missed)
             items[index] = bpe.compress(script)
             if max(len(script), len(items[index])) > engine.SCRIPT_BUFFER:
                 raise ValueError(f"script {index + 1:03d} grew to {len(script):#x} bytes ({len(items[index]):#x} packed): "
