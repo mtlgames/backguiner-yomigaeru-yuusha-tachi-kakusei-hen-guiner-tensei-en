@@ -39,8 +39,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 9, tour: done again on the final build; the changed sheets were reviewed twice each.
   - Phase 9, release: `tools/release.py` builds, runs every gate and writes `release/BackGuiner_EN_v1.0.zip` (gitignored): two
     xdelta patches, applied again and compared with the build, and the README.
-- **Next:** the owner tries the zip and decides about publishing it. Nothing is published. After any change to the text or the
-  build: `docs/re/debug.md` §QA tour, then `tools/release.py` again.
+- **Published 2026-12-24:** v1.0, after a short human QA session of the owner's with no reports (D33). Rebuildable files were
+  then removed with `tools/clean.py`; get the emulator back with the skill's `fetch_emu.py` (AGENTS.md, Paths).
+- **Next:** bug reports on GitHub. After any change to the text or the build: `docs/re/debug.md` §QA tour, then `tools/release.py` again.
 - **Not played:** the lose events of the stages; two of the rubble piles in chapter 7; "Ask her to
   wait" and Kaname and Shizuku boarding their Shells in chapter 9. Their text is in the string viewer. No battle was played
   without the cheat, and no one went through all chapters in one run.
